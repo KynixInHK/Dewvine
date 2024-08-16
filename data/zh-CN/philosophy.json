@@ -1,0 +1,1602 @@
+[
+    {
+        "uuid": "21ce14c7-3a30-4b7a-bea8-3b40b5fc20d4",
+        "sentence": "一本书上每多一个公式，就会减少一半读者。",
+        "type": "philosophy",
+        "from": "名人名言",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "96af1d76-9318-4a7b-accc-1c9f1033e9de",
+        "sentence": "人生用特写镜头来看是悲剧，长镜头来看则是喜剧。",
+        "type": "philosophy",
+        "from": "名人名言",
+        "created_at": 1723797909,
+        "length": 23
+    },
+    {
+        "uuid": "512682ff-6b53-4328-a8e0-ce0c7c590be7",
+        "sentence": "那些听不见音乐的人以为跳舞的人疯了。",
+        "type": "philosophy",
+        "from": "上帝死了",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "822c35b3-37fe-4e5d-bd04-6b25d6c3343c",
+        "sentence": "奇怪的是，当他死去，所有人才开始爱他。",
+        "type": "philosophy",
+        "from": "哲学",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "e227de3b-b5b3-476c-bcc7-c5c126933132",
+        "sentence": "为什么要担心？如果努力了，担心不会让结果变得更好。",
+        "type": "philosophy",
+        "from": "迪士尼",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "eb02e44c-a7d5-4d54-8be0-15e4ab9de505",
+        "sentence": "生活不可能像你想象得那么好，但也不会像你想象得那么糟。我觉得人的脆弱和坚强都超乎自己的想象。有时，我可能脆弱得一句话就泪流满面；有时，也发现自己咬着牙走了很长的路。",
+        "type": "philosophy",
+        "from": "一生",
+        "created_at": 1723797909,
+        "length": 82
+    },
+    {
+        "uuid": "8f541b51-9b3f-450a-afca-47c68e149b77",
+        "sentence": "知道为什么婴儿出生的时候都会握着手痛哭吗？因为又要来这世间走一遭。",
+        "type": "philosophy",
+        "from": "",
+        "created_at": 1723797909,
+        "length": 33
+    },
+    {
+        "uuid": "b0a8c199-5bff-4ac8-b27b-eb98597ff720",
+        "sentence": "爱欲于人，犹如执炬，逆风而行，必有烧手之患。",
+        "type": "philosophy",
+        "from": "四十二章经",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "107a4c03-5cd3-4c14-a587-ebcd6e9965f4",
+        "sentence": "Sow an act, and you reap a habit. Sow a habit, and you reap a character. Sow a character, and you reap a destiny.",
+        "type": "philosophy",
+        "from": "Charles Reade",
+        "created_at": 1723797909,
+        "length": 113
+    },
+    {
+        "uuid": "450bca04-1548-42dc-88cf-a24d1a604df1",
+        "sentence": "Innovation distinguishes between a leader and a follower. 领袖和跟风者的区别就在于创新。",
+        "type": "philosophy",
+        "from": "乔布斯",
+        "created_at": 1723797909,
+        "length": 73
+    },
+    {
+        "uuid": "b8a4d8c3-6b27-437a-a315-f185973d8a56",
+        "sentence": "We're here to put a dent in the universe. Otherwise why else even be here? 活着就是为了改变世界，难道还有其他原因吗？",
+        "type": "philosophy",
+        "from": "乔布斯",
+        "created_at": 1723797909,
+        "length": 96
+    },
+    {
+        "uuid": "ebe7bc69-5fd8-4754-b24a-703ff1a78b68",
+        "sentence": "我希望庆国之民，有真理可循，知礼仪，守仁心，不以钱财论成败，不因权势而屈从，同情弱小，痛恨不平，危难时坚心志，无人处常自省；我希望这世间，再无压迫束缚，凡生于世，都能有活着的权利，有自由的权利，亦有幸福的权利。",
+        "type": "philosophy",
+        "from": "庆余年",
+        "created_at": 1723797909,
+        "length": 105
+    },
+    {
+        "uuid": "29600bb5-5e78-4dd2-95f6-19ad146ce2bc",
+        "sentence": "那一千年完了，撒但必从监牢里被释放，出来要迷惑地上四方的列国，就是歌革和玛各，叫他们聚集争战。他们的人数多如海沙。",
+        "type": "philosophy",
+        "from": "圣经",
+        "created_at": 1723797909,
+        "length": 57
+    },
+    {
+        "uuid": "da608914-06ec-44f1-9587-1372ff8b623a",
+        "sentence": "我们是独立的个体，却不是孤独的存在。",
+        "type": "philosophy",
+        "from": "千里共良宵",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "e321fc97-d66b-45c2-829f-88f76e17c134",
+        "sentence": "最折磨人的或许不是一场惨烈战争，而是烦琐的日常生活。",
+        "type": "philosophy",
+        "from": "亦舒",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "1391b901-6382-46fc-8b78-4f814323e27a",
+        "sentence": "人类从历史中学到的唯一教训，就是人类无法从历史中学到任何教训。",
+        "type": "philosophy",
+        "from": "历史哲学",
+        "created_at": 1723797909,
+        "length": 31
+    },
+    {
+        "uuid": "63572259-52a7-481b-aef2-530a33371327",
+        "sentence": "幸运的人一生都在被童年治愈，不幸的人一生都在治愈童年。",
+        "type": "philosophy",
+        "from": "阿尔弗雷德·阿德勒",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "10f9ccad-71d8-44e4-bff8-410f229853bc",
+        "sentence": "人生没有定数的，社会不会抛弃努力的人，只要努力，人生都会慷慨地馈赠让你满意的礼物！",
+        "type": "philosophy",
+        "from": "知乎",
+        "created_at": 1723797909,
+        "length": 41
+    },
+    {
+        "uuid": "ccb0ca9e-6373-46fa-94f5-e2ef0c8d15e1",
+        "sentence": "不管风吹浪打，胜似闲庭信步。",
+        "type": "philosophy",
+        "from": "毛泽东语录精选",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "a5371305-1d27-409d-8810-9c010684425a",
+        "sentence": "多少事，从来急，天地转，光阴迫，一万年太久，只争朝夕。",
+        "type": "philosophy",
+        "from": "毛泽东语录",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "9db2c8f2-8011-49e0-84c7-2e00881411d2",
+        "sentence": "历史的发展是不以人的意志为转移的。",
+        "type": "philosophy",
+        "from": "毛泽东",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "714eb594-9c8e-4f2d-b9ce-cf0e054de650",
+        "sentence": "没有调查，没有发言权。",
+        "type": "philosophy",
+        "from": "反对本本主义",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "3953efd6-940f-46b2-bce0-f276e92895d9",
+        "sentence": "世界是你们的，也是我们的，但是归根结底是你们的。你们青年人朝气蓬勃，正在兴旺时期，好像早晨八九点钟的太阳。希望寄托在你们身上。",
+        "type": "philosophy",
+        "from": "毛泽东",
+        "created_at": 1723797909,
+        "length": 63
+    },
+    {
+        "uuid": "0ffa09be-d3fd-4d9f-8ebc-5912c88ac4d5",
+        "sentence": "以有涯随无涯，殆已！已而为知者，殆而已矣！",
+        "type": "philosophy",
+        "from": "庄子",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "dcb1144c-dca9-469b-8dd7-3301aabfcfa1",
+        "sentence": "个人能力有大小，但只要有这点精神，就是一个高尚的人，一个纯粹的人，一个有道德的人，一个脱离了低级趣味的人，一个有益于人民的人。",
+        "type": "philosophy",
+        "from": "纪念白求恩",
+        "created_at": 1723797909,
+        "length": 63
+    },
+    {
+        "uuid": "6cb07c6a-31ef-46a5-a622-b94892471d50",
+        "sentence": "很多人都认为别人的东西总好过自己的东西，这或许是想要拥有所有东西的理由。",
+        "type": "philosophy",
+        "from": "网络",
+        "created_at": 1723797909,
+        "length": 36
+    },
+    {
+        "uuid": "7f7eb31b-b074-4ba8-9a67-067cd21f7e51",
+        "sentence": "绝望的人没有故乡。",
+        "type": "philosophy",
+        "from": "加缪手记·第二卷",
+        "created_at": 1723797909,
+        "length": 9
+    },
+    {
+        "uuid": "c8643f07-7867-42dd-a2c2-adc635885065",
+        "sentence": "知识有两种，一种是你知道的，一种是你知道在哪里能找到的！",
+        "type": "philosophy",
+        "from": "塞缪尔·约翰逊",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "c479c96e-a89b-4fb0-b116-0073d2165071",
+        "sentence": "我们在努力扩大自己，以靠近，以触及我们自身以外的世界。",
+        "type": "philosophy",
+        "from": "豪尔赫·路易斯·博尔赫斯",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "0d32308d-e0a6-4cb1-88bf-e41ddd79eec1",
+        "sentence": "吾生三愿，纯朴却激越:一曰渴望爱情，二曰求索知识，三曰悲悯吾类之无尽苦难。",
+        "type": "philosophy",
+        "from": "网络",
+        "created_at": 1723797909,
+        "length": 37
+    },
+    {
+        "uuid": "03b37f4f-1f91-4259-bc60-d31eb836b0ea",
+        "sentence": "人类从历史中学到的唯一教训，就是人类无法从历史中学到任何教训。",
+        "type": "philosophy",
+        "from": "历史哲学",
+        "created_at": 1723797909,
+        "length": 31
+    },
+    {
+        "uuid": "08a09340-171c-4e41-8e19-ca368e2dcaf5",
+        "sentence": "若以色见我，以音声求我，是人行邪道，不能见如来。",
+        "type": "philosophy",
+        "from": "金刚经",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "8959d2ce-364b-4017-b608-05a61f8121e4",
+        "sentence": "无垢清净光，慧日破诸暗，能伏灾风火，普明照世间。",
+        "type": "philosophy",
+        "from": "法华经",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "8d6d3454-e880-4884-8ab8-cb4c1cde587e",
+        "sentence": "谎言重复一千遍就成了真理。",
+        "type": "philosophy",
+        "from": "纳粹德国宣传部长",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "b80d8420-e1b0-4ef1-958c-ec6f6250db7c",
+        "sentence": "后代人的权利远比当代人的欲望更重要。",
+        "type": "philosophy",
+        "from": "《黄石国家公园法》的理念",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "b939bd8d-be2e-448d-89d4-c6035b6ef372",
+        "sentence": "物质决定意识，意识反作用于物质。",
+        "type": "philosophy",
+        "from": "唯物主义哲学",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8be6cd18-52ca-4ac7-9ba9-e83b7f4b7845",
+        "sentence": "实践是检验真理的唯一标准。",
+        "type": "philosophy",
+        "from": "光明日报",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "bca6fd87-208f-4a3f-8363-02463d512a30",
+        "sentence": "我们把世界看错，反说它欺骗了我们。",
+        "type": "philosophy",
+        "from": "飞鸟集",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "ab06ad5a-cdd8-4cec-b215-92085edacc84",
+        "sentence": "一件事物与其自身完全一致。",
+        "type": "philosophy",
+        "from": "逻辑哲学论",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "4948239b-cc6a-4b0a-b0c5-9f20a1c6e5cf",
+        "sentence": "除了没用的肉体自杀和精神逃避，第三种自杀的态度是坚持奋斗，对抗人生的荒谬。",
+        "type": "philosophy",
+        "from": "加缪手记",
+        "created_at": 1723797909,
+        "length": 37
+    },
+    {
+        "uuid": "ef437df1-9d60-42ce-8daf-fcd4b39d1660",
+        "sentence": "巧合是上帝默默操控世界的方式。",
+        "type": "philosophy",
+        "from": "佚名",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "2b66b24c-7fbf-4e82-a5d7-c8bb013a2523",
+        "sentence": "不是所有怪物一开始就是怪物，也不是所有怪物看起来都像怪物。有些人会把怪物的一面放在心里。",
+        "type": "philosophy",
+        "from": "外婆的道歉信",
+        "created_at": 1723797909,
+        "length": 44
+    },
+    {
+        "uuid": "2e7699fc-104b-45c0-a74a-8513bc7d8915",
+        "sentence": "人能够能动地认识世界；人能够能动地改造世界。",
+        "type": "philosophy",
+        "from": "主观能动性",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "9d9dfdd8-07fb-485b-abc4-6b59af03b67f",
+        "sentence": "哲学的基本问题是思维和存在的关系问题。",
+        "type": "philosophy",
+        "from": "哲学的基本问题",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "8121f20a-c377-43b6-9f62-76c470418a6a",
+        "sentence": "木秀于林，风必摧之。如果身边都是木，就是不一样的风景。 鹤立鸡群，倍受排挤。你可以选择离开鸡群。 人生最浪费生命的就是在没有选择时，进入某一个团体一段时间，却非逼着自己浪费时间做些蠢事去合群。 道不同不相为谋，人贵在有自知之明。",
+        "type": "philosophy",
+        "from": "万彦文",
+        "created_at": 1723797909,
+        "length": 114
+    },
+    {
+        "uuid": "ae7d2528-79f1-4dd8-b1da-1312b4e6abca",
+        "sentence": "自身拥有越丰富，他在别人身上所能发现得到的就越少。",
+        "type": "philosophy",
+        "from": "人类的智慧",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "e06ab618-dfee-4ff6-bf56-65ca32f9c479",
+        "sentence": "人性一个最特别的弱点就是：在意别人如何看待自己。",
+        "type": "philosophy",
+        "from": "亚瑟・叔本华",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "76bfb5ba-81e8-4c6f-a488-97e1ab51d939",
+        "sentence": "我们没有永恒的朋友，也没有永恒的敌人，只有永恒的利益。",
+        "type": "philosophy",
+        "from": "亨利·坦普尔",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "325ef4e8-0eb8-48e8-8a38-35656201ea8b",
+        "sentence": "黑色世界唯有东方的曙光。",
+        "type": "philosophy",
+        "from": "Bilibili",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "c5f21116-4ec0-4653-ab24-85b27f8feca3",
+        "sentence": "Stay hungry, Stay foolish.",
+        "type": "philosophy",
+        "from": "乔布斯斯坦福大学毕业演讲",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "f172ec0d-ecc2-4e6a-b6f8-838840bb8e93",
+        "sentence": "甲之蜜糖，乙之砒霜。",
+        "type": "philosophy",
+        "from": "曼陀罗",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "03c9740f-9cbf-4e9c-9d5d-f0abe56bf2f8",
+        "sentence": "生命是一团欲望，欲望不满足便痛苦，满足便无聊。人生就在痛苦和无聊之间摇摆。",
+        "type": "philosophy",
+        "from": "叔本华",
+        "created_at": 1723797909,
+        "length": 37
+    },
+    {
+        "uuid": "141eaf87-1bb2-477e-87f2-5b70d2af8449",
+        "sentence": "物质与意识的辩证关系：物质决定意识，意识反作用于物质。",
+        "type": "philosophy",
+        "from": "唯物主义哲学",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "76849e60-7867-4189-ad0f-be5d592232a5",
+        "sentence": "眼睛是心灵的窗户。",
+        "type": "philosophy",
+        "from": "达芬奇",
+        "created_at": 1723797909,
+        "length": 9
+    },
+    {
+        "uuid": "807a5e43-c26f-4746-b403-d7d59f7d2567",
+        "sentence": "我以为别人尊重我，是因为我很优秀。后来才明白，别人尊重我，是因为别人很优秀。",
+        "type": "philosophy",
+        "from": "理解尊重",
+        "created_at": 1723797909,
+        "length": 38
+    },
+    {
+        "uuid": "208eff93-dac1-4ee2-ad02-3f12697c28c5",
+        "sentence": "君子不器。",
+        "type": "philosophy",
+        "from": "论语·为政",
+        "created_at": 1723797909,
+        "length": 5
+    },
+    {
+        "uuid": "ff70abc8-fea3-4199-a315-d565865c2dbd",
+        "sentence": "人生而自由，却无往不在枷锁中。",
+        "type": "philosophy",
+        "from": "社会契约论",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "a706ab25-0e7c-4734-90be-a876042f5b3c",
+        "sentence": "所谓辉煌的人生，不过是欲望的囚徒。",
+        "type": "philosophy",
+        "from": "网络",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "0e807264-62d9-4725-98e8-4cc0ece78d8d",
+        "sentence": "我们的科学永远只是找到近似真理。",
+        "type": "philosophy",
+        "from": "爱因斯坦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "41bb2b55-0180-4a35-b194-da400c8b8c67",
+        "sentence": "谨记自己总会死去，是让自己避免陷入“人生有所失”思考的最佳方法。",
+        "type": "philosophy",
+        "from": "乔布斯名言",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "233de2c6-db47-410e-99de-d6bfb03ebe74",
+        "sentence": "即使人生是一场悲剧，也应该笑着把人生演完。",
+        "type": "philosophy",
+        "from": "查拉图斯特如是说",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "888ee2ab-e9cf-4707-89f7-3ae85e9123ab",
+        "sentence": "师者，所以传道授业解惑也。",
+        "type": "philosophy",
+        "from": "师说",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "66e53585-93b1-4f90-9290-241885882406",
+        "sentence": "因为不可能，所以才值得相信。",
+        "type": "philosophy",
+        "from": "浮士德",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "27ac80f2-03c0-438f-a7df-45f42d9c63ed",
+        "sentence": "人类侥幸拥有了智慧，就应该善用它。",
+        "type": "philosophy",
+        "from": "意林",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "f801b172-5a84-46ea-ac3f-25ff3e3511a8",
+        "sentence": "虽然人生在世有种种不如意，但你仍可以在幸福与不幸中做选择。",
+        "type": "philosophy",
+        "from": "写给新的一年",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "4757d449-b99e-4771-b30f-510a6627c1bc",
+        "sentence": "我的辫子长在头上，诸君的辫子长在心里。",
+        "type": "philosophy",
+        "from": "觉醒年代",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "44f87561-ca0a-42b0-82f6-fde6a3662659",
+        "sentence": "我们登上并非我们所选择的舞台，演出并非我们所选择的剧本。",
+        "type": "philosophy",
+        "from": "Enchiridion",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "0b8e157f-1f06-40d1-8db5-4fb4060c3ff0",
+        "sentence": "理性的人追求的并非快乐，而只是避免痛苦。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "e59828a4-54b0-487b-a174-614dff5e7900",
+        "sentence": "从来不会生气的人，注定终生遭受欺凌和压制，直至被摧毁和消灭。",
+        "type": "philosophy",
+        "from": "少有人走的路：心智成熟的旅程",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "7253c705-842d-4b08-a205-504e0aa061ec",
+        "sentence": "勇气，并不意味着永不恐惧，而是面对恐惧时能够坦然行动，克服畏缩心理，大步走向未知的未来。",
+        "type": "philosophy",
+        "from": "少有人走的路：心智成熟的旅程",
+        "created_at": 1723797909,
+        "length": 44
+    },
+    {
+        "uuid": "0c682352-e9bd-4f60-8b50-fafea4b3e418",
+        "sentence": "君不见，教堂的梁柱，它们各自分开耸立，却能支撑教堂不倒。君不见，橡树与松柏，也不在彼此的阴影中成长。",
+        "type": "philosophy",
+        "from": "少有人走的路：心智成熟的旅程",
+        "created_at": 1723797909,
+        "length": 50
+    },
+    {
+        "uuid": "3aa489bd-df62-41e7-b719-308ae0cd1c70",
+        "sentence": "很多人都只会观看，而不会思考。他们如果手边没有雪茄的话，就会用制造噪音来感觉自己的存在。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 44
+    },
+    {
+        "uuid": "7fd3559f-bcbb-4980-98d5-5c5ef4be6214",
+        "sentence": "如果我们对一个人的本质加以彻底谴责的话，那这个人唯一的选择就是视我们为敌人。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 38
+    },
+    {
+        "uuid": "bc68259b-d297-4f01-9da6-c3dcfe373f3f",
+        "sentence": "野蛮人之间人吃人，文明人之间人骗人。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "13d76c92-0bc8-4b87-a577-47aada4aa473",
+        "sentence": "如果预计中的不幸没有发生的话，我们就会收获意外的喜悦。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "c157191a-1ced-42d5-93a5-f958401500af",
+        "sentence": "哪怕一百个愚笨的人在一起聚会，也无法产生一个智慧的人。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "f070ad41-4c25-412a-a488-7b3f20c81740",
+        "sentence": "只有当不幸真的到来时，我们才会怀念和渴望那些逝去的美好时光。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "2a0b9c39-d627-4973-8466-70d0c42819bf",
+        "sentence": "对于我们的幸福来说，别人的看法在本质上来讲并不十分重要。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "cb0f96c3-0bc3-423f-9350-badd1cdc0644",
+        "sentence": "我们感到不满的原因就在于我们试图不断地提高自己的要求。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "06bc54fc-a2c9-4310-aae1-6d061f4ccc21",
+        "sentence": "当一个人的意识中还不存在对某种东西的需求时，他就不会感到这方面的缺乏。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 35
+    },
+    {
+        "uuid": "eb954628-8503-4feb-ae78-45688531ea1e",
+        "sentence": "人的精神思想方面的优势越大，给无聊留下的空间就越小。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "7489c094-b5ed-47c7-9bc7-1b42d10663e4",
+        "sentence": "命运负责洗牌和发牌，而我们只能出牌。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "07deb636-7293-4c7e-b213-9eae965ee21b",
+        "sentence": "不管人生呈现出什么样貌，人生的构成要素都是一样的。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "9d36cea6-6c84-4ce9-83e6-9eeb3e688307",
+        "sentence": "忘掉一个人的劣根性就像把千辛万苦赚来的钱扔掉一样。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "ba07da7f-2b1c-4862-9041-4b67a6849d91",
+        "sentence": "如果一个人表现得粗鲁、没有礼貌，那他就像脱光了衣服，赤身裸体地出现在人前。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 37
+    },
+    {
+        "uuid": "3f6aad64-bbee-40b0-9dc1-a2c5ff7d0c65",
+        "sentence": "一个人的自身越是丰富，就越难以忍受世俗常规的安排。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "a2c62498-6818-471b-9742-d242e941f3b2",
+        "sentence": "装作拥有某样品质，实际上就等于承认了自己并没有这样品质。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "329c6602-d93c-4a91-9b44-957d0216c993",
+        "sentence": "人生中的各种事件就像万花筒里的景象一样，每次转动都能看到不一样的画面，但实际上，展现在我们眼前的是同一个万花筒。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 56
+    },
+    {
+        "uuid": "a3a1f0a2-2623-4cfc-a8f0-24cceca83783",
+        "sentence": "最值得一个人骄傲的实际上是他的精神思想素质，因为人相比于动物的优势就体现在这一方面。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 42
+    },
+    {
+        "uuid": "1a30f0c5-e7ba-4079-b456-7757d0df79e7",
+        "sentence": "如果很长时间不见面，就连我们最好的朋友也会在时间的流逝中逐渐变成抽象的概念。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 38
+    },
+    {
+        "uuid": "e4547371-2add-4424-b7ae-2bfc7212e1a0",
+        "sentence": "当你凝望深渊时，深渊也在凝望着你。与魔鬼战斗的人，谨防自身变成魔鬼。",
+        "type": "philosophy",
+        "from": "善恶的彼岸",
+        "created_at": 1723797909,
+        "length": 34
+    },
+    {
+        "uuid": "74ad063f-972a-412e-b57e-801270de2e63",
+        "sentence": "只要结局有可能变好，我们就不能胆怯，就像只要能看到一点蓝天，就不能对天气绝望。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 39
+    },
+    {
+        "uuid": "87c0814f-37a8-41f1-8bf5-c6e9210ae957",
+        "sentence": "就算天塌下来变成一片废墟，他的脸色也不会有丝毫变化。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "51d98fb0-8558-4e2a-bd03-f4828a2e8ca6",
+        "sentence": "青年时期，他们觉得人群遗弃了自己；成年之后，却觉得自己逃离了人群。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 33
+    },
+    {
+        "uuid": "8d91f9bb-903d-47d3-b079-64f252022d67",
+        "sentence": "好比一年中的春天是悠长而烦闷的，生命的春天也一样漫长而令人烦躁。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "3a7b711f-130b-46ef-bed2-2681a0ea1bf2",
+        "sentence": "一年中和一生中的秋天，时光很短暂，但是更加晴朗而缺少变化。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "9709cfec-c599-4224-ae6c-9dd1c048cfd7",
+        "sentence": "无论我们能活多久，我们能够享受的只有无法分割的此刻，此外别无其他。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 33
+    },
+    {
+        "uuid": "78e96c5e-d142-41fe-a862-373c754cd037",
+        "sentence": "那些根据世俗标准制定的伟大或渺小，尊贵或低微，没有太大的差别。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 31
+    },
+    {
+        "uuid": "d39b658b-4a79-4180-897a-0996479e7c65",
+        "sentence": "很多事只是最初看起来有意义，但经过多次重复就慢慢失去了意义。",
+        "type": "philosophy",
+        "from": "人生的智慧",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "7ffc39f7-1916-4073-b7c7-bc652d5f6aad",
+        "sentence": "知识虽然可以带来幸福，但假如把它压缩成药丸子灌下去，就丧失了乐趣。",
+        "type": "philosophy",
+        "from": "沉默的大多数",
+        "created_at": 1723797909,
+        "length": 33
+    },
+    {
+        "uuid": "75ae745b-3605-4a63-8e22-733638dcb7c7",
+        "sentence": "认真的思索，真诚的明辨是非，有这种态度，大概可算是善良吧。",
+        "type": "philosophy",
+        "from": "沉默的大多数",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "3be70023-3fdc-401d-b997-d0069fe0981b",
+        "sentence": "信心这个东西，什么时候都像个高楼大厦，但是里面会长白蚁。",
+        "type": "philosophy",
+        "from": "沉默的大多数",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "52024f67-9261-43c6-bcbf-bde5875317ac",
+        "sentence": "思索是一道大门，通向世界上没有的东西，通到现在人类想不到的地方。",
+        "type": "philosophy",
+        "from": "沉默的大多数",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "702afc1d-b7d5-4bf6-966e-d141c9d278b3",
+        "sentence": "千万丈的大厦总要有片奠基石，最初的爱好无可替代。",
+        "type": "philosophy",
+        "from": "我的精神家园",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "d0a9218d-ef85-426b-ba4d-2bcdd5fbb123",
+        "sentence": "似水流年是一个人所有的一切，只有这个东西，才真正归你所有。",
+        "type": "philosophy",
+        "from": "似水流年",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "a06cd0dc-aefb-448f-8ba6-098290e8c70e",
+        "sentence": "人的一切痛苦，本质上都是对自己无能的愤怒。",
+        "type": "philosophy",
+        "from": "意林",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "ff001275-655d-4b3f-bb87-da92c58562d0",
+        "sentence": "那些听不见音乐的人认为那些跳舞的人疯了。",
+        "type": "philosophy",
+        "from": "笑：论滑稽的意义",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "04f0fedb-3b26-42cc-b66f-0849befb0da1",
+        "sentence": "纵使天光终将熄灭，我们也要歌颂太阳。",
+        "type": "philosophy",
+        "from": "我来到这世上为的是看太阳",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "2b2b1143-7a72-4b44-b900-f4d840d00539",
+        "sentence": "我们是圣徒，是智者，是行旅之人；我们如赶路的马伕额触天涯，我们即将奔赴一场浩劫，却如赴盛宴。",
+        "type": "philosophy",
+        "from": "周天嘉",
+        "created_at": 1723797909,
+        "length": 46
+    },
+    {
+        "uuid": "42e3a36a-8bd1-4261-b6bf-45441c579bb7",
+        "sentence": "学而不厌，诲人不倦。",
+        "type": "philosophy",
+        "from": "论语·述而",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "3357b7c7-e362-46a1-9e90-667fb8822134",
+        "sentence": "为者常成，行者常至。",
+        "type": "philosophy",
+        "from": "晏子春秋·内篇杂下",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "cf5e9033-ff65-45cf-9c85-c65ccaa75508",
+        "sentence": "出入相友，守望相助。",
+        "type": "philosophy",
+        "from": "每日一习话",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "b907d04b-fd09-4fa7-8df4-a3b5ef24c8c7",
+        "sentence": "行百里者半九十。",
+        "type": "philosophy",
+        "from": "战国策·秦策五·谓秦王",
+        "created_at": 1723797909,
+        "length": 8
+    },
+    {
+        "uuid": "97ad8695-a934-44d0-8089-8b22ef65fca2",
+        "sentence": "有志者，事竟成。",
+        "type": "philosophy",
+        "from": "后汉书·耿弇传",
+        "created_at": 1723797909,
+        "length": 8
+    },
+    {
+        "uuid": "097df39d-b3d6-49f2-9843-a5e39a1fdced",
+        "sentence": "取法于上，仅得为中；取法于中，故为其下。",
+        "type": "philosophy",
+        "from": "每日一习话",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "18e51dc9-9e45-4b2c-b204-43bd5ee4da14",
+        "sentence": "All is not gold that glitters，But gold will glitter forever。",
+        "type": "philosophy",
+        "from": "尼采",
+        "created_at": 1723797909,
+        "length": 60
+    },
+    {
+        "uuid": "39e385c5-90e9-4482-9f43-fa172e9fb0b7",
+        "sentence": "生活中最重要的事情：不是胜利，而是努力；不是征服，而是奋力拼搏。",
+        "type": "philosophy",
+        "from": "Pierre de Coubertin",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "c39b2f1f-6e4c-4767-980a-093e0ade52ef",
+        "sentence": "判断一个人是否具备“换位思考”的能力有一个好方法，那就是看他怎样向没有技术背景的人解释技术问题。",
+        "type": "philosophy",
+        "from": "黑客与画家",
+        "created_at": 1723797909,
+        "length": 48
+    },
+    {
+        "uuid": "dec41f6e-0c9a-459b-81f1-f13d4f10126c",
+        "sentence": "遗忘比绝望更强有力。",
+        "type": "philosophy",
+        "from": "西方哲学",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "93eb67be-7305-4c59-88a3-5cb95776ce5c",
+        "sentence": "生活中最重要的不是凯旋，而是奋斗。",
+        "type": "philosophy",
+        "from": "人民日报",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "683b35a5-aa4d-425d-9346-fbed0ec0c34d",
+        "sentence": "运伟大之思者，必行伟大之迷途。",
+        "type": "philosophy",
+        "from": "海德格尔",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "4b88b6b5-f750-4f3e-9625-76ae184d3b9b",
+        "sentence": "一点星光，在心上就能反射出太阳。",
+        "type": "philosophy",
+        "from": "星光效应",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "120362ef-a06e-4b99-b26a-736874975e07",
+        "sentence": "不要胆怯，如果有死者与你擦肩而过，同们，平静地对视吧，无数人的忧伤，使你与众不同。",
+        "type": "philosophy",
+        "from": "有何胜利可言？挺住意味着一切",
+        "created_at": 1723797909,
+        "length": 41
+    },
+    {
+        "uuid": "5c13f7b3-06ca-4533-9001-f69c226d8131",
+        "sentence": "我们所爱之物昭示着我们究竟是谁。",
+        "type": "philosophy",
+        "from": "托马斯·阿奎纳",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3661a079-a3a8-4df4-ba88-6b35bd5a574c",
+        "sentence": "我们等待着戈多，在等待的过程中发现戈多就是等待本身。",
+        "type": "philosophy",
+        "from": "王希明",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "9209a2c6-9417-4958-8514-f6555dfa5992",
+        "sentence": "学习并不等于认知，有学问的人和有认知的人是不同的，记忆造就了前者，哲学造就了后者。",
+        "type": "philosophy",
+        "from": "基督山伯爵",
+        "created_at": 1723797909,
+        "length": 41
+    },
+    {
+        "uuid": "2dc4e88c-c26a-4210-89b4-ce44cecfc2f6",
+        "sentence": "博学而笃志，切问而近思。",
+        "type": "philosophy",
+        "from": "论语·子张",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "26831650-5cd0-4038-a8e3-50d01b21a0c0",
+        "sentence": "时间是存在者的时间。",
+        "type": "philosophy",
+        "from": "存在与时间",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "33fc9833-a5ef-4292-bf5c-a9d8c250caff",
+        "sentence": "你站在桥上看风景，看风景的人在楼上看你。明月装饰了你的窗子，你装饰了别人的梦。",
+        "type": "philosophy",
+        "from": "断章",
+        "created_at": 1723797909,
+        "length": 39
+    },
+    {
+        "uuid": "ec7817e7-d0c7-4930-9865-986bf57fb5df",
+        "sentence": "且视他人之疑目如盏盏鬼火，大胆地去你的夜路。",
+        "type": "philosophy",
+        "from": "病隙碎笔",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "bc0f0489-00c9-424e-9d36-b93e73f59a31",
+        "sentence": "你可以期待太阳从东方升起，而风却随心所欲地从四面八方吹来。",
+        "type": "philosophy",
+        "from": "萨特",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "ca3c71ed-56a8-459f-940b-232a7afe85dd",
+        "sentence": "每一个不曾起舞的日子，都是对生活的辜负！",
+        "type": "philosophy",
+        "from": "尼采",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "ebae6c3a-3fa0-4f2d-a20e-127f315240ef",
+        "sentence": "未经审视的人生是不值得过的。",
+        "type": "philosophy",
+        "from": "苏格拉底",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "cc2cb613-8241-48b4-891d-b34c126085bb",
+        "sentence": "纵然变化，依然故我。",
+        "type": "philosophy",
+        "from": "墓志铭",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "9fdccb64-fde6-4094-8ff6-84c1997c0e5c",
+        "sentence": "I have only made this letter rather long because I have not had time to make it shorter.",
+        "type": "philosophy",
+        "from": "信件",
+        "created_at": 1723797909,
+        "length": 88
+    },
+    {
+        "uuid": "4081df88-025c-4589-a3de-6c4c71f2eaaf",
+        "sentence": "资本来到世间，从头到脚每个毛孔都滴着血和肮脏的东西。",
+        "type": "philosophy",
+        "from": "资本论",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "45c1030d-418a-4166-877a-c8e1d2b0a24b",
+        "sentence": "星星之火，可以燎原。",
+        "type": "philosophy",
+        "from": "毛主席语录",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "82e757c7-c4cb-46a9-8321-1ed4862320bb",
+        "sentence": "谁是我们的敌人，谁是我们的朋友，这是革命的首要问题。",
+        "type": "philosophy",
+        "from": "毛主席语录",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "d1703abc-3e96-47a7-a125-21ec93de7bb8",
+        "sentence": "好好学习，天天向上。",
+        "type": "philosophy",
+        "from": "毛主席语录",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "4cebb640-d104-4824-a136-be3ac5067cc8",
+        "sentence": "无产阶级在这个革命中失去的只是锁链，他获得的将是整个世界。",
+        "type": "philosophy",
+        "from": "共产党宣言",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "ac3b87a1-2c8a-4f2e-bff7-fb464150c13f",
+        "sentence": "内心湛然，则无往而不乐。",
+        "type": "philosophy",
+        "from": "人生不过如此",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "27b403b3-7daf-41da-9175-7a171c8ed16a",
+        "sentence": "每一个不曾起舞的日子，都是对生命的辜负。",
+        "type": "philosophy",
+        "from": "尼采",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "f4d9fe26-d69d-43c6-a812-735fd263be2b",
+        "sentence": "这个世纪疯狂，没人性，腐败；你却一直清醒，温柔，一尘不染。",
+        "type": "philosophy",
+        "from": "弗朗索瓦丝·萨冈",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "932bccde-d411-4cdb-9eb7-9230ac25c60d",
+        "sentence": "人生于我，一场豪赌而已。",
+        "type": "philosophy",
+        "from": "赡养人类",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "ea769321-01aa-477a-a234-4069ac91b517",
+        "sentence": "明月也不曾记得它点亮过世界！",
+        "type": "philosophy",
+        "from": "彭焱To罗茹茹",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "5e3750b8-3f1a-442d-9909-19ec7b58c421",
+        "sentence": "自从厌倦于追寻，我已学会一觅即中；自从一股逆风袭来，我已能抗御八面来风，驾舟而行。",
+        "type": "philosophy",
+        "from": "形而上之弗里德里希之凌晨",
+        "created_at": 1723797909,
+        "length": 41
+    },
+    {
+        "uuid": "912de72d-b99b-4629-adf1-8aab68e367c5",
+        "sentence": "行远自迩，登高自卑。",
+        "type": "philosophy",
+        "from": "礼记",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "3d8ad24a-00aa-4de3-a6a0-6d97ce6b580b",
+        "sentence": "那美好的仗已经打了，应行的路已经行尽，当守的道已经守住，自从之后，有正义的冠冕为你存留。",
+        "type": "philosophy",
+        "from": "新约·提摩太后书",
+        "created_at": 1723797909,
+        "length": 44
+    },
+    {
+        "uuid": "3c149b5a-eccf-47af-bc3f-1f5a45215385",
+        "sentence": "比起通过平分秋色的两股势力坚定地握手言和，由站在绝对优势地位的人来掌控局势所造就的所谓和平，这才是人类社会的现实！",
+        "type": "philosophy",
+        "from": "美国总统",
+        "created_at": 1723797909,
+        "length": 57
+    },
+    {
+        "uuid": "7c962698-10fc-4619-9967-9f839ccde449",
+        "sentence": "丢掉幻想，准备斗争。",
+        "type": "philosophy",
+        "from": "毛泽东选集",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "b7ededa3-55ca-410b-b849-cc675d13d9c2",
+        "sentence": "剃刀边缘怎能起造伽蓝。",
+        "type": "philosophy",
+        "from": "爱默生家的恶客",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "da71859c-55fa-49a2-b342-95d500b80bb2",
+        "sentence": "芝兰生于深林，不以无人而不芳；君子修道立德，不为穷困而改节。",
+        "type": "philosophy",
+        "from": "孔子家语·在厄",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "8b0019d7-322b-464a-9c20-b61fa455e93d",
+        "sentence": "凡是值得思想的事情，没有不是被人思考过的；我们必须做的只是试图重新加以思考而已。",
+        "type": "philosophy",
+        "from": "歌德",
+        "created_at": 1723797909,
+        "length": 40
+    },
+    {
+        "uuid": "74c6998b-8b70-4b1a-88a3-afd6723348db",
+        "sentence": "爱，就像你一觉醒来看见的晨雾，那时，太阳还未升起；就是那么一会儿，它们就消失了。",
+        "type": "philosophy",
+        "from": "查希尔",
+        "created_at": 1723797909,
+        "length": 40
+    },
+    {
+        "uuid": "faeb952e-fdc0-4025-971a-4d3d914ccdc6",
+        "sentence": "忧郁是因为自己无能，烦恼是由于欲望得不到满足，暴躁是一种虚怯的表现。",
+        "type": "philosophy",
+        "from": "三个火枪手",
+        "created_at": 1723797909,
+        "length": 34
+    },
+    {
+        "uuid": "6314bf59-5691-459b-977f-d6bed9387491",
+        "sentence": "大风可以吹起一张白纸，却无法吹走一只蝴蝶，因为生命的力量在于不顺从。",
+        "type": "philosophy",
+        "from": "冯骥才",
+        "created_at": 1723797909,
+        "length": 34
+    },
+    {
+        "uuid": "5db31371-3b57-4f1c-a9e2-b163136fac17",
+        "sentence": "一个知识越贫乏的人，越是拥有一种莫名奇怪的勇气和自豪感，因为知识越贫乏，你所相信的东西就越绝对，你根本没有听过与此相对立的观点。",
+        "type": "philosophy",
+        "from": "罗翔说刑法",
+        "created_at": 1723797909,
+        "length": 64
+    },
+    {
+        "uuid": "2d919007-25a9-4cfb-a412-32ca26da202b",
+        "sentence": "不知道从什么时候开始，什么东西上都会有个日期，秋刀鱼会过期，肉罐头会过期，连保鲜纸都会过期，我开始怀疑，还有什么东西是不会过期的？",
+        "type": "philosophy",
+        "from": "重庆森林",
+        "created_at": 1723797909,
+        "length": 65
+    },
+    {
+        "uuid": "2c4c5c6b-cf85-4bb0-845b-5eeb7a2f8348",
+        "sentence": "不要谈什么天分、运气，你需要的是一个截稿日，以及一个不交稿就能打爆你狗头的人，然后你就会被自己的才华吓到。",
+        "type": "philosophy",
+        "from": "黑镜",
+        "created_at": 1723797909,
+        "length": 53
+    },
+    {
+        "uuid": "5d6f2daa-a543-44b1-819b-2e54993b6c64",
+        "sentence": "生命中，再无聊的时光，也都是限量版。",
+        "type": "philosophy",
+        "from": "英语杂刊",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "5970ecff-9b7e-4e46-9285-8614837e276d",
+        "sentence": "为学日益，为道日损。",
+        "type": "philosophy",
+        "from": "道德经",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "68ff73ef-f3eb-4d88-9f5f-f2e537081d65",
+        "sentence": "生命如同寓言，其价值不在于长短，而在于内容。",
+        "type": "philosophy",
+        "from": "塞涅卡",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "ddf73cd7-d180-43ef-8e47-de7d91113778",
+        "sentence": "当别人还在沉睡的时候，你就出发吧。当别人还在挣扎的时候，你就到达吧。",
+        "type": "philosophy",
+        "from": "我不惧怕成为这样强硬的姑娘",
+        "created_at": 1723797909,
+        "length": 34
+    },
+    {
+        "uuid": "357ca39c-6a39-4766-9f39-ffd65a825664",
+        "sentence": "悲剧的魅力，在于他毁灭的美；悲剧的不幸，在于它往往不仅仅是悲剧，而且是永远的生活。",
+        "type": "philosophy",
+        "from": "骆驼祥子",
+        "created_at": 1723797909,
+        "length": 41
+    },
+    {
+        "uuid": "7e70c2f7-a061-43a5-a91f-17c9e390bbde",
+        "sentence": "在一切能够接受法律支配的人类的状态中，哪里没有法律，那里就没有自由。",
+        "type": "philosophy",
+        "from": "百度",
+        "created_at": 1723797909,
+        "length": 34
+    },
+    {
+        "uuid": "965ab736-7a47-478f-ad0b-a9386a01d9eb",
+        "sentence": "你背朝太阳，就只能看到自己的影子。",
+        "type": "philosophy",
+        "from": "纪伯伦语录",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "a26d28f0-df6a-4ac1-b6fc-be532730277e",
+        "sentence": "吾尝终日不食，终夜不寝，以思无益，不如学也。",
+        "type": "philosophy",
+        "from": "论语",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "c9c844c3-a67d-4371-a0a6-beb53f894ba5",
+        "sentence": "做好一切准备，然后志得意满地去一件每一件事对于我这种普通人来讲，是一种无法得到的奢侈品，更多的时候就是随机应变，来什么是什么。",
+        "type": "philosophy",
+        "from": "摸鱼事务所",
+        "created_at": 1723797909,
+        "length": 63
+    },
+    {
+        "uuid": "72c78e69-acae-478f-99d6-3e2266ede784",
+        "sentence": "如果你能在浪费时间中获得乐趣，就不算浪费时间。",
+        "type": "philosophy",
+        "from": "罗素",
+        "created_at": 1723797909,
+        "length": 23
+    },
+    {
+        "uuid": "2cfaa44d-6153-48c6-bd09-984019e9f33d",
+        "sentence": "应该在肩膀上长着自己的脑袋。",
+        "type": "philosophy",
+        "from": "弗拉基米尔.伊里奇.列宁",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "56a3a02e-2393-4377-b73d-bcdc3abcc7a2",
+        "sentence": "批判的武器当然不能代替武器的批判。",
+        "type": "philosophy",
+        "from": "〈黑格尔法哲学批判〉导言",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "94204907-da61-41c3-96a8-bde9fef766b1",
+        "sentence": "圣人不死，大盗不止。",
+        "type": "philosophy",
+        "from": "庄子·外篇·胠箧第十",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "facf6c66-677b-4a5b-86ae-1a65ae7c39d5",
+        "sentence": "青年是我们的未来，是我们的希望。青年应当接替我们老年人。青年应当举起我们的旗帜直到胜利的终点。",
+        "type": "philosophy",
+        "from": "斯大林送给青年的一句话",
+        "created_at": 1723797909,
+        "length": 47
+    },
+    {
+        "uuid": "7ecf28de-9447-4cbd-b0c0-81510791e7ea",
+        "sentence": "只要再多走一小步，仿佛是向同一方向迈的一小步，真理变会变成错误。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "40a26594-a9b7-4abb-9816-746ed924ae9e",
+        "sentence": "我们不需要死读硬记，我们需要用基本的知识来发展和增进每个学习者的思考力。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 36
+    },
+    {
+        "uuid": "f5d0e89f-683f-4b0d-a305-c0668bd39163",
+        "sentence": "谁不和我们一起就是反对我们，中立的人最危险。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "9b85ef33-be9f-4215-b441-de63e1e82a3d",
+        "sentence": "必须在敌军还分散的时候，出其不意地袭击他们。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "8290f2da-6bf0-42ad-b58e-bd2b5c8f3235",
+        "sentence": "判断一个人，不是根据他自己的表白或对自己的看法，而是根据他的行动。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 33
+    },
+    {
+        "uuid": "f883f35b-1e7e-4325-a7bb-3401b65ca25c",
+        "sentence": "忘记了过去，就意味着背叛！",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "f666f65f-5953-4c3c-a7d8-75580054913a",
+        "sentence": "欺骗的友谊是痛苦的创伤，虚伪的同情是锐利的毒箭。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "a27466f8-5a97-4af1-a7f9-ee8b1cecb291",
+        "sentence": "赢得了时间就是赢得了一切。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "f073aa63-cf20-4869-8341-342a84f7e6c5",
+        "sentence": "任何一件事都具有两面性。",
+        "type": "philosophy",
+        "from": "弗拉基米尔·伊里奇·列宁",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b655d9ef-a5f5-4b1c-a63a-02e6dbfca52b",
+        "sentence": "都说人无远虑必有近忧，这句话简单来讲就是人这一辈子就没什么安生的日子。",
+        "type": "philosophy",
+        "from": "摸鱼事务所",
+        "created_at": 1723797909,
+        "length": 35
+    },
+    {
+        "uuid": "b94e494d-eca3-49be-9ce3-adcb33b67028",
+        "sentence": "我就像这个世界一样，这个世界是不会变的，我不如这个世界，我会变。",
+        "type": "philosophy",
+        "from": "摸鱼事务所",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "f0a86c29-192f-4662-900a-215c59b81f25",
+        "sentence": "忘情不如情忘，绝念不如念绝。",
+        "type": "philosophy",
+        "from": "有缘",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "ee8b81c6-2aff-4947-a851-9504226ca5cc",
+        "sentence": "偶尔的停顿和修整，对于人生是非常必要的。",
+        "type": "philosophy",
+        "from": "随记",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "c1a6a781-06ca-4f77-923f-813150e2a0e4",
+        "sentence": "一棵树对人来说，只有削去了枝叶，成为了一颗原木，才是有用的，人成长的过程便是长出枝叶然后被削去的过程。",
+        "type": "philosophy",
+        "from": "夜羊社",
+        "created_at": 1723797909,
+        "length": 51
+    },
+    {
+        "uuid": "921620c5-fefd-418e-b531-5588a53ecc0a",
+        "sentence": "每个优秀的人，都有一段沉默的时光，那段时光，是付出了很多努力，却得不到结果的日子，我们把它叫做扎根。",
+        "type": "philosophy",
+        "from": "习近平",
+        "created_at": 1723797909,
+        "length": 50
+    },
+    {
+        "uuid": "92438075-06d4-47fd-94da-24df670ca4e5",
+        "sentence": "奋斗的目标就是为了躺平，就是为了过上不被闹钟叫醒的日子。",
+        "type": "philosophy",
+        "from": "余华",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "55cedd93-b88a-456f-bb80-6f9ebd65596e",
+        "sentence": "生活百般滋味，人生需要笑对。",
+        "type": "philosophy",
+        "from": "佚名",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "6301bc24-3d25-444f-a3d0-0d42ace0723e",
+        "sentence": "人一生下来就会哭，后来才学会笑。所以忧伤是一种本能，而快乐是一种能力。",
+        "type": "philosophy",
+        "from": "日历",
+        "created_at": 1723797909,
+        "length": 35
+    },
+    {
+        "uuid": "20d1e1cc-aab7-4ba6-a30d-c58364a21a1b",
+        "sentence": "天欲使其灭亡，必先使其疯狂。",
+        "type": "philosophy",
+        "from": "佚名",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "6c0132ae-3380-494a-842f-65f8252a4b3f",
+        "sentence": "真理是普遍的，它不属于我一个人，而为大家所有；真理占有我，而不是我占有真理。我只有构成我的精神个性的形式。",
+        "type": "philosophy",
+        "from": "评普鲁士最近的书报检查令",
+        "created_at": 1723797909,
+        "length": 53
+    },
+    {
+        "uuid": "e55feb03-6de3-4147-a187-8c675bb0c790",
+        "sentence": "哲学家们只是用不同的方式解释世界，而问题在于改变世界。",
+        "type": "philosophy",
+        "from": "关于费尔巴哈的提纲",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "f3292212-7dde-49c0-a02c-54cc414a8920",
+        "sentence": "世界是一场空虚的宇宙，有时候仍像是一个梦。",
+        "type": "philosophy",
+        "from": "少女诗人小冰",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "716e5aa5-2881-4b13-87c8-96ca43aa3407",
+        "sentence": "意义这二字是没有标准的，人生本没有意义，所有的意义是个人自己赋予的，你觉得有意义便有意义。",
+        "type": "philosophy",
+        "from": "一库",
+        "created_at": 1723797909,
+        "length": 45
+    },
+    {
+        "uuid": "fef95f84-e0a9-486f-adb7-9b34d50f1cea",
+        "sentence": "我乃死，我乃生。我为暗，我亦为光。",
+        "type": "philosophy",
+        "from": "脑叶公司",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "b080b851-7a15-4d2d-9359-2aa6773b3734",
+        "sentence": "死亡不属于工人阶级！",
+        "type": "philosophy",
+        "from": "列宁全集",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "a356d170-1a8b-4e22-ba36-2115811a7a15",
+        "sentence": "须知政权是由枪杆子中取得的。",
+        "type": "philosophy",
+        "from": "八七会议报告",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "d03161da-8dd9-41f6-bb0f-f10cb4239b42",
+        "sentence": "摆在我们无产阶级面前的有两条路，一条是胜利，一条是死亡。死亡不属于无产阶级！",
+        "type": "philosophy",
+        "from": "列宁全集",
+        "created_at": 1723797909,
+        "length": 38
+    }
+]

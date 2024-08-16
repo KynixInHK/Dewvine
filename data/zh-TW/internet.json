@@ -1,0 +1,4306 @@
+[
+    {
+        "uuid": "3b8dfe66-bc32-4659-95b6-2397cd183d5e",
+        "sentence": "流浪去吧，總會在世界的一角找到願意懂你的人。",
+        "type": "internet",
+        "from": "幾米",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "b72354a1-4222-41a9-bba7-27b822f2740c",
+        "sentence": "我們在年少時並不知道，有些樂章一旦開始，唱的就是曲終人散。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "322793fa-24fa-4bb2-8e11-ae9dbeff51b2",
+        "sentence": "故鄉的雲。上古的玉。隨手的詩。十九歲的你。",
+        "type": "internet",
+        "from": "可遇不可求的事",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "d44bec8b-efc9-4c41-ae5c-809f9c3f59e4",
+        "sentence": "記得當時年紀小，你愛賣萌我愛笑。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "606e77b4-b09f-4a71-ae07-3d15961fe723",
+        "sentence": "我們擦身而過，是爲了相識或者遺忘。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "81f2bbb5-f5d2-4c13-b861-71eb5a4fe158",
+        "sentence": "你若盛開，清風自來。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "bedb25e4-bbf5-4d5a-a39f-a23eb1e87e2d",
+        "sentence": "君子可寓意於物，但不可留意於物。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "aaa32a0e-4614-4575-bb2c-2a7eeba20028",
+        "sentence": "風箏的線你隨時可以放開，只是別盼望我會回來。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "505f8c03-86e4-4a97-934a-e9d1de9be0d3",
+        "sentence": "那種親密的人突然陌生，希望完全落空的感覺，就好像喝口涼水居然被燙到。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "b30f2585-7abc-4393-acd3-0a5eb9744646",
+        "sentence": "天空本是一種風景，可是遇見你之後，它變成了一種心情。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "0ee9ca65-d1b9-4393-bf61-2da92359fc47",
+        "sentence": "成熟不是人的心變老，是淚在打轉還能微笑。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "7b608e1f-b6b0-467e-a17f-3b13013550cf",
+        "sentence": "等待，不是爲了你能回來，而是找個藉口不離開。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "92973b71-9fe3-4f93-93f9-853ddc78fc79",
+        "sentence": "最終讓你難以忘懷的，並不是某個誰，而是當初爲之傾心，不顧一切的自己。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "9b924115-3640-43ac-aec5-b5856059dd4e",
+        "sentence": "如果分手的戀人還能做朋友，要不從沒愛過，要不還在愛着。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "e0c60bc1-c93d-4132-9b56-94e6aade6965",
+        "sentence": "活着就是爲了改變世界。",
+        "type": "internet",
+        "from": "Apple",
+        "created_at": 1723785011,
+        "length": 11
+    },
+    {
+        "uuid": "d0e9bde8-df09-468f-9f2a-94354d9b347f",
+        "sentence": "放棄也是需要勇氣的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "09007e8f-f654-457f-9552-82e66fa06763",
+        "sentence": "忘記一個人，並非不再想起，而是偶爾想起，心中卻不再有波瀾。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "fea0b73e-5fb0-4d76-8c56-401aba8fbe0e",
+        "sentence": "即使無法掌握未來，也請不要忘了明天。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "3b758b47-028a-4352-a26e-9a5e2a2d061c",
+        "sentence": "不忘初心，方得始終。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "06a234a3-e1b1-4d6d-819a-c45b31b06a1d",
+        "sentence": "你制定的計劃是.txt還是.exe？",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "4f6b55a1-d628-4eae-aa04-48be094c560c",
+        "sentence": "心之所願，無所不成。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "d5729f1a-b2aa-4d38-b196-d817a824e6b3",
+        "sentence": "無論是丟下還是被丟下，都是一樣痛苦的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "4a572528-7978-4ad9-ae09-234544e8d1ba",
+        "sentence": "既然認準這條路，何必去打聽要走多久。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "6318d0f1-49f8-4985-abac-ef49b8a1e4a3",
+        "sentence": "有些人，一旦遇見，便一眼萬年；有些心動，一旦開始，便覆水難收。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "578aab50-9ffa-40ac-a7f5-41094b86ef75",
+        "sentence": "不敢正視你的眼睛，是怕我每一個眼神都在告白。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "af28dfe5-3578-44b3-9585-4bebdc20f441",
+        "sentence": "別人說的記在腦袋裏，而自己的，則放在心裏。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "f68bef4f-1eba-4eec-bcd3-f151810eb52e",
+        "sentence": "沒有回憶就去創造回憶，沒有道路就去開闢道路。",
+        "type": "internet",
+        "from": "平安夜的噩夢",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "86170ba8-3fad-44eb-a35e-a8968069356a",
+        "sentence": "沒有什麼過不去，只是再也回不去。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "b9dafe37-8ca5-4b65-b79a-e674c69a1af9",
+        "sentence": "記性太好，有時候是一種負擔。容易忘記往事的人，是幸福的。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "9cd3eccc-222c-40ef-abb3-9d06e287450a",
+        "sentence": "低頭不是認輸，是要看清自己的路；昂頭不是驕傲，是要看清自己的天空。",
+        "type": "internet",
+        "from": "科比·布萊恩特",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "9e3aee09-7a30-4ef3-8692-4860e6bc2157",
+        "sentence": "我覺得，我這輩子最燦爛的笑容，大概都奉獻給我電腦屏幕了。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "d4d1751c-634b-44a3-b611-315f1084722f",
+        "sentence": "有一種無奈叫做，你明明是隻候鳥，卻喜歡上只能給你冬天的人。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "451f3e9b-d250-4815-b897-ece99db64f36",
+        "sentence": "與你的生命等價的東西，這個世界上根本沒有。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "d88f52cd-a544-4934-a659-a420db3b34a8",
+        "sentence": "旅行的意義在於找到自己，而非瀏覽他人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "318a9a18-e893-4e2e-934d-fedefc1000ab",
+        "sentence": "生活中若沒有朋友，就像生活中沒有陽光一樣。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "bcce7d0b-3eac-4c2e-aee7-d3d110e901d1",
+        "sentence": "不要祈求生活公平，只需要適應它。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "850b0ab1-f1bb-40fd-a7e3-f4eacce22156",
+        "sentence": "過去的事情可以不忘記，但一定要放下。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "1d1bce4a-29e2-41ae-98fa-3323852d1122",
+        "sentence": "黑暗不能驅除黑暗，只有光明可以做到；仇恨不能驅除仇恨，只有愛可以做到。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "8f34c9de-afb6-4201-b39e-3c035225d478",
+        "sentence": "在你最冷的時候，有人不顧自己寒冷抱着你，這就是幸福。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "4052c2a8-b292-4cae-9c0d-866d22a5c0a1",
+        "sentence": "你還欠我一句對不起，可我不會再說沒關係了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "496898c1-4c61-4016-a429-acc9bbe6191e",
+        "sentence": "找不到路，就自己走一條出來。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "9958061a-c4d6-4aec-a91d-878bcd324944",
+        "sentence": "當世界背叛你的那天到來時，我會爲你背叛全世界。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "c9a605a4-e950-47dd-884b-d25fd8d9e0f6",
+        "sentence": "有些事情本身我們無法控制，只好控制自己。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "dd34f61b-340b-4eda-b262-729162865e4a",
+        "sentence": "你最無暇的時光是哪段，你又把它奉獻給了誰？",
+        "type": "internet",
+        "from": "B站彈幕",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "aecf08cd-4906-49fd-8cdb-8d8908736930",
+        "sentence": "最好的感覺，是有人懂你的欲言又止。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "f4eb83ff-d3c9-4363-9745-7893ad88e071",
+        "sentence": "這個城市大得讓人到處能一見鍾情，卻沒法重逢。",
+        "type": "internet",
+        "from": "九ちのセカィ",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "dcf74010-0f60-416f-8795-26b25a7f7f29",
+        "sentence": "只要一息尚存，就還有希望。",
+        "type": "internet",
+        "from": "格言",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "801667c8-da67-4061-ac0f-de14857bdcc6",
+        "sentence": "我只是五行缺驅動程序，別說我怠惰。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "86c17470-76f6-4f61-9b28-7a0967e64722",
+        "sentence": "值得獲取的東西，就在風險的彼岸。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "4e58b382-d518-4f3f-a059-df7efcaf185c",
+        "sentence": "再自信的人都會覺得自己還不夠好。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "027439f4-74cb-40d9-b47a-b1050c47e9bb",
+        "sentence": "不論生死，好壞，對錯；只要載入史冊那就代表勝利：歷史由勝者書寫。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "c1eb33e9-b100-4021-b817-1d6712f9e1a6",
+        "sentence": "你在我身邊也好，在天邊也罷，想到世界的角落有一個你，覺得整個世界也變得溫柔安定了。",
+        "type": "internet",
+        "from": "琦殿",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "26451358-209d-4050-8328-0512307aaa3d",
+        "sentence": "只有懦弱和失敗者纔會四處尋找藉口。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "a3341e04-59da-4f09-931e-4b541df76c10",
+        "sentence": "被特別在乎的人忽略，會很難過，而更難過的是你還要裝作你不在乎。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "60bf91a4-b65f-4bf6-909f-d586d286e6e7",
+        "sentence": "只要你想 你就是在天涯海角 我都會追去。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "543b5886-b741-4fc2-ba7e-7f4f08914b41",
+        "sentence": "難過從來就不能解決任何問題。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "8444af20-4c8f-473e-a76b-276815c49609",
+        "sentence": "人都有兩面，一面天使，一面惡魔。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "76085d54-1b27-4c01-b37d-95ccaf81216b",
+        "sentence": "人生充斥着謊言,我又豈能獨善其身!",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "824f9742-47a3-4c47-959d-91ee3d976174",
+        "sentence": "我還在原地等你，你卻已經忘記來過這裏。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "49620ff2-9630-4ef5-a048-24286c704d58",
+        "sentence": "別把耿直當理由。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 8
+    },
+    {
+        "uuid": "4bc4c5de-7271-4713-8bd5-28c090878d23",
+        "sentence": " 像舊時候，像老朋友。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 11
+    },
+    {
+        "uuid": "2e0de9cd-a449-4d76-a084-20db2c62f957",
+        "sentence": "就算路不坦蕩也要做自己的太陽。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "c67a2c76-225f-4f33-aaa7-23b81726e851",
+        "sentence": "父親永遠都是不善於表達他的愛，但他總是會默默地用行動告訴我們，他是有多麼的愛我們。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "c104c92e-961b-43f1-a59b-9302f28b222e",
+        "sentence": "不管對什麼事情都不能有先入爲主的觀念。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "01ea7959-d7be-4bd7-9a21-1f1a9074049d",
+        "sentence": "人生最重要的是時機，時機對了，凡事都有可能。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "1ae5fbb9-051d-4133-baa6-7913bb58676f",
+        "sentence": "我們是如此的擔心着未來會發生的事情，因此忘記了慢下來享受現在。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "04d22c81-4da2-4c40-b43f-1226b501b2cf",
+        "sentence": "我們嘴裏的別人的事聽起來就像是自己的事；我們說自己的事的時候，卻又在像說一段不相干的故事。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 45
+    },
+    {
+        "uuid": "e410de77-3a06-411a-8b27-87b47f7ef1c0",
+        "sentence": "你什麼時候放下，什麼時候就沒有煩惱。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "ee35c7eb-f921-471c-bfdc-0d535a801435",
+        "sentence": "夢想不會逃跑，會逃跑的只有人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "adaaf649-8b28-4a9a-bd22-e42f7960ff18",
+        "sentence": "真正沒有資格談明天的人，是那個不懂得珍惜今天的人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "0b78faf7-c699-4fb3-9515-4a2f59c93f43",
+        "sentence": "不懂裝懂，永世飯桶。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "663ad745-c0e0-400c-88ef-cd292a44eb03",
+        "sentence": "每一天都是一個全新的開始。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "3c714197-e109-4724-9a6e-04edd956cd7e",
+        "sentence": "彼岸花開開彼岸，忘川河畔亦忘川。奈何橋頭空奈何，三生石上寫三生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "ed1f6381-869b-4416-acdd-6723d59bfd95",
+        "sentence": "輸了你，贏了這個世界也沒意義。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "407d62ab-cbe8-46c6-8ae5-af72b10eaf2b",
+        "sentence": "與其詛咒黑暗，不如點亮燭光。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "21e703b0-aee3-46e5-b70a-5505f0d55557",
+        "sentence": "你所浪費的今天，是昨天死去的人奢望的明天。你所厭惡的現在，是未來的你回不去的曾經。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "f231f414-2d4f-4c1a-8f0a-f682f60e54e7",
+        "sentence": "生命在於折騰，生命不息，折騰不止。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "f4dd2c44-80bd-4feb-b64b-36fdfba6fedd",
+        "sentence": "最終讓你難以忘懷的，並不是某個誰，而是當初爲之傾心，不顧一切的自己。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "c7afab21-63d4-4c60-b5e4-71a91440c324",
+        "sentence": "我想和你見面，地點你選。森林，沙漠，夜晚依稀的湖畔。草原，大海，清晨薄霧的藉口。只是，別在夢裏。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 48
+    },
+    {
+        "uuid": "9d187425-1c12-4c59-a85c-46e3bda688e8",
+        "sentence": "忘羨一曲遠，曲終人不散。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "72ce5f0f-fa54-400f-be0f-6be16b184d64",
+        "sentence": "無論撒怎樣的謊，都無法欺騙自己的心。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "30768818-a5f2-4866-9002-11a378383c4f",
+        "sentence": "人恰得虧，戲不好看。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "f56a63fc-da54-4819-843f-3b51fbf5006a",
+        "sentence": "膽小鬼連幸福都害怕，碰到棉花都會受傷。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "d3354e77-cd37-408c-a9a5-593042942f33",
+        "sentence": "緣，妙不可言。",
+        "type": "internet",
+        "from": "閱後即瞎",
+        "created_at": 1723785011,
+        "length": 7
+    },
+    {
+        "uuid": "a1f21572-5fcc-45ba-b2ff-acc3b2573803",
+        "sentence": "你還有好多未完成的夢，你有什麼理由停下腳步。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "e4b53f24-a89a-4bb6-98d7-53bcffb84d3c",
+        "sentence": "要想飛得高,就該把地平線忘掉。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "3e6da03f-e300-4a8e-9b04-7c75bd73f486",
+        "sentence": "時間是世上最快的一把殺人刀，無論你是萬世將種，還是絕世美人，到頭來都逃不過這把刀的索命。枯骨荒冢，有誰還記得你生前的模樣是醜是美。",
+        "type": "internet",
+        "from": "唐磚",
+        "created_at": 1723785011,
+        "length": 65
+    },
+    {
+        "uuid": "d04ec462-5ebf-4585-9825-d7422daa3bf0",
+        "sentence": "選擇最難的路走暗夜裏看成羣的星星湧來。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "2ef07902-b84c-4550-981e-30a958daa739",
+        "sentence": "那些哭着喊着要走的人從來不會真的離開，真的要離開的人會挑一個風和日麗的下午，披一件大衣，不知不覺地消失。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 52
+    },
+    {
+        "uuid": "ef020150-3d4e-4e20-9377-dfc42f9c225c",
+        "sentence": "春來暑往，秋去冬藏，又是很多年過去了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "fd452663-59a4-49d4-9f2b-34b64d8f9886",
+        "sentence": "承諾常常很像蝴蝶，美麗的盤旋後就不見了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "95d76920-8f6b-435a-b866-076e47d41722",
+        "sentence": "旅行的意義在於找到自己，而非瀏覽他人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "dbee4e9e-6a67-4ea1-afdb-7a5e098a9baa",
+        "sentence": "相傳勝利者肯定手持正義,那僅是因爲正義可以被勝利者定義。",
+        "type": "internet",
+        "from": "天空之邊",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "6aa883d7-c857-4e68-b766-4250e6fb9db8",
+        "sentence": "生活的洪流欲讓人們窒息，我們卻在缺氧的環境中肆意成長。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "c67bfdf9-fd88-48c4-9db2-a4cd692c0fc3",
+        "sentence": "有些人坐飛機就能見到，有些人坐時光機纔可以。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "f2a09a8d-b826-4206-a8ea-e18d8ed1ea33",
+        "sentence": "你無法比此刻更年輕。",
+        "type": "internet",
+        "from": "一位網友",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "bd18c775-d1e0-4aa8-9933-436e1a53439b",
+        "sentence": "這不是神經病，是理想。",
+        "type": "internet",
+        "from": "大話西遊之紫霞仙子",
+        "created_at": 1723785011,
+        "length": 11
+    },
+    {
+        "uuid": "900baeea-861f-4f42-8067-f10d15a825e2",
+        "sentence": "永遠相信美好的事情，即將發生。",
+        "type": "internet",
+        "from": "XiaoMi",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "7ec82099-729c-4932-bf3b-16fcae3c8739",
+        "sentence": "安靜的心是最高的品質，它是沒有分界的，完整的、純潔的。他就是全神貫注、覺察力、愛和最高的智慧。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 47
+    },
+    {
+        "uuid": "7874718f-f637-49bb-90bb-405069f4d98c",
+        "sentence": "向來是據理力爭，從不曾無理取鬧。",
+        "type": "internet",
+        "from": "胡向榮",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "a39a273f-b019-415f-80e4-621d3e193bc3",
+        "sentence": "可這世間疾苦，照樣沒放過我。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "cbaccc82-af33-4326-b19c-c0680e4b8b12",
+        "sentence": "一切不談語境的真理都是耍流氓。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "a3e00d49-65bc-4688-8ba0-9d1085212915",
+        "sentence": "沒有光明是不幸的麼？不，需要光明纔是真正的不幸。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "9896f6bc-9ab5-4c4f-b349-c7d4cef562ed",
+        "sentence": "活着努力幹，死了無遺憾！",
+        "type": "internet",
+        "from": "Holio",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "7fb82716-9b07-4beb-996f-47426e568c1c",
+        "sentence": "曾幾何時，我們做了世上那最柔情的人，爲一朵花低眉，爲一朵雲駐足，爲一滴雨感動。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 39
+    },
+    {
+        "uuid": "6777f9a9-2c1f-4b53-8c52-c175898833d7",
+        "sentence": "我有兩個蘋果，有個人問我要一個，我不給，於是很多人湊過來說你不是還有一個蘋果嗎，怎麼這麼小氣啊。可是，蘋果都是我的呀。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 59
+    },
+    {
+        "uuid": "e9bb7160-2d12-4d3d-8718-d1a4a6923a91",
+        "sentence": "活的越是絕望，寫的詞越是溫柔，這也許是世間最大的諷刺。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "f79b1e43-62f2-41c9-91b5-c3642bc90216",
+        "sentence": "恐懼的話，只是因爲內心不夠強大。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "8ec80ce8-1b56-4006-85c1-dc31c945b7ce",
+        "sentence": "時間是一支孤寂的沙漏，一點一點地漏掉我們靜默的年華，剩下比年華更加靜默的回憶。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 39
+    },
+    {
+        "uuid": "70aa19cd-c318-408f-96a8-a1cb552d37f0",
+        "sentence": "人生是場馬拉松，比的不是誰目前跑的快，也不是誰先跑到終點。而是懷着希望跑完全程，快慢無所謂因爲每個人都活在自己的時區。只要堅持下去，不僅可以到達目的地實現夢想，還不會因爲匆忙趕路而錯過沿途的風景。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 98
+    },
+    {
+        "uuid": "4aa039f9-f600-4744-961f-d9e2c82f397d",
+        "sentence": "大的目標，需要小的目標作鋪墊，大的目標需要分割成幾段一個一個去實現。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "2d50e73a-bc22-46fa-b871-dae2e7bd6ada",
+        "sentence": "人生最好的三種狀態：不期而遇、不言而喻、不藥而癒。",
+        "type": "internet",
+        "from": "網易雲音樂",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "ffe715c5-b824-4ce4-9270-babbe259d039",
+        "sentence": "永遠不要活在過去的回憶裏；昨天的太陽，曬不幹今天的衣裳！",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "f79afdad-d050-4880-a729-fc2ce21ab20e",
+        "sentence": "impossible的完整形式是i'm possible。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "d41bd13c-1c9c-4b76-9faf-be69e5035df7",
+        "sentence": "我本將心向明月，奈何明月照溝渠。落花有意隨流水，流水無心戀落花。",
+        "type": "internet",
+        "from": "清詩紀事",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "e2c8e242-5e49-499f-bd67-1f58d10bf6a2",
+        "sentence": "你總是這樣輕言放棄的話，無論多久都只會原地踏步。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "1024f4c0-4170-4bdd-9cb3-30f4d185afbd",
+        "sentence": "不要爲小事遮住視線，我們還有更大的世界。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "9e0d375b-e144-41e5-aa21-ab2c21426e43",
+        "sentence": "厚道的人，運氣都不會太差。",
+        "type": "internet",
+        "from": "Xiaomi",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "7f3e191e-29b2-4566-9157-2c2d4e00a5cf",
+        "sentence": "如果愛，請深愛，如不愛，請離開。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "1d28bcc5-66fb-4d10-b789-5a6ffdd76c4e",
+        "sentence": "人紅是非多，人傻當槍使。人蠢猛跟風，人笨不自知。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "b6452dad-a6f2-4989-aca7-c03f61578013",
+        "sentence": "承蒙遇見，三生有幸。",
+        "type": "internet",
+        "from": "曉良",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "1795d80a-1468-49a8-b23b-8e73f36924f3",
+        "sentence": "沒有音樂，生活是一種遺憾，沒有愛心，生命是一種多餘。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "2ea9a131-0569-48c7-97cc-936640993e86",
+        "sentence": "以愛回應忠誠，以榮譽回應英勇，以復仇回應背叛。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "730f5b80-c0f8-4d5d-b040-3044bd84c467",
+        "sentence": "如果你是一匹千里馬，那麼請做自己的伯樂。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "5a89bc66-701d-4a23-8f25-9c01720a30e6",
+        "sentence": "世界上最美麗的就是世界本身。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "a1c3c0b7-6017-43ac-b3a0-1a12559ef693",
+        "sentence": "我們不能成爲貴族的後代，但我們可以變成貴族的祖先。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "2d7f3f03-77cc-4229-8481-96ccf8f34841",
+        "sentence": "我並沒有找到真愛，但並不代表它不存在。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "cc515258-bd60-4c4e-b7c2-8520b426ec98",
+        "sentence": "保持好迎接強者的心態，纔是初心。",
+        "type": "internet",
+        "from": "syc",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "74e3594b-d2a5-42a0-a871-a7b51259992b",
+        "sentence": "童話只美在真實卻從不續寫。",
+        "type": "internet",
+        "from": "世界沉睡童話",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "ae34c480-8b33-414b-a392-abe34759ffec",
+        "sentence": "積極者相信只有推動自己才能推動世界，只要推動自己就能推動世界。",
+        "type": "internet",
+        "from": "Qihoo360",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "d3e2ff51-d8bd-4a99-81e3-0fc58c65f4e5",
+        "sentence": "脆弱的人才會四處遊說自己的不幸，堅強的人只會不動聲色地愈漸強大。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "fadf5674-a8d0-469c-b879-0851b7a7b956",
+        "sentence": "雖然我們每個人都是宇宙中微不足道的塵埃，但可能是彼此眼中最亮的星。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "ac263cff-ed73-49f7-a8c5-94eecc07e46c",
+        "sentence": "願你遍佈祖國山河，覺得人生也值得。",
+        "type": "internet",
+        "from": "曉良",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "e6bc702b-4f0d-415a-990c-f15b06fef479",
+        "sentence": "你知不知道，難做的事和應該做的事，往往是同一件事。",
+        "type": "internet",
+        "from": "天氣預報員",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "b273baac-6387-4409-8c5d-e0e53792830f",
+        "sentence": "絕望自有絕望的力量，正如希望自有希望的無能。",
+        "type": "internet",
+        "from": "XiaoMaFenJu",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "633547b0-a869-4180-a8ec-c6fcbdce2a9d",
+        "sentence": "最令人傷心的事就是你發現自己已經做不好那件你曾經很擅長的事了。",
+        "type": "internet",
+        "from": "elitegarfield",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "7618e2e3-9ad3-4f61-945b-d016270c76c4",
+        "sentence": "善與惡逆轉的瞬間，便是奇蹟。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "5e282e1f-ddcb-4d68-926b-d3390dc31aa6",
+        "sentence": "即使天還沒有亮，固執做夢的人，身前會有光。",
+        "type": "internet",
+        "from": "日食記",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "b8daafb3-53b7-42f2-ab5e-78ffc0d1c75b",
+        "sentence": "爲什麼你寧願喫生活上的苦 而不願意喫學習上的苦？",
+        "type": "internet",
+        "from": "知乎",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "9472669a-bbb3-43c7-bb91-4dfb36aaf1bb",
+        "sentence": "學生時代的戀愛教會了孩子們怎樣以貌取人，在哪裏都逃不掉這種煩人的原始社會殘餘。",
+        "type": "internet",
+        "from": "鞠祖",
+        "created_at": 1723785011,
+        "length": 39
+    },
+    {
+        "uuid": "ba191a31-e87d-4b5d-bd23-3ad23fc5e893",
+        "sentence": "願人生如劍、立起寒光四射、躺倒四射寒光。",
+        "type": "internet",
+        "from": "汪國真",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "f01362a0-ee98-44f9-ba75-5301af62e94a",
+        "sentence": "有的時候我真覺得全世界都像海上撞沉了船，最要緊的還是救出自己。",
+        "type": "internet",
+        "from": "易卜生",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "698fe990-f5eb-48d7-b024-13d995d5db85",
+        "sentence": "上帝不會爲難頭腦簡單的孩子。",
+        "type": "internet",
+        "from": "句子迷",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "672d4dad-531b-4a33-865d-8e5314d94fd1",
+        "sentence": "他們正熱烈地討論着別人的祕密，但是，一個不說，一個不聽，還有一個不看。",
+        "type": "internet",
+        "from": "躲進世界的角落",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "fef07665-09a2-4400-bf6c-652dee6ae3e9",
+        "sentence": "白天要好好讀書，書裏有你不知道的；夜晚要好好睡覺，夢裏有你想要的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "2364672c-a045-4d84-9b8a-5cd39cefba49",
+        "sentence": "尋找比自己更沒用的人，沉浸於這樣的優越感中。",
+        "type": "internet",
+        "from": "雨き聲殘響",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "fe665aab-d01c-461e-bae1-8be3cda292e9",
+        "sentence": "有時候會想，歷史課本上的一句話，背後是那麼多人的故事、那麼多人的一生啊。",
+        "type": "internet",
+        "from": "豆瓣影評",
+        "created_at": 1723785011,
+        "length": 36
+    },
+    {
+        "uuid": "2e0fbc50-da0e-472d-b6ca-567297b9b9c3",
+        "sentence": "有些路很遠，走下去會很累。可是，不走，會後悔。",
+        "type": "internet",
+        "from": "曉良",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "2aedb349-913c-4577-9879-3eb90af621b6",
+        "sentence": "每天晚上想睡覺的時候，總是不由自主的想硬撐着不睡，沒有在等什麼，也不知道自己在熬什麼。",
+        "type": "internet",
+        "from": "曉良",
+        "created_at": 1723785011,
+        "length": 43
+    },
+    {
+        "uuid": "dc72f546-84e8-4ba5-8e2e-010b7b4f2bda",
+        "sentence": "心情已經習慣和候鳥一起遷徙只是有些倉惶而已。",
+        "type": "internet",
+        "from": "曉良",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "fbc9cc18-c033-4d05-87fa-6b02e9a90237",
+        "sentence": "你眼中的星海燦爛，是我不曾見過的世外桃源。",
+        "type": "internet",
+        "from": "曉良",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "d65abc33-476b-4978-9ec5-5d667ee9bc5d",
+        "sentence": "無論在多不幸的狀況下，只要相信自己是幸福的，就能得到幸福。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "f656f55f-0551-4e0a-aaa2-b1d3fc7eafb6",
+        "sentence": "只有除了愛情什麼都不缺的人，纔有底氣去等待愛情。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "e43596fd-304a-4e39-8895-baa5e67b1632",
+        "sentence": "節日的意義，就是用美好的方式消耗時間。",
+        "type": "internet",
+        "from": "日食記",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "6bc9a821-be03-4737-a8c8-09973536175c",
+        "sentence": "出言有尺，嬉鬧有度，做事有餘，說話有德。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "6aa3adda-d21a-4480-b714-54b7f6e3729c",
+        "sentence": "我想要山盟，你卻帶給我海誓。",
+        "type": "internet",
+        "from": "山有木兮",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "88004252-b1a3-4aee-9277-bec131732cff",
+        "sentence": "我想去天涯，你卻帶我去海角。",
+        "type": "internet",
+        "from": "山有木兮",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "3fd0d366-4cbe-45e1-8385-42f86b6d64ff",
+        "sentence": "有生之年遇到你，竟花光我所有的運氣。",
+        "type": "internet",
+        "from": "林夕",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "c6ba97e7-9b74-4ff1-b3fd-cdc25440d053",
+        "sentence": "不要刻意去猜測他人的想法，如果你沒有智慧與經驗的正確判斷，通常都會有錯誤的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "c08a3e33-fac3-4566-b195-196fced39022",
+        "sentence": "無論將來會遇到誰，生活都是先從遇到自己開始的。",
+        "type": "internet",
+        "from": "蘇晨",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "cb9da5d3-fd98-47a3-bc72-8e0e06ff7d76",
+        "sentence": "哪有什麼人生開掛，不過是堅持很久的厚積薄發。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "9695a378-3535-42f4-9e89-3d2e64d19903",
+        "sentence": "我聽到水流進入我的身體，我聽到陽光穿透海面。",
+        "type": "internet",
+        "from": "深藍",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "278584cf-b3c9-49a3-835b-0fd362a7a000",
+        "sentence": "跑得快不一定贏，老跌跟頭纔是成功。",
+        "type": "internet",
+        "from": "8848",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "69df4662-891b-4ab2-bbc3-64c08199732e",
+        "sentence": "夢終於醒了啊，期盼他日我們再萍水相逢吧。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "b5ac8156-a3c6-4e39-a732-833102479425",
+        "sentence": "扣首問路，碼夢爲生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "86af31cc-3387-4723-b302-f33da908e4d4",
+        "sentence": "定義雖然精確，現實極度模糊。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "81e86838-8b05-45c5-b9c3-3569d808281b",
+        "sentence": "人每走一步都會損耗 0.6 秒的生命，難道我們會因此停滯不前嗎？",
+        "type": "internet",
+        "from": "愷倫",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "40a4b29f-39d1-4a8c-b2ff-aaa50c0785dc",
+        "sentence": "難受就是難受，不要讓開心變成一種負擔。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "7f0460ee-afba-46e6-bd1f-58a70736b931",
+        "sentence": "We always keep minority spirit.",
+        "type": "internet",
+        "from": "minori",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "56308a5b-6762-4ba1-8ac3-a9619d81fe2e",
+        "sentence": "前路還很長，我會越來越好，你也不會差。我們各自珍重。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "b1e54966-0c76-48fe-8428-2b942e6a5773",
+        "sentence": "想留的人卻總難留，想說的話都到嘴邊。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "8e72072e-bdb0-4898-90ba-892e20da3d13",
+        "sentence": "労働者の命は何よりも大切です。",
+        "type": "internet",
+        "from": "Internet",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "d6a260c9-5c1e-480e-84ef-a72a281128a4",
+        "sentence": "世界上只有一種真正的英雄主義，那就是在認清生活的真相後依然熱愛生活。",
+        "type": "internet",
+        "from": "米開朗基羅傳",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "15e05d43-d356-4812-8758-8405b40f97ad",
+        "sentence": "有幽默感的人，永遠都不會默默無聞。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "bab82431-dd1c-4636-9ae1-41fa9e58042c",
+        "sentence": "願你以渺小啓程，以偉大結束。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "b4aaf1d4-2323-4c2f-939f-fc9a31ce57e8",
+        "sentence": "人生真是諷刺，一個人竟然可以變成自己曾經最討厭的樣子。",
+        "type": "internet",
+        "from": "流浪記",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "6c357838-fa5b-4a2f-8e74-dbdd5a838edc",
+        "sentence": "我尋了半生的春天，你一笑便是了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "67f4a999-9dda-4479-b3ca-a83903f811b6",
+        "sentence": "我只願你們活着，爲你們接風洗塵，帶你們俯瞰星空，與你們共舞紅塵。 我只願你們活着。",
+        "type": "internet",
+        "from": "網易雲評論",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "b486098d-8182-4bec-b1d6-367265811ee4",
+        "sentence": "我怕音樂，它總是讓我想起一些不該想的事。他總是會讓舊傷復發。",
+        "type": "internet",
+        "from": "古龍",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "f573fdb4-534d-4f3c-a539-fcfdcf84bafe",
+        "sentence": "一天很短，開心了就笑，不開心了就過會兒再笑。",
+        "type": "internet",
+        "from": "讀者",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "4e7c12c4-e44b-4992-958f-d4979755f4d7",
+        "sentence": "The opoosite of depression is not happiness, but vitality.",
+        "type": "internet",
+        "from": "Depression, the secret we share",
+        "created_at": 1723785011,
+        "length": 58
+    },
+    {
+        "uuid": "0d26ef90-c66d-46df-a7e0-64322d5021b2",
+        "sentence": "Depression is the flaw in love.",
+        "type": "internet",
+        "from": "Depression, the secret we share",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "f8d56027-c69e-4698-a3bc-a242e029f16b",
+        "sentence": "前半生無你，餘生請指教。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "8309e231-88a8-4e5a-bade-d9672347681a",
+        "sentence": "如果不被畏懼，神又何以爲神。",
+        "type": "internet",
+        "from": "網易雲音樂",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "0cac20e5-797f-49f8-9cb3-599e003cc77a",
+        "sentence": "這個世界上沒有忽然崩潰的感情，只有壓彎駱駝的最後一根稻草。",
+        "type": "internet",
+        "from": "知乎匿名用戶",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "6106d1f5-c4b8-48f3-b7fb-763fdaf30ca3",
+        "sentence": "愛永遠不是在乎，而是正確的表達。",
+        "type": "internet",
+        "from": "知乎用戶肥叔",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "8c2fd723-b40e-41aa-acd1-70a116de057c",
+        "sentence": "大多數人高估了他們一天能做的事，但低估了他們一年能做的事。",
+        "type": "internet",
+        "from": "阮一峯的博客",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "9a1b2730-a48e-4ae7-9e7b-f8dee69bd4d2",
+        "sentence": "數學期望小到渺茫又如何呢，哪怕結果不如人願，也要在塵埃落定前奮起一搏。",
+        "type": "internet",
+        "from": "Prayer_Descend",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "cf16b0ba-b3d6-45f4-beea-cc602eacd126",
+        "sentence": "牽着你手的時候，世界屬於我。",
+        "type": "internet",
+        "from": "啦啦啦種太陽",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "d1f0937d-2284-4532-80d0-ca5f0c4ebd48",
+        "sentence": "如果不曾開始，永遠不會抵達。別忘了答應自己的事，別忘記想去的地方。",
+        "type": "internet",
+        "from": "一禪小和尚",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "bd4e7574-c416-4aae-8149-760138401233",
+        "sentence": "如果必須要失去，那麼不如一開始就不曾擁有。",
+        "type": "internet",
+        "from": "知乎用戶尚守晨",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "0db645be-f66b-4bfb-ad48-fbad8ff2d5f1",
+        "sentence": "Dreams don't come for free. 夢想不會平白無故實現。",
+        "type": "internet",
+        "from": "小七",
+        "created_at": 1723785011,
+        "length": 39
+    },
+    {
+        "uuid": "7f1ba3f2-7ce6-4954-a9dc-2acb4edda7c0",
+        "sentence": "夏天重要的事不過一二：能夠靜靜吹風，可以好好喫飯。",
+        "type": "internet",
+        "from": "日食記",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "e0266c14-d98e-45a7-8f17-2bc1a69c32d2",
+        "sentence": "花開如火，也如寂寞。",
+        "type": "internet",
+        "from": "——顧城",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "811833aa-cb58-4643-b14b-aaa8f58666ff",
+        "sentence": "比起擔心會後悔而什麼都不做，還不如做完了再去後悔。",
+        "type": "internet",
+        "from": "網路；忘記在哪看到的了",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "70d99596-de0c-4d2f-94c3-f4fdf98d589a",
+        "sentence": "永遠不要放棄你真正想要得到的東西，等待雖難，但後悔更甚。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "e8ac9789-6a04-4762-ab77-ddd8f2c359e8",
+        "sentence": "自立自主總勝過俯首爲奴！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "e85ae215-9995-475d-91e5-245da6fbb460",
+        "sentence": "所愛隔山海，山海亦可平。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "ed3efc5f-5be2-4f37-aff4-f074735828ab",
+        "sentence": "歲月永遠年輕，我們慢慢老去，你會發現，童心未泯是一件值得驕傲的事情。",
+        "type": "internet",
+        "from": "宮崎駿",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "61b976b8-1848-42b7-a580-a8257703e51b",
+        "sentence": "數星星的孩子，是在和夜晚的星空交談，而不是爲了得到一個數字。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "751b112a-49ed-44a5-8eb4-87113a3fad99",
+        "sentence": "人類最高級別的安慰，就是理解別人的痛苦，並陪伴他。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "b63b4c68-ccf0-4364-9089-48e0199b9b43",
+        "sentence": "小時候詞不達意，長大了言不由衷。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "1e1440dc-cbfe-4333-9d89-d8a50492b247",
+        "sentence": "小時候怕鬼，因爲他們面目猙獰；長大後怕人，因爲他們衣冠楚楚。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "3870d2c9-d974-48ee-a41b-8d3374906235",
+        "sentence": "如果你希望自由，請以你的國家爲榮。如果你希望民主，請維護自己的主權。如果你希望和平，請熱愛你的國家。",
+        "type": "internet",
+        "from": "唐納·川普",
+        "created_at": 1723785011,
+        "length": 50
+    },
+    {
+        "uuid": "9cf784a8-eb6b-458e-bab4-b123ebe28f85",
+        "sentence": "我們各自努力，最高處見。",
+        "type": "internet",
+        "from": "知乎",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "41d47d15-0979-47d9-bf4f-8044538333a8",
+        "sentence": "雪崩時，沒有一片雪花是無辜的！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "ca95accb-f910-48ba-bf6e-2207b5395c65",
+        "sentence": "你只需看着別人精彩，老天對你另有安排。",
+        "type": "internet",
+        "from": "春天",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "6754e5f9-4ad1-431c-8339-cb40801140b4",
+        "sentence": "音無結弦之日，悅動天使之心，立於浮華之世，奏響天籟之音。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "dff88873-d3b8-47f9-9ab6-9f3631d28eef",
+        "sentence": "有錢人的生活，往往就是這麼樸實無華，且枯燥。",
+        "type": "internet",
+        "from": "朱一旦的枯燥生活",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "0dfa8642-8e1e-4dcd-9f1b-7419108162de",
+        "sentence": "偉大的作品，就是抹去了時間的刻度，跨越了空間的距離，始終完成了陪伴這兩個字。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "151794e2-f9aa-4c8f-ac65-4042abdc9e32",
+        "sentence": "從不犯錯誤的人終將一事無成。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "940035fa-e608-4e59-a6bd-d5bde5e1af21",
+        "sentence": "對於討厭的人不要想改變他，遠離他纔是上策。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "79a96caf-09f5-404a-90ba-330c3b88a6d4",
+        "sentence": "斯人若彩虹，遇上方知有。",
+        "type": "internet",
+        "from": "怦然心動",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "3bde03cc-8617-4fb1-9a15-a3a1d38859bf",
+        "sentence": "幸福往往是摸得透徹，而敬業的心卻常常隱藏。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "1b7f41d4-bdf7-4969-b385-8ce8ab7fa891",
+        "sentence": "爺爺沒有輸給戰火，父親沒有輸給貧窮，我卻輸給了和平年代的生活和愛情，以及太過自由。",
+        "type": "internet",
+        "from": "皮皮蝦",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "8a084623-bbfe-451d-98ca-5589528f7588",
+        "sentence": "行爲發展成習慣，習慣發展成爲性格，性格伴隨人的一生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "ad8fa14e-9a71-40ce-a680-9d690c12dec0",
+        "sentence": "連我自己都輕視自己的話，誰來誇獎我啊，只有我了，捨我其誰。",
+        "type": "internet",
+        "from": "笹木咲",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "d6c6e887-a059-4bdd-90ba-8708a2862456",
+        "sentence": "即使窗外天寒地凍，喫一口肉，一切自有力量。",
+        "type": "internet",
+        "from": "日食記",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "4739733f-4a86-4a28-9cf6-fbf66d5f3372",
+        "sentence": "胸中有丘壑，立馬鎮山河。",
+        "type": "internet",
+        "from": "熱血",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "9dfd4277-5a5b-48a8-ad50-cc5130921b33",
+        "sentence": "--Tell me, do gods bleed? --No, but you will!",
+        "type": "internet",
+        "from": "煩人的村民",
+        "created_at": 1723785011,
+        "length": 45
+    },
+    {
+        "uuid": "6fd6069a-4031-4753-9599-6b0cfd3dd1ad",
+        "sentence": "笑容不一定是開心，也許是一種無奈；流淚不一定是傷心，也許是一種釋放；心痛不一定是受傷，也許是一種心動。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 51
+    },
+    {
+        "uuid": "4b6314ac-b1b3-4e83-928b-3b460fde597c",
+        "sentence": "任何一個偉大的目標，都有一個微不足道的開始。",
+        "type": "internet",
+        "from": "洛谷",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "e3e6cfd0-6f86-4c66-9847-178db063c7bc",
+        "sentence": "一個人如果走在了時代的前面，他身後的時代會把他拋棄。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "a91180cf-5634-4f94-946f-dd7d4c5beebe",
+        "sentence": "請成爲永遠瘋狂，永遠浪漫，永遠清澈的存在。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "e017a34b-5283-41e2-b90f-92413c635732",
+        "sentence": "對自己的愛好保持熱情，不要太功利！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "517ec1fc-43e2-408c-b454-c54b46370fc4",
+        "sentence": "能輕易離開的人確實談不上遺憾。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "e23ad53c-ef78-4a8a-b1e5-30b27aac836a",
+        "sentence": "這個社會一直在淘汰有學歷的人，但是不會淘汰有學習力的人。",
+        "type": "internet",
+        "from": "Mr96",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "893ce110-1b52-4beb-a042-0eca9ca9669e",
+        "sentence": "新鮮感是和舊人去體驗新事物，不是和新人去循環舊事物。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "9c6f9976-01c6-42d7-8b1d-88b1db03532f",
+        "sentence": "人不患不知人，患不知己。",
+        "type": "internet",
+        "from": "知乎",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "556fdf5f-0b1d-4924-ada0-7debd963d25f",
+        "sentence": "網路時代的悲哀就是讓你知道了皇帝的生活，而你只是個佃戶。",
+        "type": "internet",
+        "from": "知乎",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "4e706650-d5a3-4f1f-a2bf-7eb547910f16",
+        "sentence": "剩下的僅是一片星光，幾簇未了的星塵，在將遠行的日光中，留下月的影子。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "dd6921be-4af7-45a9-9934-8582838e81dd",
+        "sentence": "沒心沒肺，活着不累。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "1d0e47df-64b6-448f-9557-749cf7e86054",
+        "sentence": "哪有什麼歲月靜好，不過是有人在替你負重前行。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "ff4f5a2c-0e3d-46b9-b344-c749978f4b31",
+        "sentence": "水的清澈，並非因爲它不含雜質，而是在於懂得沉澱。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "f8518acb-4254-4b01-8c5b-9befec6d0dd1",
+        "sentence": "我們沒有相見，卻是此刻最好的相聚。",
+        "type": "internet",
+        "from": "日食記",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "178452e7-221a-46d6-a079-8bb440d1a3b8",
+        "sentence": "聽聞遠方有你，動身跋涉千里；我吹過你吹過的風，這算不算相擁。",
+        "type": "internet",
+        "from": "抖音",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "9acf57df-7f4e-41d5-8437-565ed98a1857",
+        "sentence": "I like you, but just like you.",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "d4cea941-f8d0-4152-aeca-693e348f131b",
+        "sentence": "心不動，則不痛；愛不離，則不棄。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "3f4017cd-2e09-46bc-802d-3562ae236d11",
+        "sentence": "死去的人不需要花。被花所拯救的是留下來的人。",
+        "type": "internet",
+        "from": "bgm.tv",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "91e596dd-2c65-47d3-bb6e-f85096861f97",
+        "sentence": "不要在晚上做出任何決定。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "80f2b6fd-c64f-45da-98c1-63da168f830c",
+        "sentence": "因爲無能爲力，所以順其自然。因爲心無所恃，所以隨遇而安。",
+        "type": "internet",
+        "from": "未知",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "b7d861ce-bbfb-40e3-9528-2ca257654ede",
+        "sentence": "機場永遠等不到船，就像我永遠等不到你。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "be978073-d583-479d-842d-b98d3c5ba20c",
+        "sentence": "用柔軟的麪點，對抗這個堅硬的世界吧。",
+        "type": "internet",
+        "from": "日食記",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "2a2011f7-99d7-4c04-badf-b7c7f47c4785",
+        "sentence": "人生就像爬樓梯，只有腳踏實地的向上，才能到達屋頂。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "be686d92-b854-4f0e-ac0d-435493e47a47",
+        "sentence": "黎明之前總有一段時間特別黑。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "80957a25-54a0-4502-86f8-d72815d533e0",
+        "sentence": "當眼淚流下來，才知道，分開也是另一種明白。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "74746699-71d5-47ee-8390-d2a083023b30",
+        "sentence": "小時候，奶奶說親人去世以後會變成蝴蝶。奶奶去世之後，每當有蝴蝶飛到屋子裏，我都會關上窗。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 44
+    },
+    {
+        "uuid": "65cfa74e-08d4-4bdf-bd08-1ce5b9419e44",
+        "sentence": "青春是一場不會回頭的風，它呼嘯而來呼嘯而去，最終離我們遠去，一點不剩。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "b666428a-088e-423c-97f6-908a0500afa0",
+        "sentence": "人的偉大之處是在於面對困難的時候還能擺出崇高的姿態。",
+        "type": "internet",
+        "from": "超級教師",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "395b579c-f463-447e-b34d-cdb5f628eab1",
+        "sentence": "你是我羽翼下的風。",
+        "type": "internet",
+        "from": "Siri",
+        "created_at": 1723785011,
+        "length": 9
+    },
+    {
+        "uuid": "73c7dbd5-0a58-4072-a763-3943f86e0862",
+        "sentence": "你站在高處，就少往下看。",
+        "type": "internet",
+        "from": "b站評論",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "eca6cd33-cbf6-4c4d-ad17-d79472ef5919",
+        "sentence": "總會有那麼一天，放下如今的執着和不捨，帶着稍許的遺憾，去開始過沒有那個人的新生活。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "a820fd18-82e2-42f6-9183-3a20eac4f36c",
+        "sentence": "春天適合努力和擁抱。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "8bf98ff1-ddb1-4869-b596-28e99434528d",
+        "sentence": "把溫柔和心軟留給值得的人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "1f863d41-ad61-4029-9741-21596ed6adab",
+        "sentence": "你逆光而來，配得上世間所有的美好。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "35f14b49-0390-4a35-bcf8-60ecdcc723be",
+        "sentence": "我從他的生命裏消失，而他依然閃亮。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "ef0c6a8c-1d24-46b1-b788-b48cdac617e8",
+        "sentence": "你攪散一池星光成爲我的月亮。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "de965025-ce1b-45c0-bad4-6a44db72e24f",
+        "sentence": "他會找到別的月光，你也會擁有你的月亮。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "91d10646-d705-4cdf-a024-bda1d5c027e7",
+        "sentence": "能不能停下來，看看那個滿眼淚花奔向你的我。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "deca4173-63c5-4a28-be60-82a315098c34",
+        "sentence": "事已至此，幸而夜風對他溫柔。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "0feea5aa-4625-4492-90a7-4178c98a9a46",
+        "sentence": "就算終有一散也別辜負相遇。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "f85fb03a-8f47-46c4-8edb-7a0163a0083b",
+        "sentence": "你依然讓我覺得美好且心動，但我已經沒有力氣和勇氣再去擁抱。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "bf0b75e0-2b1e-42ec-bb74-a98d68e61e6c",
+        "sentence": "你要儲蓄你的可愛眷顧你的善良，變得勇敢，當這個世界越來越壞時只希望你能越來越好。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 40
+    },
+    {
+        "uuid": "4c4b07d8-bb64-4b88-a537-d4f538df6c97",
+        "sentence": "今日過後，所有晦暗都留給過往，凜冬散盡，星河長明。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "ff12cdc4-e778-4dbe-aa45-85c9c7dc36e9",
+        "sentence": "爲衆人抱薪者，不可使其凍斃於風雪。爲自由開道者，不可令其困厄於荊棘。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "cf59f938-1de6-4097-9b1f-90291e0a8dd0",
+        "sentence": "過去已成過去，將來還是將來，而我們能改變的只有現在。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "213b65b8-2198-4995-b43f-623ac83aeeef",
+        "sentence": "願你的青春如花般綻放。",
+        "type": "internet",
+        "from": "QQ空間",
+        "created_at": 1723785011,
+        "length": 11
+    },
+    {
+        "uuid": "4dcca74e-3d7b-4e7c-a752-70e5435c5196",
+        "sentence": "夢想還是要有的，萬一見鬼了呢？",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "0fce019b-a76a-4116-a6ce-28b16a236b5c",
+        "sentence": "路爲紙，地成冊，行做筆，心當墨。",
+        "type": "internet",
+        "from": "CCTV9",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "f6d9bc4b-a329-4974-9026-708d1e40cafd",
+        "sentence": "你所見即是我，好與壞我都不反駁。我所愛即使你，好與壞我都能接受。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "ecc82654-2846-44cf-9a8f-d6417cd1c6be",
+        "sentence": "從前總說，海底月是天上月，眼前人是以上人。後來懂得，海底月撈不起，心上人不可及。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 40
+    },
+    {
+        "uuid": "43da2d78-8396-46a7-8f61-33addd014eaa",
+        "sentence": "沒什麼做起來是容易的，但只要你還能呼吸，離夢想實現永遠只差那麼一口氣。讓你的每一次呼吸都能夠起效。",
+        "type": "internet",
+        "from": "健身圈",
+        "created_at": 1723785011,
+        "length": 49
+    },
+    {
+        "uuid": "7471b5c1-a1ca-4754-bfa8-b2715c2565c8",
+        "sentence": "Can you paint with the colors of the wind?",
+        "type": "internet",
+        "from": "Pocahontas - Colors of the Wind",
+        "created_at": 1723785011,
+        "length": 42
+    },
+    {
+        "uuid": "a52b95a9-39e6-446c-88b9-ece9c824e5ef",
+        "sentence": "經典之所以稱之爲經典，因爲它能經得起時間的考驗。",
+        "type": "internet",
+        "from": "嗶哩嗶哩",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "25bf7de7-cc57-4909-8825-82fb688bbbae",
+        "sentence": "別喪了，說不定你也是別人心中偷偷藏起來的光。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "3f535701-e501-47a6-a57c-e3995b87dcca",
+        "sentence": "每一次選擇，都要爲其承擔後果。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "a85226fa-e435-45a7-bec8-fb4b29778120",
+        "sentence": "改革不停頓，開放不止步。",
+        "type": "internet",
+        "from": "習近平總書記改革開放金句",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "69ec38d8-a49f-4557-b361-b97699c509a2",
+        "sentence": "只要我足夠窮，就沒有什麼能夠誘惑我。",
+        "type": "internet",
+        "from": "原創",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "34a60fcc-5b35-4849-9b1d-5382fb398cc9",
+        "sentence": "生活中尋找文藝的過程也是一種文藝。",
+        "type": "internet",
+        "from": "網友",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "ed1033c5-028f-4b2e-beec-0afdb5d7659a",
+        "sentence": "愛才應該是刺中好人的唯一的劍，是惡人能佩上的唯一的花。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "4cd0408a-3805-4d17-8fb6-eb7713c36aec",
+        "sentence": "人類期待某種技術的進步能夠顛覆性地改善人類世界，但事實上，新的技術只是反過來再次強調了人類羣體原生的缺陷。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 53
+    },
+    {
+        "uuid": "80faca9b-9042-4e1b-a5a3-750bde76d1ab",
+        "sentence": "生命是什麼？生命是一個美好的巧合，是宇宙在奔向熵最大的死寂過程中，爲自己創造的觀衆。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 42
+    },
+    {
+        "uuid": "3a9fe32b-de4f-4f76-876c-d05ee0d4b08c",
+        "sentence": "小時候哭着哭着就笑了，長大後笑着笑着就哭了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "78d0429b-2240-4297-804e-6ba3463f2a04",
+        "sentence": "世界原本就不是屬於你，因此你用不着拋棄，要拋棄的是一切的執著。萬物皆爲我所用，但非我所屬。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 45
+    },
+    {
+        "uuid": "878e29e4-2a29-4a82-9197-f74e18e5094a",
+        "sentence": "有些人，你以爲可以見面的。有些事，你以爲可以一直繼續的。然後，也許在你轉身的那個剎那。有些人，你就再也見不到了。當太陽落下，又升起來的時候，一切都變了，一不小心就在也回不去了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 88
+    },
+    {
+        "uuid": "73c436fd-f756-4d8c-9353-770f002125fa",
+        "sentence": "那你知道洛杉磯凌晨4點的樣子嗎？滿天星星，寥落的燈光，行人很少。",
+        "type": "internet",
+        "from": "科比",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "76e23e49-f5c7-4faa-b963-ca9fe10e1ba6",
+        "sentence": "你大概不知道，我曾那麼努力的想在你的世界裏存在的久一點，再久一點。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "baf02109-6df3-4235-814e-62fa157bea8d",
+        "sentence": "行走於蒼穹之上，將星空獻給你。",
+        "type": "internet",
+        "from": "scp-cn-027",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "9577eb7c-7854-49f9-8edc-e7d9b3e86a16",
+        "sentence": "不戀塵世浮華，不寫紅塵紛擾，不嘆世道蒼涼，不惹情思哀怨；閒看花開，靜待花落，冷暖自知，乾淨如始。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 48
+    },
+    {
+        "uuid": "e9437535-8ea4-469b-a20c-ed9ea355373e",
+        "sentence": "一舉一動，都是承諾，會被另一個人看在眼裏，記在心上的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "5972e994-3bfc-40da-9c55-e61981e636ed",
+        "sentence": "遠方未必遠，未來一定來。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "f7a0be20-9877-49d8-8a4b-b1a1ef829b0b",
+        "sentence": "世界美好與環環相扣。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "f2b983c3-132d-4e56-a7f4-1512837396fe",
+        "sentence": "見到你那一刻我心裏有場海嘯，可我靜靜站着，沒有讓任何人知道。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "509869de-4ba7-4462-acae-d8bcba92944f",
+        "sentence": "你沒有捨不得，我也不好意思難過。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "470e13ef-fdb2-407f-a58a-08bb78f055f8",
+        "sentence": "若他仍在世，現在可能會嘗試做不同的音樂，發掘新人，不過我們個性一樣，會去挑戰自己。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 41
+    },
+    {
+        "uuid": "889e6b96-f9c3-40e3-ad6f-f2568df2a2a1",
+        "sentence": "要把所有的夜歸還給星河，把所有的春光歸還給疏疏籬落，把所有的慵慵沉迷與不前，歸還給過去的我。明日之我，胸中有丘壑，立馬振山河。",
+        "type": "internet",
+        "from": "德卡先生的信箱",
+        "created_at": 1723785011,
+        "length": 63
+    },
+    {
+        "uuid": "39e9ac4a-f8aa-4add-8f58-cc56a1dfda3a",
+        "sentence": "聽都沒聽說過的事，假裝聽懂、明白是一件很失禮的事情。",
+        "type": "internet",
+        "from": "令人心動的offer",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "21a800c6-bab1-431b-89f2-8fa0aae27d4f",
+        "sentence": "世上本沒有什麼歲月靜好，只是有人爲你負重前行。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "37ca11b2-e84f-4c6f-843d-7356033022b5",
+        "sentence": "這個社會歧視女性，也歧視男性。本質上來說，這個世界歧視弱者。",
+        "type": "internet",
+        "from": "硬核的半佛仙人",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "4b85f44a-6145-4e93-ad81-fe3fc3d061ca",
+        "sentence": "一見如故，生萬千歡喜心。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "33f37141-a307-449f-813a-ad2185a5de9f",
+        "sentence": "逆着光行走，任風吹雨打。",
+        "type": "internet",
+        "from": "起風了",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "d3926354-4be8-4b42-911e-c2767ca29050",
+        "sentence": "其實結束並不是真正的結束，而是美好的開始。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "2e5470df-501c-4092-8e7c-727e982c674a",
+        "sentence": "不是天才，就要慎獨。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "c5bfb760-2fbb-45d8-afe4-39c84e43a3dd",
+        "sentence": "不求聞達，但求心安。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "bcc2e166-3937-4f09-bd9b-e848ce45f6a0",
+        "sentence": "長大了，就要自己做決定，哪怕是艱難的決定。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "95a051b3-5309-4121-80d5-aacf9317be6a",
+        "sentence": "衛星軌道千萬條，心心相印才永久。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "1364e81c-b0e7-4d67-a2f6-9003ecb6f427",
+        "sentence": "我們最終都要遠行，最終都要跟稚嫩的自己告別。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "6e3f214d-973d-44b5-9e57-e8e9a12ade6a",
+        "sentence": "泡夜店，紋身，打洞，買醉⋯⋯這些事看似很酷，其實這些事一點難度都沒有，只要你願意去做就能做到。更酷的事情應該是那些不容易做到的事，比如看書，健身，賺錢，用心愛一個人，這種在常人看來無趣且難以堅持的事情。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 101
+    },
+    {
+        "uuid": "94ac13d3-404f-4b28-9c3d-7cfda5c22040",
+        "sentence": "我這個人虐點特別奇怪：不怕死不怕殘，但我怕看見誠實的人被迫說謊；正直的人被迫彎腰；癡情的人變得薄情冷漠；直言者被迫噤聲；理想主義者親眼見到理想破碎。謊話連篇者最後的一句真話；奴顏婢膝者最後挺直了腰桿；緘口自保者突然仗義執言；曾遭理想背叛的人最後選擇爲理想而死。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 130
+    },
+    {
+        "uuid": "a4cf13d5-44d4-43d3-864f-fea84315ed39",
+        "sentence": "我所有的自負皆來自我的自卑，所有的英雄氣概都來自於我的軟弱。嘴裏振振有詞是因爲心裏滿是懷疑，深情是因爲痛恨自己無情。這世界沒有一件事情是虛空而生的，站在光裏，背後就會有陰影，這深夜裏一片寂靜，是因爲你還沒有聽見聲音。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 108
+    },
+    {
+        "uuid": "c86a3f0f-7192-4573-95e1-8b04b723d0fa",
+        "sentence": "一個人在沙漠的機場，等一艘開往亞特蘭蒂斯的船。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "f236d9c2-63e4-4499-958c-d5db0cd6feea",
+        "sentence": "“不去努力然後告訴自己我根本就不想要”的痛苦，比“拼命努力後失敗”的痛苦，要小得多。",
+        "type": "internet",
+        "from": "未知",
+        "created_at": 1723785011,
+        "length": 42
+    },
+    {
+        "uuid": "244fe13d-a575-44dc-9c84-2f5e38dbfa33",
+        "sentence": "我生來就是高山而非溪流，我欲於羣峯之巔俯視平庸的溝壑。我本來就是人傑而非草芥，我站在偉人之肩藐視卑微的懦夫。",
+        "type": "internet",
+        "from": "雲南華坪壩女高校訓",
+        "created_at": 1723785011,
+        "length": 54
+    },
+    {
+        "uuid": "b681ce7b-8028-4541-8d99-9a84fb2ab80c",
+        "sentence": "不要眼睛一紅，就覺得人間不值得了，散夥乃是人間常態，你我哪能例外。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "9a7efd9b-3156-4e75-b49b-f0a0fd20d00d",
+        "sentence": "從來就沒有什麼失敗的人，只有半途而廢的人。",
+        "type": "internet",
+        "from": "錘子科技發佈會",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "c7db984b-671f-4155-bf25-f898573a2824",
+        "sentence": "明知道這顆種子不會發芽，卻依然每天盼望它能長大。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "0df076a0-b495-4b62-865c-3941ca7e4a9f",
+        "sentence": "予力衆生，成就不凡。",
+        "type": "internet",
+        "from": "Microsoft",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "72f923fd-5c21-4207-8844-a9faec0b0503",
+        "sentence": "生命的遺產是對知識的更新。",
+        "type": "internet",
+        "from": "YJango",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "169309f2-4250-44c9-aa24-760480a902db",
+        "sentence": "我已經很乖了，自己把全部的委屈和心酸都宣泄在黑夜裏。",
+        "type": "internet",
+        "from": "網易雲",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "1301c061-2802-406e-92d2-741788190963",
+        "sentence": "I'm still asking you to believe - not in my ability to bring about change, but in yours. I believe in change because I believe in you.",
+        "type": "internet",
+        "from": "Twitter",
+        "created_at": 1723785011,
+        "length": 134
+    },
+    {
+        "uuid": "71ab7650-053e-4136-ac7e-fd19255550eb",
+        "sentence": "莫要在詩中迷茫。又何必孤自彷徨。你爲黑夜點亮一盞燈，黑夜會爲你綻放漫天星光。",
+        "type": "internet",
+        "from": "回聲",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "f50c0983-8409-4ad8-83ff-07f94912494f",
+        "sentence": "賞一朵野花，何必嗅到沁人的花香。扔一塊石子，又何必知曉大海的深邃。",
+        "type": "internet",
+        "from": "回聲",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "4ab0c190-155e-434e-8571-9ccdac7be903",
+        "sentence": "快步行過的小路旁，青草開得正旺。莫要只是追逐夢想，而錯過溫情，與花香。",
+        "type": "internet",
+        "from": "輕駐",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "a45dc3a2-51df-44d1-9adc-a1205489a686",
+        "sentence": "往事真的不堪回首嗎？",
+        "type": "internet",
+        "from": "Ajiang's Blog",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "ed70ffae-0564-4daa-a904-b43d2c402505",
+        "sentence": "你得到什麼東西，必然就會失去什麼東西。如果你覺得你什麼都沒有失去，那可能僅僅是你覺得。",
+        "type": "internet",
+        "from": "studyMachine",
+        "created_at": 1723785011,
+        "length": 43
+    },
+    {
+        "uuid": "405a859c-088d-41bb-86a2-1fdd64e602e0",
+        "sentence": "原是今生今世已惘然，山河歲月空惆悵，而我，終將是要等着你的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "721fd825-01f5-4018-aaf7-b1929f597c18",
+        "sentence": "樂觀主義和悲觀主義對世界都有貢獻，前者發明了飛機，後者發明了降落傘。",
+        "type": "internet",
+        "from": "未知",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "69546b4a-e807-4b19-a09f-d35f17985aff",
+        "sentence": "人總要抱緊什麼才知道自己真的存在，哪怕那只是幻影。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "164c27b4-0f29-4142-b78d-2c5a2012c39f",
+        "sentence": "我命由我不由天，吳鉤彎，展鋒寒。",
+        "type": "internet",
+        "from": "原創",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "b1e2610f-f241-4623-af20-f479c998b577",
+        "sentence": "當我們熟悉的一個個名字相繼離開時，我們便知道，時代的接力棒就要到我們手上了。",
+        "type": "internet",
+        "from": "b站評論",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "1d7c2cdd-b7c0-41e5-a425-f152a17fcd8d",
+        "sentence": "人生有那麼一首詩，往往是當你擁有它的時候，你沒有讀懂它。而當你讀懂它時，它已經離你遠去了，而這首詩就叫青春。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 54
+    },
+    {
+        "uuid": "70630c37-acca-4af8-bcbc-57b41eb56c56",
+        "sentence": "記憶是掌心的水，不論你攤開還是握緊，終究還是會從指縫中一滴一滴流淌乾淨。只是，那水的涼意，卻是可以讓人始終無法忘記！",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 58
+    },
+    {
+        "uuid": "20d18c83-a699-4aa3-ac88-f8faf5bca3ee",
+        "sentence": "這雨生於天，死於地，中間的過程就是人生。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "c87500a7-ce96-4c7d-a0fe-cb861c41af9c",
+        "sentence": "愛情就像一條河，左岸是明滅千年的歡笑，右岸是燭光下永恆的沉默，中間流淌的，是年年歲歲淡淡的寂寞。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 48
+    },
+    {
+        "uuid": "09cc745f-8924-490f-8709-97d71ee8ae69",
+        "sentence": "人亡則死，心亡則忘。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "baf08b2b-1c7a-40f4-9703-78896c451b3d",
+        "sentence": "你曾打馬過銀河，倒影一百光年長。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "3ba5c3bf-961c-42ae-9965-8f715a9290f7",
+        "sentence": "貧瘠的土地上，長不出和平的大樹；連天的烽火中，結不出發展的碩果。",
+        "type": "internet",
+        "from": "亞洲相互協作與信任措施會議第四次峯會",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "ca3563c0-ba26-4a1d-8ad4-91b4ae6de156",
+        "sentence": "總是在失去後，纔會想再擁有，總是在離別中，纔想在回頭。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "71e7848e-d58d-401d-a888-843f36cf66a2",
+        "sentence": "少幾分執着，多一些灑脫。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "fc4d3712-e5ca-449a-939a-3e2c399a7074",
+        "sentence": "我眼中的世界，你們看不到。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "dbf71d88-a775-4163-99f5-dfcc0dc8bc85",
+        "sentence": "無次數的沉淪就是爲了甦醒。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "438ea7a9-1cf2-43e1-9337-60a58c52c17a",
+        "sentence": "花草落地生根，它有選擇麼？",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "c926d4f6-9791-4aa4-998f-c32affc98fe9",
+        "sentence": "一切真實與虛假，一切輝煌與破滅，只存後人之言，只存歲月之中。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "aff8bdfd-a0d9-43e5-a51a-198a4e1cc40e",
+        "sentence": "我左手是修魔海短暫的因果，右手裏百年一個漫長的孤陌。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "16107247-39f6-48de-b167-47e6e1527733",
+        "sentence": "無法避過輪迴，而歲月亦沒有等我，你，何時來帶我。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "10386157-1305-4b1d-8baa-19401013a48e",
+        "sentence": "聞道者，朝生夕死，足爾；尋道者，忘生之死，憾爾。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "4a88968a-c5ad-451d-b1dd-b53a9eab8d52",
+        "sentence": "那些曾經相識依稀還在，卻在風雲變幻年輪中，如塵埃落江，尋已無痕。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "032aed81-5268-4807-8f9b-bef91058ee53",
+        "sentence": "如果這天地間的世人皆醉，而你獨醒，則等於是世人皆醒你獨眠。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "a7d54fc9-1566-47e3-98e7-ddd42cba2b06",
+        "sentence": "滿堂花醉三千客，一劍霜寒十四州。",
+        "type": "internet",
+        "from": "我只想安興休仙",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "244d9acb-98a4-4011-bc9a-534a1c2b22aa",
+        "sentence": "背影要顯得很高大，纔夠真實的自己躲在自己的陰影下。",
+        "type": "internet",
+        "from": "弱智吧",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "30cb4263-4e92-49ef-89fa-bdb286c95721",
+        "sentence": "我們執着於尋找對方缺少的品質，真是太傻了。",
+        "type": "internet",
+        "from": "面紗",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "ebd3b7cc-2136-477f-bb46-09aff857f5a5",
+        "sentence": "戀愛是爲了開心，選擇不愛也是。",
+        "type": "internet",
+        "from": "《佚名者錄》",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "4961a8a4-1a50-4e24-ae8c-41b974390a52",
+        "sentence": "少年與愛永不老去，即便披荊斬棘，丟失怒馬鮮衣。",
+        "type": "internet",
+        "from": "莫峻",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "e56c2805-fd39-498a-9bdf-86d31e90164b",
+        "sentence": "我們總喜歡拿順其自然來敷衍人生路上的荊棘坎坷，卻很少承認，真正的順其自然是竭盡所能之後的不強求，而非兩手一攤的不作爲。",
+        "type": "internet",
+        "from": "戀練有詞",
+        "created_at": 1723785011,
+        "length": 59
+    },
+    {
+        "uuid": "b1511b5f-7216-4b89-953d-2b331233668d",
+        "sentence": "現實與理想相差了十萬八千里，我馬不停蹄，卻也鞭長莫及。",
+        "type": "internet",
+        "from": "聽《稻香》時的一些感慨",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "0574318a-175c-4ae5-9f6d-3051dbe760b3",
+        "sentence": "Discover, Create and Use.",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "6e619101-bbce-42fc-8ba1-741c134233f1",
+        "sentence": "合羣是平凡的開始，獨行是拔尖的開端。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "d432d743-1760-477b-bcfc-6935acff567d",
+        "sentence": "你可以不學習，但你的競爭對手不會！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "df6966ed-88ab-44af-92d3-c55340820729",
+        "sentence": "我們的過去都有一個摯愛，在沒遇到真愛時，我們一直專一的自以爲是。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "025aae0c-2b83-40f7-abc3-75c1f7382110",
+        "sentence": "幸福，就是找一個溫暖的人過一輩子，然後一輩子都是溫暖的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "0db10e7a-d89d-4009-9985-129fa1989f72",
+        "sentence": "The quieter you become, the more you are able to hear.",
+        "type": "internet",
+        "from": "Kali Linux",
+        "created_at": 1723785011,
+        "length": 54
+    },
+    {
+        "uuid": "97b02cc7-d79b-4f24-9969-c3969ad730ef",
+        "sentence": "就此拂衣去，水覆舊榮徑。",
+        "type": "internet",
+        "from": "柒年志",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "f5658fe4-4977-4cd2-967a-3d1e1d43e5ce",
+        "sentence": "我開始閱讀，因爲生活否定了我，而閱讀卻好心的肯定了我的愛好和我的個性。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "33e0424d-47f4-4173-a818-ab38c3e980a2",
+        "sentence": "人只能賺自己認知範圍內的錢，也只能擁有自己認知範圍內的生活。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "c44a9998-8916-487e-a531-5e71dc1cc337",
+        "sentence": "嘴裏塞滿無知的夢想，醉了就吐一地閃光。",
+        "type": "internet",
+        "from": "詩歌維基",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "861928e6-2440-4f46-9e5e-c9c65e118490",
+        "sentence": "聰明是一種天賦，而善良是一種選擇。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "70904234-c95c-4a60-a7b8-9dbb4c630f6d",
+        "sentence": "我當然不會試圖摘月，我要月亮奔我而來。",
+        "type": "internet",
+        "from": "黛麗·赫本",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "0ef7a10c-9547-4299-b3c2-3f635f616a36",
+        "sentence": "成功への道はとげに満ちており、ハードワークは成功につながります.",
+        "type": "internet",
+        "from": "yuanziyu",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "f1c341be-72e2-4c7a-a2c3-aef95ade6e3d",
+        "sentence": "挑戰自我，不進則退。",
+        "type": "internet",
+        "from": "Dzxium-DZX組",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "a1b1eeb4-6d8a-4779-a02f-0ca1f934df59",
+        "sentence": "故事不是人生指南，你喜歡，可能只是你遇過。",
+        "type": "internet",
+        "from": "雜亂無章",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "3454ad10-3e1a-42d9-8660-327aad064c80",
+        "sentence": "我要做一顆星星，有棱有角，還會發光。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "3b1d0442-5556-46a3-9813-8a7e187c3146",
+        "sentence": "Yesterday you said tomorrow.",
+        "type": "internet",
+        "from": "NIKE廣告",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "64621abe-f70d-4a30-81f6-42d57782265e",
+        "sentence": "穹頂之下，仰望繁星。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "7eebac44-0f40-427b-a368-2c3226e4f5fe",
+        "sentence": "忘掉擁有過的花，去種有結果的樹。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "7ee417a8-5c94-4147-8681-f9bb20b34549",
+        "sentence": "趁天空不注意，劫持一點晚霞送給你。",
+        "type": "internet",
+        "from": "評論",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "576e6029-c4e8-461d-a0b1-b4ebc6dc8ef2",
+        "sentence": "所有的偶然，不過是想要遇見你。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "972f2d52-4642-4867-9224-da0dbda52dab",
+        "sentence": "我問風扇我醜嗎，風扇搖了一晚上頭。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "4f30ef0d-1a83-4b9d-b7c9-f55bc2633eb0",
+        "sentence": "沒有激流就稱不上勇進，沒有山峯就談不上攀登。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "6bbb4501-de6e-465b-bcec-6217937ea8a7",
+        "sentence": "往昔紅顏夢，今朝朦朧淚。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "b3045bda-c286-4afa-ba48-193e809159fd",
+        "sentence": "The wrong person teaches you to grow up, the right person accompanies you to grow up.",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 85
+    },
+    {
+        "uuid": "5b20b9ae-7961-430f-a0aa-b9fc26ff6416",
+        "sentence": "世界上有很多真實的愛情，它們發生的時候都是真的，但讓人悲傷的是，它們改變的時候、消失的時候，也是真的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 51
+    },
+    {
+        "uuid": "1c3c6cc0-11eb-4037-ac2a-778e56ded717",
+        "sentence": "活的不快樂，本質上源於自己的無能。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "c832146b-7434-41b1-814b-9f8c4aa69a8d",
+        "sentence": "修道者，逆天而行，註定要一生孤獨。",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "efb372f1-aba2-4e4e-8fe5-faa48b130951",
+        "sentence": "不做無情的仙，只做有情的人！",
+        "type": "internet",
+        "from": "仙逆",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "c31cf432-db46-436d-8b38-f607edab8b27",
+        "sentence": "你是真不知道努力變優秀的人生有多爽，還是，你早就接受了所謂命運的安排？",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "25466e7a-37da-43db-ab3e-fdc407e4748c",
+        "sentence": "你真的，不打算用自己喜歡的方式去過這一生嗎？",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "d0096696-b18a-49c8-9cb5-76eab0d03256",
+        "sentence": "找不到自己的位置，是很可怕的事情，就好比天黑了不知道睡覺。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "096f3c67-410e-4692-aad5-3ef62789547e",
+        "sentence": "緣起，我在人羣中看你；緣滅，我看你在人羣中。",
+        "type": "internet",
+        "from": "快手",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "60265bd8-6ab6-4231-b749-158512ba529f",
+        "sentence": "我知道我無法主宰一切，但此時此刻，我是活着的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "42ae399f-0f32-4f16-9a62-ed15fd5c2ec4",
+        "sentence": "神把黑暗中跳舞的心臟叫做月亮。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "88a23788-f17d-4194-9fff-af1f03f58590",
+        "sentence": "我站在陽臺抽菸，我吸一口，風也吸一口，可能風也有煩惱吧。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "9a2ec027-4084-4e14-b3d0-a9e9af041a25",
+        "sentence": "少年的肩膀，要挑起清風明月和草長鶯飛，請成爲永遠瘋狂永遠浪漫永遠清澈的存在！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "0c290d7e-8d3d-4775-88f5-2bf5f95fd82e",
+        "sentence": "不要一遇沙漠，就懷疑生命綠洲的存在；不要一遇到困難，就懷疑人生目標的實現。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 37
+    },
+    {
+        "uuid": "d7ee0d1f-dec9-4798-8804-be342ba5f895",
+        "sentence": "所有的夢想最開始都是灰色，想蛻變爲五彩斑斕的花朵，需要時間和努力的教官。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 36
+    },
+    {
+        "uuid": "579f5788-30e9-4853-a1da-047ac1d533d5",
+        "sentence": "尊嚴，只在劍鋒之上；真理，只在大炮射程之內！",
+        "type": "internet",
+        "from": "艾躍進",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "eb621c4c-7f32-42e9-94db-8c31c69b2365",
+        "sentence": "當一束光照進黑暗，那就有罪，但如果這束光不離開，那便是救贖。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "4687a363-0f03-47c2-af3a-31c90819f994",
+        "sentence": "等到功成名就的一天，日月山川都來祝賀。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "761ca0ff-fc2a-4dab-8963-e59a286baf52",
+        "sentence": "面具戴久了，就會長在臉上哦。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "e02be6cb-a524-4d63-b05c-07a78f21d3b6",
+        "sentence": "十八成年亦乘風。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 8
+    },
+    {
+        "uuid": "6195671a-f095-46c3-840a-edec7b874609",
+        "sentence": "擼起袖子加油幹。",
+        "type": "internet",
+        "from": "習近平總書記新年賀詞",
+        "created_at": 1723785011,
+        "length": 8
+    },
+    {
+        "uuid": "3d19533d-62ad-4664-9c31-85ad0ea685a2",
+        "sentence": "此後人間應如是，天南海北不相逢。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "36c82b34-6c55-4395-93ba-8500ccb6b230",
+        "sentence": "這個世界的人都漸漸變得寂寞，大城市沒有鄰里之喜，只有小家的柴米油鹽。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "f4e4af0e-afb6-4bca-b928-c6108869d7ef",
+        "sentence": "精神生活的難是，轆轆飢腸算不上什麼，比起目標迷茫的前景同時沒有任何成就感。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 37
+    },
+    {
+        "uuid": "b711ada1-a687-4fff-aa77-75ab322175bc",
+        "sentence": "我也會照顧自己，而我照顧自己的方式就是：一個人安安靜靜的，在角落裏看自己喜歡的東西，僅此而已。",
+        "type": "internet",
+        "from": "嗶哩嗶哩",
+        "created_at": 1723785011,
+        "length": 47
+    },
+    {
+        "uuid": "378cf931-339a-45fc-b87e-91c53500ad2f",
+        "sentence": "我最喜歡你的那一年，那將是我永遠不會再有的十八歲。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "78af57bb-144f-49da-9f86-d0cf7ac5b0a5",
+        "sentence": "物是舊時物，人非舊時人。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "92599a6c-4066-49ce-b8bc-492b77b9e745",
+        "sentence": "我碰到一個男孩，前幾年活潑開朗，現在他滿身疲憊兩眼無光，我很想安慰他，於是我伸手碰了碰鏡子。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 46
+    },
+    {
+        "uuid": "568b2467-4050-4677-aa9e-b7ff475667e9",
+        "sentence": "被風吹奏的，總是那飄忽的哀愁；只有那無心人的寂寞，是風，怎麼也吹不散的煙火。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "bf0eac56-a042-4f8b-8d9f-f64e55144b12",
+        "sentence": "若不追憶，則從此聽不到那年華里，誰的嘆息。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "ad858c86-941a-47c4-9859-949ef3061dda",
+        "sentence": "一個人，應該有力量，將自己從一切沉重的、老舊的、無精打采的事物裏拔出來，用不斷地嘗試、變通改變自己的境遇。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 53
+    },
+    {
+        "uuid": "5e5a022a-3285-41ce-9553-da42e1aaa6bb",
+        "sentence": "想要更多的力量，去愛這個世界。",
+        "type": "internet",
+        "from": "微博",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "b10bc097-d99e-49e5-96c5-336829aa7fa4",
+        "sentence": "相愛不需要技巧，但是相處需要。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "4155671b-3e31-48c0-93c2-af009b3e3e0f",
+        "sentence": "前世修來的緣，凝聚了數千年，方可修得一次我親自爲你擺着船槳，帶着你走過那條叫做忘川的河，渡着你，去往彼岸。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 53
+    },
+    {
+        "uuid": "db44beb1-6465-4146-8139-bf9a67ccddad",
+        "sentence": "一樣花開一千年，獨看滄海化桑田；一笑望穿一千年，幾回知君到人間。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "742c1375-f420-4101-a1d8-aa0543fab73e",
+        "sentence": "生有涯，知無涯，輪迴幾多道無涯；地有邊，天無邊，生死幾許念無邊。",
+        "type": "internet",
+        "from": "求魔",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "490d2e88-c1d7-404d-b1bf-09331734bc88",
+        "sentence": "梧高鳳必至，花香蝶自來。",
+        "type": "internet",
+        "from": "百度",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "6b19094f-6b9e-4cd1-8205-c797d05b48e0",
+        "sentence": "他鄉縱有當頭月，不及故鄉一盞燈。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "75c0e243-e471-4541-b1d1-503248f247d2",
+        "sentence": "山海自有歸期，風雨自有相逢，意難平終將和解，萬事終將如意。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "45d25d64-047f-4644-8f1f-1257562b47cd",
+        "sentence": "遠赴人間驚鴻宴，一睹大唐盛世顏。",
+        "type": "internet",
+        "from": "雜句",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "ae216853-fe0a-4ac0-84d0-f627cb68d0c7",
+        "sentence": "晚上我突然被同桌叫醒，我看着熟悉而又陌生的同學們我激動的告訴他們我做了一個很長的夢。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 42
+    },
+    {
+        "uuid": "da11e841-350f-4580-b576-496efe3f3b56",
+        "sentence": "宇宙中只有一個地球，毀掉它容易，回頭路難走。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "74630c77-8538-4adc-8a76-140f76c7e87c",
+        "sentence": "我以爲可以置身事外，後來我才發現，其實，沒有人可以獨善其身。所有人都在這場風波中，越陷越深，最後被捲入風暴中心，屍骨無存。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 61
+    },
+    {
+        "uuid": "2dc2d5b4-3bd1-43cb-9adc-4fd516920797",
+        "sentence": "時間是件無價的易耗品，不管你願不願意，它總是被消耗着。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "f6279340-2920-46b5-8d46-a0e24049fe01",
+        "sentence": "我們現在所做的，只是自認爲是動態規劃的貪心罷了。",
+        "type": "internet",
+        "from": "博客園",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "cb548d10-2d39-48af-9c8c-52ccf459e27b",
+        "sentence": "不要悲觀地想會比較好吧。因爲人生只有一次而已；無論發生什麼事，只要做就行了。",
+        "type": "internet",
+        "from": "niconico",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "e0acc460-c870-4494-90bb-acfe6dcde775",
+        "sentence": "我清楚知道我跟你中間有一張沒捅破的紙，一堵危聳的牆，一段懵懂的青春。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "2e805459-867c-44ef-ae69-66cda6d9e650",
+        "sentence": "有意義的人等再久都有意義。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "17261cff-6e93-47c9-aa3e-a0522d46b76b",
+        "sentence": "做人瀟灑一點，別爲了一個不愛你的人浪費感情。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "5a110fbb-6992-49f6-b1fb-5f6c37abaad9",
+        "sentence": "人爲什麼要努力？因爲怕有朝一日，普通的我，遇見特別的你！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "c2807dff-9cb5-4b45-a1ec-82983f426259",
+        "sentence": "當痛苦綿延不絕，當慾望與日俱增，命運其實正在告訴你：嗨，改變的時候到了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 36
+    },
+    {
+        "uuid": "e0f5af7a-e02d-4d60-8691-16a3186c09b3",
+        "sentence": "還好還可以想你，不然拿什麼對抗生活的瑣碎和無趣。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "2cd40caf-954e-4827-a43b-e81cc005dfd9",
+        "sentence": "遠赴人間驚鴻宴 ，一睹人間盛世顏。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "ad36abdf-f2a4-452d-ac8f-372b57d0c6d3",
+        "sentence": "祝你此生，夢想光芒，野蠻生長，永不彷徨。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "4eb4bd33-0b63-4b9e-8d56-dbd7a056b232",
+        "sentence": "你就是盛開着的，漫山遍野的溫柔。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "acf6c790-0ca5-4b6e-b953-664ec248e384",
+        "sentence": "想要讓每一天重新來過，又不想讓仔細回味每一天。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "bc99ac5e-e244-4ec5-8903-2587967f34c2",
+        "sentence": "回望過去，無論何時何事，總會嘲笑當時的愚蠢，但又會敬佩當初的那股熱情和衝動。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 38
+    },
+    {
+        "uuid": "8ec66b61-4bca-41a7-bcb6-58cf2941df6b",
+        "sentence": "命由己造，相由心生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "d0e9cb7f-1ce4-44fb-9f92-203794423194",
+        "sentence": "一陰一陽之謂道，樂天知命故不憂。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "23768be2-0f23-4587-a97c-4940be089591",
+        "sentence": "蒼天有眼，命數天定，但行好事，莫問前程。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "647578ab-1986-410c-a6e5-03e6dab23080",
+        "sentence": "天賦不能帶來的東西，努力或許可以。",
+        "type": "internet",
+        "from": "青春雜貨鋪",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "02eb14e6-b99b-4c21-a92d-2505315292ad",
+        "sentence": "喜歡的時候沒辦法擁有，能夠擁有時，卻再也沒辦法喜歡了。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "a8fb6a0b-5a18-4409-8bcd-89af9634b7ac",
+        "sentence": "手執煙火以謀生，心懷詩意以謀愛。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "e99e61cc-7454-4a3e-bd9b-192eb8643b01",
+        "sentence": "繞遠的路，總能看見更美的風景。",
+        "type": "internet",
+        "from": "洛谷",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "4bc680a2-9934-4329-b817-6070e1039083",
+        "sentence": "人本身可以是聚光燈，我自己可以就是發光體。",
+        "type": "internet",
+        "from": "時代少年團",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "e504ec99-f7b7-4086-846c-b618064d1efe",
+        "sentence": "你不一定逆風翻盤，但請一定向陽而生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "f25b1814-c1c5-4e37-94cd-d68367bd90e0",
+        "sentence": "人這一生大約會說8.8萬謊，最容易脫口而出的是，沒事。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "f9a68789-ff47-4708-afa0-f096316533a7",
+        "sentence": "願你無所畏懼，向陽而生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "e9df3124-beff-409d-a51a-3425c096ee09",
+        "sentence": "鹽於律己，甜以待人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "59ac1f87-cd5b-4021-8f8a-bd60961ca56b",
+        "sentence": "就算未曾擁有，也要滿懷期待。",
+        "type": "internet",
+        "from": "抖音",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "f04d1eeb-ef5f-435a-aa4c-e40c6a33d169",
+        "sentence": "所謂最難忘的，就是從來不曾想起，卻永遠也不會忘記。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "e6fc10d1-82c3-4209-a3ac-fa3545f0e43c",
+        "sentence": "我與舊事歸於盡，來年依舊迎花開。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "c243e63b-1fb4-4d7c-89e7-42000874ec3b",
+        "sentence": "前世若不相欠，今生怎會相見。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "09b3ab26-97a9-405e-b843-33f4f6d98d33",
+        "sentence": "一生一世一雙人，半醉半醒半浮生，一花一世界，一葉一如來，一砂一極樂。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "2eccc33c-f7f2-46b0-8a39-77b312d4d02d",
+        "sentence": "你的一生，我只借一程，這一程便是餘生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "e3725cee-9cb7-4792-bc90-0ca2662c1219",
+        "sentence": "願萬般熙攘化爲清風明月，四方夢想變成未來可期。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "66fa994e-6e01-4ca2-b90c-dc89dcbd7c19",
+        "sentence": "自古人生最忌滿，半貧半富半自安，半命半天半機遇，半取半舍半行善；人生一半在於我，另外一半聽自然。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 48
+    },
+    {
+        "uuid": "55b0d650-9ce9-408e-a6b2-2fafe1a907d5",
+        "sentence": "保持熱愛，奔赴山海。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "ec26aba9-0434-4551-a96e-427aa22fcba1",
+        "sentence": "拼命奔跑，華麗跌倒。人山人海，邊走邊愛。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "986bb1ba-45df-47d1-9cbd-8fc1acc03051",
+        "sentence": "如果本來就知道是結果失敗的，那爲何還要嘗試呢？",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "ae4f2370-77a2-4bf8-99ad-c30448f3eb42",
+        "sentence": "少年沒有烏托邦，心向遠方自明朗，與風隨行皆理想，遺憾最終皆幻想！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 32
+    },
+    {
+        "uuid": "cf217523-3273-47e2-824f-c2f7e493395f",
+        "sentence": "天空偷喝了紅酒，醉了臆想，紅了臉頰，成了晚霞。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "f238738e-dd93-408a-86c0-a69fdcb4f1a6",
+        "sentence": "或許相遇不再避開纔是真的釋懷了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "93be916d-b4a4-4b93-a1f1-b7614693a8c9",
+        "sentence": "歲月總讓人成長，卻從不指明方向。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "edf2abfb-28e6-4040-99f9-1358ff97c3ba",
+        "sentence": "我在你看不見的地方，看了你無數次。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "f863080b-85b9-48ad-8573-a620292c6ecd",
+        "sentence": "The best dream in the world.",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "a8f4cdf1-1449-485f-9737-753b6fa55dda",
+        "sentence": "已逝者懷抱着愛撒手人間，未亡人揹負着愛向死而生。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "43c23b23-969b-4ef8-a758-8ce0d574bd90",
+        "sentence": "浪蕩子死於忠貞，陰謀家死於忠誠，偷竊者死於奉獻，自私者死於犧牲，向陽花死於黎明之前，野草死於無人問津的風，BE美學有着最殘忍也最熱烈的愛。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 69
+    },
+    {
+        "uuid": "e33e83d2-f47c-45d9-b489-097d64071fae",
+        "sentence": "在太上忘情卻終究人非草木。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "5c15f404-9a43-4128-9bba-18816294632f",
+        "sentence": "美在盛世煙火，人間喧囂，他們終成遺憾。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "a4408cf9-2cb7-46a1-b32e-0c49f6d5e4c0",
+        "sentence": "你把一切都解構了，纔會發現很多被歌頌的事情都是莫名其妙，很多事情存在的唯一意義就是被歌頌。",
+        "type": "internet",
+        "from": "百度貼吧",
+        "created_at": 1723785011,
+        "length": 45
+    },
+    {
+        "uuid": "c941ad18-2d84-4973-890e-c975d3b191a3",
+        "sentence": "總會有始料不及的運氣和忽如其來的驚喜！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "64f45aae-af51-457f-8c56-03c483173fc8",
+        "sentence": "落幕時留下的輪廓和灰燼是留給這世界的一個吻和一份嘆息。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 27
+    },
+    {
+        "uuid": "37651848-15ea-4d0d-807b-274403f4ff31",
+        "sentence": "心碎和遺憾拼湊出來的風華絕代、美不勝收，血染的玻璃最令人無法自拔。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "67666ab7-f2e4-4165-a7c7-6cd23eff6b2f",
+        "sentence": "人在年輕時，不該遇到太驚豔的人。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "891fae37-777e-46e6-ba21-8e323564dc85",
+        "sentence": "他們不配做知己，不必有結局。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "a41570d5-a861-454b-b536-ecc00a9a22eb",
+        "sentence": "生活是晨起暮落，日子是柴米油鹽，喜歡煙火氣的平淡與真實。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "9dc41860-a595-4f06-94d3-d512cf292822",
+        "sentence": "人生縱使失敗了99次，也要再努力一次，哪怕僅僅是爲了湊個整數。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 31
+    },
+    {
+        "uuid": "5b9ccc5b-f65a-47a1-a2c5-e10edb75c73d",
+        "sentence": "反正年紀還小，日子還長，那就一邊生活，一邊期待吧。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "cfe66745-d05f-4f13-aac9-31a2744950ed",
+        "sentence": "對於沙漠中的旅行者，最可怕的不是眼前無盡的荒漠，而是心中沒有綠洲。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "28e39c4e-a3ac-48e8-9db7-f67676908bdb",
+        "sentence": "一種事物，一種感情，一旦失衡，就會失去它原來該有的樣子。",
+        "type": "internet",
+        "from": "失衡",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "0704ccd5-895a-478f-ba15-5b037de377aa",
+        "sentence": "我不知道將去何方，但我已在路上。",
+        "type": "internet",
+        "from": "千與千尋",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "fb649b68-3a1a-4a1f-b828-a5c251472203",
+        "sentence": "如果命運扼住了你的喉嚨，那你就撓命運的胳肢窩。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 23
+    },
+    {
+        "uuid": "56189400-790b-44a1-aa18-c26f6c644932",
+        "sentence": "眼睛可以近視，目光不能短淺。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "782e5642-00b2-4a2a-9eee-f9c1bc741531",
+        "sentence": "如果懼怕前面跌宕的山岩，生命就永遠只能是死水一潭。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "d431bd91-24ea-435c-b528-cb891774079b",
+        "sentence": "我們這個世界，從不會給一個傷心的落伍者頒發獎牌。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "6f0f6e38-53bd-4158-a779-e790f97e2ee0",
+        "sentence": "只有登上山頂，才能看到那邊的風光。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "fa10e042-6a52-4cbf-8958-a7e42d7e781c",
+        "sentence": "如果圓規的兩隻腳都動，永遠也畫不出一個圓。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 21
+    },
+    {
+        "uuid": "d3d83c91-9298-44fc-91b7-47719be85a00",
+        "sentence": "如果你瞄準月亮，即便迷失也只是落在星河之間。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "2931bca6-275c-4a66-9e55-a68ec70cd10c",
+        "sentence": "要活成兩種樣子，發光和不發光，不發光的時候都在爲發光準備。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 29
+    },
+    {
+        "uuid": "5a5f52d0-012a-452d-ad32-cee1d3e6d2d3",
+        "sentence": "當你對自己誠實的時候，世界上就沒有人能夠欺騙得了你。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "a156ba50-a82a-439c-851e-0c6d242abead",
+        "sentence": "你是年少的歡喜，倒過來也亦然。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "e6fbea22-6fbe-4f35-b0a0-12329b42e85d",
+        "sentence": "其實很多人都沒去過自己家鄉的景點，別問好不好玩了。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 25
+    },
+    {
+        "uuid": "44af221e-f6d5-4b4a-b432-785f933747c3",
+        "sentence": "世界上最耀眼奪目的就是清晨的第一縷陽光和讓人心動的臉龐，你一人獨佔兩樣。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 36
+    },
+    {
+        "uuid": "8e945112-362d-4f16-83bd-9ec42ba52fff",
+        "sentence": "總有一些東西，要用消失來證明珍貴。",
+        "type": "internet",
+        "from": "B站",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "924a4357-93d7-4920-a80e-fdada8df4c43",
+        "sentence": "如果你看過大海，就不會介意池塘裏的是非。",
+        "type": "internet",
+        "from": "抖音",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "31a11a4e-bc55-4e06-8408-95f0213c56ac",
+        "sentence": "落盡紅纓君不見，輕繪梨花淚沾衣。",
+        "type": "internet",
+        "from": "龍族",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "ea948539-061d-4bb1-b6ae-53b10d2f80f8",
+        "sentence": "與世界繁雜的一切難以和解，但亦如所有年輕的靈魂一樣，有一雙清澈的眼睛。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 35
+    },
+    {
+        "uuid": "2ca6807d-697b-4cff-83a5-a5eddc3a8191",
+        "sentence": "壓力不會轉化成動力。熱情纔會轉化成動力，壓力只會轉化成病歷。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 30
+    },
+    {
+        "uuid": "b2fd673d-3eb1-41f3-b679-bfb1e12d4d3f",
+        "sentence": "繞遠的路，總有風景。",
+        "type": "internet",
+        "from": "洛谷",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "8387058e-dff4-4262-b7f2-736f80bb5444",
+        "sentence": "就算是陰雨天，晾在陽臺上的衣服，也會有乾的時候。",
+        "type": "internet",
+        "from": "是老胡沒錯",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "54221270-b751-44de-9dfe-b4e7d9496843",
+        "sentence": "被風吹散的思念，捲起不羈的時間。",
+        "type": "internet",
+        "from": "霸氣句子",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "5597d14c-42b0-48cd-963f-6dea21e09752",
+        "sentence": "最美不過你回眸，眸中帶笑，笑似煙濃霧靄。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "63b8edc3-3744-4722-829d-1772e68956a7",
+        "sentence": "舌頭無骨卻是傷人最深。",
+        "type": "internet",
+        "from": "快手",
+        "created_at": 1723785011,
+        "length": 11
+    },
+    {
+        "uuid": "c91c64c5-2cea-46a7-b4b4-a541d8c2f5b3",
+        "sentence": "在我單槍匹馬的背後，是愛我的千軍萬馬。",
+        "type": "internet",
+        "from": "黛西",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "c6a20655-3f39-43ef-ba3e-c39b22d5f6a0",
+        "sentence": "哪裏都去不了，就想念起大海來。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "4b148d4f-8fe1-450b-86d2-07c812a45667",
+        "sentence": "其實我們每個人都是一座孤島。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "2b9db11d-ffdb-4569-8d77-9cc10d8bc43a",
+        "sentence": "我們這羣人，苦沒有真正苦過，愛沒有用力愛過。每天受着信息大潮的衝擊，三觀未定又備受曲折。貧窮不再是正義，又妄圖不讓金錢成爲唯一的追求。過早看到了更大的世界，勤奮卻又不過三天。熱血透不過屏幕，回憶止於遊戲和工作。像一羣沒有根的孩子，在別人的經歷和精神里吵鬧。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 128
+    },
+    {
+        "uuid": "82ad6d71-6499-433b-94f5-04c7ab41c87e",
+        "sentence": "熱情中的冷靜讓你鎮定謙虛，冷靜中的熱情使你執着不懈。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "4de43f0c-7282-472c-9c6c-e93ebc83bbd9",
+        "sentence": "有些日子眨眨眼一下子就過去了，然後永遠懷念。",
+        "type": "internet",
+        "from": "抖音",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "131c1a04-b450-4d39-a394-565a3792a483",
+        "sentence": "要發光，而不是被照亮。",
+        "type": "internet",
+        "from": "抖音",
+        "created_at": 1723785011,
+        "length": 11
+    },
+    {
+        "uuid": "fca38d81-ac60-48a7-a180-cbeebfdfdc67",
+        "sentence": "輝煌一刻誰都有，別拿一刻當永久。",
+        "type": "internet",
+        "from": "bilibili",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "5447c479-8ca8-4962-ba10-3656f93024f0",
+        "sentence": "你看那通天的巨塔，每時每刻都有人往下跳。我小時候不懂，以爲那是雪花。",
+        "type": "internet",
+        "from": "Twitter",
+        "created_at": 1723785011,
+        "length": 34
+    },
+    {
+        "uuid": "a5b9d776-a73c-4d7f-9559-af535e383633",
+        "sentence": "懵懂少年，不知天涯多遠。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "e02beba0-84b6-44fb-958e-ee8bb1139456",
+        "sentence": "爲了理想的實現，航行的孤獨在所難免。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "6f0fb558-c448-425e-80d5-7f9e2d785378",
+        "sentence": "因爲那裏面的理想世界，可能我們看的時候已經把自己代入進去了，故事結尾的時候我們又不得已回來現實，自然會空虛。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 54
+    },
+    {
+        "uuid": "ce4c4a20-8697-4a7b-a25e-47e705bb1323",
+        "sentence": "不是消失的太陽，也沒多少的力量，仍會盡力地發光。",
+        "type": "internet",
+        "from": "草神disco",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "2eadf32d-5acf-44ca-9442-fa762db699be",
+        "sentence": "雙向奔赴，絲線重合，我們仰頭探望，便是樹狀星辰。",
+        "type": "internet",
+        "from": "Xor Tree",
+        "created_at": 1723785011,
+        "length": 24
+    },
+    {
+        "uuid": "478210f5-d364-476d-8e04-17afb22992e6",
+        "sentence": "要成爲光，因爲有怕黑的人。",
+        "type": "internet",
+        "from": "現實",
+        "created_at": 1723785011,
+        "length": 13
+    },
+    {
+        "uuid": "30b7ce3f-bd2a-46e5-8304-51a68ce1c271",
+        "sentence": "野獸潛心於新的方向，編撰智慧之章，洞悉世界萬千。在追隨者與侍者的祈祝中，野獸幻化輕盈。一路嬉戲，走遍人間。",
+        "type": "internet",
+        "from": "Mozilla 之書, 6:27",
+        "created_at": 1723785011,
+        "length": 53
+    },
+    {
+        "uuid": "477932f6-d6e3-4abd-a1db-7eaf1fe962ce",
+        "sentence": "抱竹辭舊歲，好運滾滾來！",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 12
+    },
+    {
+        "uuid": "e38115cd-c47c-408e-8768-781ea92f3537",
+        "sentence": "夢想是遠方的太陽，雖遠卻充滿光芒。",
+        "type": "internet",
+        "from": "谷愛凌",
+        "created_at": 1723785011,
+        "length": 17
+    },
+    {
+        "uuid": "e4fed10f-85f9-4f69-985c-365c20b4943b",
+        "sentence": "願你歷盡千帆，歸來仍是少年。",
+        "type": "internet",
+        "from": "盛夏",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "4bafdc63-9017-4218-93bd-313e173f2ce0",
+        "sentence": "虛幻的想象如圖毒藥，嘗試抓住在黑暗天氣下的一絲光明，卻看不見方向。",
+        "type": "internet",
+        "from": "Bilibili",
+        "created_at": 1723785011,
+        "length": 33
+    },
+    {
+        "uuid": "b2c5baed-da8b-41fb-8cd4-ee774f26fd2e",
+        "sentence": "但濫情成了主流，深情便成了罪過。",
+        "type": "internet",
+        "from": "童錦程",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "77a097a1-040e-4c47-84d8-c82a699c8385",
+        "sentence": "真誠加任何一項都是王炸，唯獨單出是死牌。",
+        "type": "internet",
+        "from": "童錦程",
+        "created_at": 1723785011,
+        "length": 20
+    },
+    {
+        "uuid": "882bb7b3-6731-4bb0-a835-d65c8a5defae",
+        "sentence": "思念懸枝，月影遲遲。",
+        "type": "internet",
+        "from": "小紅書",
+        "created_at": 1723785011,
+        "length": 10
+    },
+    {
+        "uuid": "c21d2cd8-84b0-4427-bfaf-0acc10a241e7",
+        "sentence": "若你回頭看我一眼，我此生不必再見春天。",
+        "type": "internet",
+        "from": "佚名",
+        "created_at": 1723785011,
+        "length": 19
+    },
+    {
+        "uuid": "83ed1bbc-a1f0-478f-b383-3121096b0a44",
+        "sentence": "你是我最真模樣，從來不曾遺忘。",
+        "type": "internet",
+        "from": "唱給雅音宮羽",
+        "created_at": 1723785011,
+        "length": 15
+    },
+    {
+        "uuid": "8a6baf8c-fe2a-41d7-9d3c-c69d5a836c06",
+        "sentence": "就算被世界遺忘，我也會陪在你的身旁。",
+        "type": "internet",
+        "from": "唱給雅音宮羽",
+        "created_at": 1723785011,
+        "length": 18
+    },
+    {
+        "uuid": "4cf22c34-3bd7-49ea-95a3-1b01b70c18c5",
+        "sentence": "月影積陳春秋，垣壁剝落冬夏。",
+        "type": "internet",
+        "from": "小紅書",
+        "created_at": 1723785011,
+        "length": 14
+    },
+    {
+        "uuid": "9dceb650-9382-4c12-94bf-e9af90fb7a50",
+        "sentence": "我沒有負着虛僞的重擔的勇氣，卻將真實的重擔卸給了她。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 26
+    },
+    {
+        "uuid": "d7e18394-fdac-4dd8-a706-e1589b9ccb7b",
+        "sentence": "我未曾見過一個早起、勤奮，謹慎，誠實的人抱怨命運不公；我也未曾見過一個認真負責、努力好學、心胸開闊的年輕人，會一直沒有機會的。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 63
+    },
+    {
+        "uuid": "7bd61657-c356-4837-bd56-ca8ed5d738f6",
+        "sentence": "團結，勇氣和絕不動搖的忠誠是人類最大的優點！",
+        "type": "internet",
+        "from": "動物園規則怪談",
+        "created_at": 1723785011,
+        "length": 22
+    },
+    {
+        "uuid": "738a262c-b666-4dc2-8556-16a8340a3851",
+        "sentence": "佔有慾太強來源於對自己極度的不自信我們要學會對生活和解。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 28
+    },
+    {
+        "uuid": "931816a9-8543-4594-b6df-417b85ed64f8",
+        "sentence": "紗霧撥盡青天啓，和泉響徹白日出。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "6be0ae60-4ac8-4cc2-8d58-e1275546a0c1",
+        "sentence": "五月繁如四面葉，三九生乃一支花。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "52e1b939-45a4-4045-863c-ce629ee382ca",
+        "sentence": "蒼天璧絡天一絡，雅月鴻靈月正靈。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    },
+    {
+        "uuid": "12525115-6bc2-47fb-9281-5bde898af189",
+        "sentence": "和風斜陽西向晚，晚風吹盡陰蒙雲。",
+        "type": "internet",
+        "from": "網路",
+        "created_at": 1723785011,
+        "length": 16
+    }
+]

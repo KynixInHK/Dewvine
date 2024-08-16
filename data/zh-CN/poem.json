@@ -1,0 +1,5530 @@
+[
+    {
+        "uuid": "50b7604d-c3ea-4e77-8579-7f1bbb1169a8",
+        "sentence": "众里寻他千百度，蓦然回首，那人却在，灯火阑珊处。",
+        "type": "poem",
+        "from": "青玉案·元夕",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "fb51b43b-90d5-46d9-9fdb-e3b7a5beacc8",
+        "sentence": "渔舟唱晚，响穷彭蠡之滨；雁阵惊寒，声断衡阳之浦。",
+        "type": "poem",
+        "from": "滕王阁序",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "369c5f43-b221-4661-8507-a49b1fd80024",
+        "sentence": "参差荇菜，左右采之。窈窕淑女，琴瑟友之。",
+        "type": "poem",
+        "from": "关雎",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "7526cba4-ca11-4ae6-941b-45e0e1d4652d",
+        "sentence": "两种风流，一家制作。雪花全似梅花萼。细看不是雪无香，天风吹得香零落。虽是一般，惟高一着。雪花不似梅花薄。梅花散彩向空山，雪花随意穿帘幕。",
+        "type": "poem",
+        "from": "踏莎行·雪中看梅花",
+        "created_at": 1723797909,
+        "length": 68
+    },
+    {
+        "uuid": "f495ee9d-2ba5-4800-8d4b-41f56b565119",
+        "sentence": "两情若是久长时，又岂在朝朝暮暮？",
+        "type": "poem",
+        "from": "鹊桥仙·纤云弄巧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "550fcbb5-694f-47c6-953a-cfa857bc3838",
+        "sentence": "嗟叹红颜泪、英雄殁，人世苦多。山河永寂、怎堪欢颜。",
+        "type": "poem",
+        "from": "南唐旧梦：山河永寂",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "179b1b3b-1ee9-4463-99aa-400b26685878",
+        "sentence": "茅檐低小，溪上青青草。醉里吴音相媚好，白发谁家翁媪？",
+        "type": "poem",
+        "from": "清平乐·村居",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "ca744566-d471-4154-9ec0-001ae59f8f89",
+        "sentence": "瞿塘嘈嘈十二滩，此中道路古来难。长恨人心不如水，等闲平地起波澜。",
+        "type": "poem",
+        "from": "竹枝其七",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "0f622173-6ae7-4e19-a90a-3f146638293b",
+        "sentence": "醉后不知天在水，满船清梦压星河。",
+        "type": "poem",
+        "from": "题龙阳县青草湖",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8b06955c-fd67-4522-b2b3-5513cb0bdbaf",
+        "sentence": "金风玉露一相逢，便胜却，人间无数。",
+        "type": "poem",
+        "from": "鹊桥仙·纤云弄巧",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "2393ac57-e036-49eb-9886-3cd4cc67714d",
+        "sentence": "人生得意须尽欢，莫让金樽空对月。",
+        "type": "poem",
+        "from": "将进酒",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0a7a207b-1ef0-4af1-bb65-ec064b5f166d",
+        "sentence": "莫听穿林打叶声，何妨吟啸且徐行。竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
+        "type": "poem",
+        "from": "定风波·莫听穿林打叶声",
+        "created_at": 1723797909,
+        "length": 35
+    },
+    {
+        "uuid": "69c524c6-4b0e-4573-bc42-302a95663e93",
+        "sentence": "我曾踏月而来，只因你在山中。",
+        "type": "poem",
+        "from": "山月",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "0a05ffbc-fb52-40d8-a77f-eb9f0c54681e",
+        "sentence": "上古有大椿者，以八千岁为春，八千岁为秋。",
+        "type": "poem",
+        "from": "逍遥游",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "4275963e-cfde-4739-905d-66ae1b08fb7a",
+        "sentence": "直道相思了无益，未妨惆怅是清狂。",
+        "type": "poem",
+        "from": "无题",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f6cc2fd1-e080-4a51-a4da-32a7f15aff06",
+        "sentence": "南风知我意，吹梦到西洲。",
+        "type": "poem",
+        "from": "西洲曲",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "25802b36-65c8-46f6-8e7c-c0f4799d7aa7",
+        "sentence": "报君黄金台上意，提携玉龙为君死。",
+        "type": "poem",
+        "from": "雁门太守行",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0c81d534-3212-4a90-b29a-d4bff76ae458",
+        "sentence": "雁字回时，月满西楼，花自飘零水自流。一种相思，两处闲愁。此情无计可消除，才下眉头，却上心头。",
+        "type": "poem",
+        "from": "一剪梅·红藕香残玉簟秋",
+        "created_at": 1723797909,
+        "length": 46
+    },
+    {
+        "uuid": "06d593d4-5571-4943-94c5-1005c2f45a11",
+        "sentence": "东隅已逝，桑榆非晚。",
+        "type": "poem",
+        "from": "滕王阁序",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "b8d4cbb6-e432-48ae-b5e9-5d14837ec64b",
+        "sentence": "三尺微命，一介书生。",
+        "type": "poem",
+        "from": "滕王阁序",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "60862da4-9b0c-46bd-9e1b-56e10f2b3913",
+        "sentence": "醉后不知天在水，满船清梦压星河。",
+        "type": "poem",
+        "from": "题龙阳县青草湖",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "272b2f9c-2ad7-4f11-a3c5-05c9f70d34a9",
+        "sentence": "风花之潇洒，雪月之空清，唯静者为之主；水木之荣枯，竹石之消长，独闲者操其权。",
+        "type": "poem",
+        "from": "菜根谭",
+        "created_at": 1723797909,
+        "length": 38
+    },
+    {
+        "uuid": "6966b6df-f78d-4653-a9e7-1b61b76c1472",
+        "sentence": "糜鹿成群，虎豹避之；飞鸟成列，鹰鹫不击。",
+        "type": "poem",
+        "from": "说苑",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "fdc5c406-36ae-42dd-ba31-238a3dd2353e",
+        "sentence": "醉后不知天在水，满船清梦压星河。",
+        "type": "poem",
+        "from": "题龙阳县青草湖",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b4a9a6dc-86b0-45ce-b9c5-ded500a79313",
+        "sentence": "为众人抱薪者，不可使其冻毙于风雪。",
+        "type": "poem",
+        "from": "微博",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "290f36f0-c264-4b96-b9bf-0146325d4606",
+        "sentence": "桃李春风一杯酒，江湖夜雨十年灯。",
+        "type": "poem",
+        "from": "寄黄几复",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a4115d7e-00f2-498b-8668-c6a0ee3f0994",
+        "sentence": "且将新火试新茶，诗酒趁年华。",
+        "type": "poem",
+        "from": "望江南·超然台作",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "8ba0c303-1f6b-4e0d-880d-b9b0c67c5599",
+        "sentence": "髣髴兮若轻云之蔽月，飘飖兮若流风之回雪。",
+        "type": "poem",
+        "from": "洛神赋",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "ba209cae-a69b-4180-8516-ff9da8225868",
+        "sentence": "恨人神之道殊兮，怨盛年之莫当。",
+        "type": "poem",
+        "from": "洛神赋",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "63cbfa18-83d2-453c-b65a-58f155d7745d",
+        "sentence": "高山仰止，景行行止。",
+        "type": "poem",
+        "from": "诗经",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "03a3e6b4-f9c9-4a7c-9038-f88f616ce814",
+        "sentence": "忽来夜雨未绸缪，挑灯孤影欲还休。",
+        "type": "poem",
+        "from": "原创",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "135749ff-a9f7-48c1-a666-daccefe420b4",
+        "sentence": "但屈指西风几时来，又不道流年暗中偷换。",
+        "type": "poem",
+        "from": "洞仙歌·冰肌玉骨",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "cb5620e0-b8e9-4672-afbf-64ddfd8aeb5a",
+        "sentence": "抛得开手里玩具，先懂得好好进睡。",
+        "type": "poem",
+        "from": "给自己的情书",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "33ea05f0-32f0-4396-8863-816e929cb5e6",
+        "sentence": "海内存知己，天涯若比邻。",
+        "type": "poem",
+        "from": "杜少府之任蜀州",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b4a24cb0-288c-4016-98d2-f6e6683cd657",
+        "sentence": "锦官红妆否？不见故人裙。",
+        "type": "poem",
+        "from": "无题",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b8620efe-4bfd-4967-a49d-476aeb58ff98",
+        "sentence": "人皆荒醉，但唱观音。",
+        "type": "poem",
+        "from": "唐大和上东征传",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "4645c907-8270-4069-addb-1c01f6ba165e",
+        "sentence": "今夜不知何处宿，平沙万里绝人烟。",
+        "type": "poem",
+        "from": "碛中作",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2b826d1d-cae4-454e-8d79-ca34750d7ec6",
+        "sentence": "人生若只如初见，何事秋风悲画扇。",
+        "type": "poem",
+        "from": "木兰花·拟古决绝词柬友",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "28ed115c-c83c-4be4-9228-1cc7ea11c768",
+        "sentence": "山有木兮木有枝，心悦君兮君不知。",
+        "type": "poem",
+        "from": "越人歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1702a065-2a7a-4982-8d03-ba1a314cb167",
+        "sentence": "人生若只如初见，何事秋风悲画扇。",
+        "type": "poem",
+        "from": "木兰词·拟古决绝词柬友",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3e98c809-40ff-4c8e-a4da-67481f23d030",
+        "sentence": "曾经沧海难为水，除却巫山不是云。",
+        "type": "poem",
+        "from": "离思五首·其四",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "27dfb0ed-1a03-4872-a328-fb12683b8d85",
+        "sentence": "人生如逆旅，我亦是行人。",
+        "type": "poem",
+        "from": "临江仙·送钱穆父",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "5643e5d3-64dc-48be-8844-f75dfb9c4c9b",
+        "sentence": "十年生死两茫茫，不思量，自难忘。",
+        "type": "poem",
+        "from": "江城子·乙卯正月二十日夜记梦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a8ca1afe-dc2e-4670-8666-38d3794fef92",
+        "sentence": "玲珑骰子安红豆，入骨相思知不知。",
+        "type": "poem",
+        "from": "南歌子词二首 / 新添声杨柳枝词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b5cf078c-5eb0-4c8a-bf15-00a76eee02bf",
+        "sentence": "只愿君心似我心，定不负相思意。",
+        "type": "poem",
+        "from": "卜算子·我住长江头",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "15e894c0-edbe-4bcc-9d0d-6ec486d3c4e7",
+        "sentence": "入我相思门，知我相思苦。",
+        "type": "poem",
+        "from": "三五七言 / 秋风词",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "cd092905-4165-4d8e-b7b5-bb0affdb8019",
+        "sentence": "雨打梨花深闭门，误了青春，忘了青春。",
+        "type": "poem",
+        "from": "一剪梅·雨打梨花深闭门",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "253c1ecf-e178-49a8-975e-27edeb912284",
+        "sentence": "平生不会相思，才会相思，便害相思。",
+        "type": "poem",
+        "from": "折桂令·春情",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "3dfc4f33-d019-4e82-9eea-cb7090962ab8",
+        "sentence": "山无陵，江水为竭。冬雷震震，夏雨雪。天地合，乃敢与君绝。",
+        "type": "poem",
+        "from": "上邪",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "f388edac-c8d6-46b1-a2db-edf4bd309d13",
+        "sentence": "两情若是久长时，又岂在朝朝暮暮。",
+        "type": "poem",
+        "from": "鹊桥仙·纤云弄巧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8c8ef12b-8d57-443a-ad94-d094baed47cc",
+        "sentence": "愿得一心人，白头不相离。",
+        "type": "poem",
+        "from": "白头吟",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d2a359cd-3f46-4253-8b0e-cc8e4c74b082",
+        "sentence": "去年今日此门中，人面桃花相映红。",
+        "type": "poem",
+        "from": "题都城南庄",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b5359a1b-4507-4325-a63f-8674ea2ec786",
+        "sentence": "春宵一刻值千金，花有清香月有阴。",
+        "type": "poem",
+        "from": "春宵·春宵一刻值千金",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4343caf8-2511-47a5-b919-54db220e99bb",
+        "sentence": "醉后不知天在水，满船清梦压星河。",
+        "type": "poem",
+        "from": "题龙阳县青草湖",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1f09f8b0-3473-4f97-8fc5-2ca7e2fa8dbd",
+        "sentence": "春风得意马蹄疾，一日看尽长安花。",
+        "type": "poem",
+        "from": "登科后",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9a83699b-cec7-4a4f-873e-798ddceb6b20",
+        "sentence": "人生自是有情痴，此恨不关风与月。",
+        "type": "poem",
+        "from": "玉楼春·尊前拟把归期说",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c6090263-5193-4b63-892c-09f28d67becb",
+        "sentence": "花自飘零水自流。一种相思，两处闲愁。",
+        "type": "poem",
+        "from": "一剪梅·红藕香残玉簟秋",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "235e9162-da32-4231-9551-ad9843d00d62",
+        "sentence": "少年不识愁滋味，爱上层楼。爱上层楼，为赋新词强说愁。",
+        "type": "poem",
+        "from": "丑奴儿·书博山道中壁",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "6540e32f-ce26-4e41-a83d-8a3b425bc5a9",
+        "sentence": "一日不见兮，思之如狂。",
+        "type": "poem",
+        "from": "凤求凰 / 琴歌",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "9bb77d2e-e53b-486a-a1a6-8a3f5975ee2d",
+        "sentence": "身无彩凤双飞翼，心有灵犀一点通。",
+        "type": "poem",
+        "from": "无题·昨夜星辰昨夜风",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9eecb1de-ae19-4440-95e1-1378ead963cd",
+        "sentence": "世间无限丹青手，一片伤心画不成。",
+        "type": "poem",
+        "from": "金陵晚望",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3bb5af5d-3dfc-4706-8950-bcde41038d3b",
+        "sentence": "云想衣裳花想容，春风拂槛露华浓。",
+        "type": "poem",
+        "from": "清平调·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "948d4179-a715-4e46-b3e3-12d13a6723f4",
+        "sentence": "问世间，情为何物，直教生死相许？",
+        "type": "poem",
+        "from": "摸鱼儿·雁丘词 / 迈陂塘",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "01f4de0a-e9b5-4372-ba02-afe35fa071de",
+        "sentence": "一声梧叶一声秋，一点芭蕉一点愁，三更归梦三更后。",
+        "type": "poem",
+        "from": "水仙子·夜雨",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "1d50c803-fc67-41af-aae8-66b1d35ee73b",
+        "sentence": "滚滚长江东逝水，浪花淘尽英雄。",
+        "type": "poem",
+        "from": "临江仙·滚滚长江东逝水",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "e1e3f6b9-1547-4662-b9c7-724a4aebb35f",
+        "sentence": "林花谢了春红，太匆匆。无奈朝来寒雨，晚来风。",
+        "type": "poem",
+        "from": "相见欢·林花谢了春红",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "6ede85d8-1a95-4235-b1a0-5f393fa41a1b",
+        "sentence": "君埋泉下泥销骨，我寄人间雪满头。",
+        "type": "poem",
+        "from": "梦微之",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "34b76f49-89d9-4f72-8d08-aff63cfe684b",
+        "sentence": "休对故人思故国，且将新火试新茶。诗酒趁年华。",
+        "type": "poem",
+        "from": "望江南·超然台作",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "9a63e3cb-7699-4a1d-b565-40b2054fc78c",
+        "sentence": "一往情深深几许？深山夕照深秋雨。",
+        "type": "poem",
+        "from": "蝶恋花·出塞",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "631f0c53-2532-46c1-b5cf-a57df5e83f88",
+        "sentence": "执子之手，与子偕老。",
+        "type": "poem",
+        "from": "击鼓",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "8d69e94b-75d2-44de-b662-a8d1aff33a3b",
+        "sentence": "自在飞花轻似梦，无边丝雨细如愁。",
+        "type": "poem",
+        "from": "浣溪沙·漠漠轻寒上小楼",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "7e697b47-6101-41f2-814b-174aa9a79b55",
+        "sentence": "菩提本无树，明镜亦非台。",
+        "type": "poem",
+        "from": "菩提偈",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d225af28-3ca8-432d-884f-46a3e5f1c0c0",
+        "sentence": "一生大笑能几回，斗酒相逢须醉倒。",
+        "type": "poem",
+        "from": "凉州馆中与诸判官夜集",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "7dade0ca-61fd-432d-8063-ad33356f6c26",
+        "sentence": "此情可待成追忆，只是当时已惘然。",
+        "type": "poem",
+        "from": "锦瑟",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cc452810-a433-4324-a28c-7122c917af5d",
+        "sentence": "人面不知何处去，桃花依旧笑春风。",
+        "type": "poem",
+        "from": "题都城南庄",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4d54cec3-79e5-4e34-8d99-e3341874a0ec",
+        "sentence": "抽刀断水水更流，举杯消愁愁更愁。",
+        "type": "poem",
+        "from": "宣州谢脁楼饯别校书叔云 / 陪侍御叔华登楼歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5feb6f37-222e-40a7-b160-c2096079bb66",
+        "sentence": "昨夜西风凋碧树，独上高楼，望尽天涯路。",
+        "type": "poem",
+        "from": "蝶恋花·槛菊愁烟兰泣露",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "5a989148-079e-4736-8536-ba7964ac7d58",
+        "sentence": "疏影横斜水清浅，暗香浮动月黄昏。",
+        "type": "poem",
+        "from": "山园小梅·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2eef22e5-67bf-4244-bad8-bbef84ec3735",
+        "sentence": "仰天大笑出门去，我辈岂是蓬蒿人。",
+        "type": "poem",
+        "from": "南陵别儿童入京",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "88bd926b-c635-4e61-9d48-92f37afa98ac",
+        "sentence": "思悠悠，恨悠悠，恨到归时方始休。",
+        "type": "poem",
+        "from": "长相思·汴水流",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b261a149-7b69-4a39-bfe4-10e3d45f1895",
+        "sentence": "似此星辰非昨夜，为谁风露立中宵。",
+        "type": "poem",
+        "from": "绮怀",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "dd92083a-1d66-4d80-8324-a7d3fa95e5b5",
+        "sentence": "行到水穷处，坐看云起时。",
+        "type": "poem",
+        "from": "终南别业 / 初至山中 / 入山寄城中故人",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "0e15879f-9f2b-4196-920b-3498b108cc32",
+        "sentence": "近水楼台先得月，向阳花木易为春。",
+        "type": "poem",
+        "from": "断句",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e57dc1d7-b0cf-4b37-8b59-e6fb73b69342",
+        "sentence": "浮云一别后，流水十年间。",
+        "type": "poem",
+        "from": "淮上喜会梁川故人 / 淮上喜会梁州故人",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "0915b151-7061-4374-8c5a-d488feda2b9c",
+        "sentence": "桃李春风一杯酒，江湖夜雨十年灯。",
+        "type": "poem",
+        "from": "寄黄几复",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5c8d2b63-8e10-42a7-997b-90c781958f18",
+        "sentence": "沾衣欲湿杏花雨，吹面不寒杨柳风。",
+        "type": "poem",
+        "from": "绝句",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6177de10-1cf7-4c2b-8eb0-19b52e25c4ee",
+        "sentence": "若是前生未有缘，待重结、来生愿。",
+        "type": "poem",
+        "from": "卜算子·答施",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8d356ebf-8c8a-400e-ad71-393ce52a4f72",
+        "sentence": "时光只解催人老，不信多情，长恨离亭，泪滴春衫酒易醒。",
+        "type": "poem",
+        "from": "采桑子·时光只解催人老",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "5dfdb434-f6e2-47d9-85ce-e9fe0f2c1c59",
+        "sentence": "取次花丛懒回顾，半缘修道半缘君。",
+        "type": "poem",
+        "from": "离思五首·其四",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "329742ce-f2cb-4aab-83ba-60919d85ed1a",
+        "sentence": "溪云初起日沉阁，山雨欲来风满楼。",
+        "type": "poem",
+        "from": "咸阳城东楼 / 咸阳城西楼晚眺 / 西门",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fc85a331-204d-4658-97da-8b135f672a77",
+        "sentence": "晓看天色暮看云，行也思君，坐也思君。",
+        "type": "poem",
+        "from": "一剪梅·雨打梨花深闭门",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "09b78ff8-d12b-47f4-a11e-073f7b75c170",
+        "sentence": "今人不见古时月，今月曾经照古人。",
+        "type": "poem",
+        "from": "把酒问月·故人贾淳令予问之",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b073f44f-9fb1-4f56-834d-9e72d0c1981e",
+        "sentence": "夜月一帘幽梦，春风十里柔情。",
+        "type": "poem",
+        "from": "八六子·倚危亭",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "1d288e91-b88e-4d25-81d8-9302c3217f4b",
+        "sentence": "落花人独立，微雨燕双飞。",
+        "type": "poem",
+        "from": "临江仙·梦后楼台高锁",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "8e16a29b-7be3-494d-adf9-26d31497784e",
+        "sentence": "劝君莫惜金缕衣，劝君惜取少年时。",
+        "type": "poem",
+        "from": "金缕衣",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bb91699a-238d-467c-b08d-559cfb48ce25",
+        "sentence": "黄沙百战穿金甲，不破楼兰终不还。",
+        "type": "poem",
+        "from": "从军行七首·其四",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "37b470b9-b7ae-4670-8d74-0e12e7bf8ec9",
+        "sentence": "红酥手，黄縢酒，满城春色宫墙柳。",
+        "type": "poem",
+        "from": "钗头凤·红酥手",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2cf9bb4b-2c5e-42c9-a7b3-3a627f2650db",
+        "sentence": "凤凰台上凤凰游，凤去台空江自流。",
+        "type": "poem",
+        "from": "登金陵凤凰台",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5ed61a0e-735c-4faf-a9d0-63ec9bf8a61e",
+        "sentence": "还君明珠双泪垂，恨不相逢未嫁时。",
+        "type": "poem",
+        "from": "节妇吟·寄东平李司空师道",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0a6ddde8-e59f-43fa-a106-c713eb3bf923",
+        "sentence": "宁可枝头抱香死，何曾吹落北风中。",
+        "type": "poem",
+        "from": "画菊",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5706bc24-4b51-4bef-9597-d037a13b276c",
+        "sentence": "问君能有几多愁？恰似一江春水向东流。",
+        "type": "poem",
+        "from": "虞美人·春花秋月何时了",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "cd292cbc-df40-4c0d-8e2a-3121c83f5e68",
+        "sentence": "怕相思，已相思，轮到相思没处辞，眉间露一丝。",
+        "type": "poem",
+        "from": "长相思·折花枝",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "8883f534-c466-4945-825f-a998068cad48",
+        "sentence": "空山新雨后，天气晚来秋。",
+        "type": "poem",
+        "from": "山居秋暝",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "7ce370d6-73fa-4c0e-94a9-18e4eba5498b",
+        "sentence": "宠辱不惊，闲看庭前花开花落；去留无意，漫随天外云卷云舒。",
+        "type": "poem",
+        "from": "菜根谭·概论",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "5aa4d0de-45da-4cbf-b5cd-469445f34d44",
+        "sentence": "天涯地角有穷时，只有相思无尽处。",
+        "type": "poem",
+        "from": "玉楼春·春恨",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "855a0644-1538-43e6-8fa8-b25f63fe184a",
+        "sentence": "直道相思了无益，未妨惆怅是清狂。",
+        "type": "poem",
+        "from": "无题·重帏深下莫愁堂",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cd7d6a88-3dd0-4bf5-8459-9158d39f3df3",
+        "sentence": "一骑红尘妃子笑，无人知是荔枝来。",
+        "type": "poem",
+        "from": "过华清宫绝句三首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3c20d70a-7767-4852-98ed-9fcb380ef711",
+        "sentence": "小楼一夜听春雨，深巷明朝卖杏花。",
+        "type": "poem",
+        "from": "临安春雨初霁",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ad41acfb-02a8-418f-9cef-63b7e3221b52",
+        "sentence": "月上柳梢头，人约黄昏后。",
+        "type": "poem",
+        "from": "生查子·元夕",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "6309d2a8-d988-4a87-94a4-bf941f654ba1",
+        "sentence": "人言落日是天涯，望极天涯不见家。",
+        "type": "poem",
+        "from": "乡思",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e8e67f71-7465-4a6d-88e5-b33450830c9e",
+        "sentence": "男儿何不带吴钩，收取关山五十州。",
+        "type": "poem",
+        "from": "南园十三首·其五",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9c93d202-d7eb-45db-b8b5-4d7064c6c838",
+        "sentence": "桃之夭夭，灼灼其华。",
+        "type": "poem",
+        "from": "诗经·周南·桃夭",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "a2b8737a-9022-4c1d-b961-d4ca86d50333",
+        "sentence": "待到秋来九月八，我花开后百花杀。",
+        "type": "poem",
+        "from": "不第后赋菊",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "76fee614-ca22-4f39-b94e-0b727783da96",
+        "sentence": "二十四桥明月夜，玉人何处教吹箫？",
+        "type": "poem",
+        "from": "寄扬州韩绰判官",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "840e056a-a33b-4be0-9af3-d65f337cd730",
+        "sentence": "毋意，毋必，毋固，毋我。",
+        "type": "poem",
+        "from": "论语·子罕篇",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "68adee34-5115-4bdd-9ce4-0331a7f26f14",
+        "sentence": "枯藤老树昏鸦，小桥流水人家，古道西风瘦马。",
+        "type": "poem",
+        "from": "天净沙·秋思",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "3c0b4672-ab63-4513-b73f-925f2be3b455",
+        "sentence": "寂寞空庭春欲晚，梨花满地不开门。",
+        "type": "poem",
+        "from": "春怨",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cef7f75e-d1d0-446a-97bd-a85e4ef69c87",
+        "sentence": "被酒莫惊春睡重，赌书消得泼茶香，当时只道是寻常。",
+        "type": "poem",
+        "from": "浣溪沙·谁念西风独自凉",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "fb73c64e-53d4-430e-9583-bf408899f4a4",
+        "sentence": "不经一番寒彻骨，怎得梅花扑鼻香。",
+        "type": "poem",
+        "from": "上堂开示颂",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4b8e57e1-6eb0-4cd6-b62f-cc344abf82dd",
+        "sentence": "青山依旧在，几度夕阳红。",
+        "type": "poem",
+        "from": "临江仙·滚滚长江东逝水",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "2ac8697a-d77e-43b5-b25d-0f1dd96fbeda",
+        "sentence": "海上生明月，天涯共此时。",
+        "type": "poem",
+        "from": "望月怀远",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "f8ab0903-e409-4be2-89e6-545219afbcb5",
+        "sentence": "当年不肯嫁春风，无端却被秋风误。",
+        "type": "poem",
+        "from": "芳心苦·杨柳回塘",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "323a5bf0-4303-49ea-8fb8-d3196bc3e564",
+        "sentence": "纸上得来终觉浅，绝知此事要躬行。",
+        "type": "poem",
+        "from": "冬夜读书示子聿",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bd513cb6-fbc1-4c31-82e5-30c3826a5dd8",
+        "sentence": "东风夜放花千树。更吹落、星如雨。",
+        "type": "poem",
+        "from": "青玉案·元夕",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "36fe5d21-1422-46cf-810d-93276945ce9c",
+        "sentence": "时人不识凌云木，直待凌云始道高。",
+        "type": "poem",
+        "from": "小松",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8602b539-7a6a-41bb-81de-dc43c59c17fb",
+        "sentence": "人间四月芳菲尽，山寺桃花始盛开。",
+        "type": "poem",
+        "from": "大林寺桃花",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "daa05316-3602-49a0-9c18-9b8febca0ebe",
+        "sentence": "泪眼问花花不语，乱红飞过秋千去。",
+        "type": "poem",
+        "from": "蝶恋花·庭院深深深几许",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4f2d5bdc-674a-4e2d-8be6-b880da7c7f34",
+        "sentence": "试问岭南应不好，却道：此心安处是吾乡。",
+        "type": "poem",
+        "from": "少年游·南海归赠王定国侍人寓娘",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "3b7363ad-db91-4e98-8b8d-2094a0782584",
+        "sentence": "世事漫随流水，算来一梦浮生。",
+        "type": "poem",
+        "from": "乌夜啼·昨夜风兼雨",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "7aad377b-f910-4570-9262-3ed2d5cc4122",
+        "sentence": "江碧鸟逾白，山青花欲燃。",
+        "type": "poem",
+        "from": "绝句二首",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "4a202df1-71a1-434d-98a0-47761de27a92",
+        "sentence": "换我心，为你心，始知相忆深。",
+        "type": "poem",
+        "from": "诉衷情·永夜抛人何处去",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "c2077ab3-285b-4268-9ad8-7170061beb3a",
+        "sentence": "同是天涯沦落人，相逢何必曾相识！",
+        "type": "poem",
+        "from": "琵琶行 / 琵琶引",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ff368b51-1604-435a-a872-04d0f7c2add3",
+        "sentence": "醉卧沙场君莫笑，古来征战几人回？",
+        "type": "poem",
+        "from": "凉州词二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "780b8ec2-5fd2-4680-947a-53baa0bf2672",
+        "sentence": "苟利国家生死以，岂因祸福避趋之！",
+        "type": "poem",
+        "from": "赴戍登程口占示家人·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e83222ea-262e-4024-9721-8484a52fb3d1",
+        "sentence": "十年磨一剑，霜刃未曾试。",
+        "type": "poem",
+        "from": "剑客 / 述剑",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "c06619a0-4b02-4845-8364-0a4cd562111b",
+        "sentence": "落霞与孤鹜齐飞，秋水共长天一色。",
+        "type": "poem",
+        "from": "滕王阁序",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "495ce0e6-4aea-4764-9f8b-49f46fc8e621",
+        "sentence": "生当复来归，死当长相思。",
+        "type": "poem",
+        "from": "留别妻",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "37c00ec2-6cd3-4471-a752-bb51be8bfc5f",
+        "sentence": "莫愁前路无知己，天下谁人不识君。",
+        "type": "poem",
+        "from": "别董大二首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8bd22e35-e80b-4669-847c-7afd76ab933e",
+        "sentence": "采得百花成蜜后，为谁辛苦为谁甜。",
+        "type": "poem",
+        "from": "蜂",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0423c910-1207-418f-8432-a98270609dc0",
+        "sentence": "闻君有两意，故来相决绝。",
+        "type": "poem",
+        "from": "白头吟",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d26214ee-d5d3-475e-9a0d-7056064df644",
+        "sentence": "日日思君不见君，共饮长江水。",
+        "type": "poem",
+        "from": "卜算子·我住长江头",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "3b663691-d693-49ed-95c5-e9dd689a6edd",
+        "sentence": "独自莫凭栏，无限江山，别时容易见时难。",
+        "type": "poem",
+        "from": "浪淘沙令·帘外雨潺潺",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "b6b7772b-3704-4e18-8957-2e6a5613b3d6",
+        "sentence": "读书不觉已春深，一寸光阴一寸金。",
+        "type": "poem",
+        "from": "白鹿洞二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "15fad3d1-a34c-4d9b-b1a6-25253d4a6f6a",
+        "sentence": "梅须逊雪三分白，雪却输梅一段香。",
+        "type": "poem",
+        "from": "雪梅·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c1785f19-766d-4416-a952-c795c03c75b3",
+        "sentence": "多情自古伤离别，更那堪冷落清秋节！",
+        "type": "poem",
+        "from": "雨霖铃·寒蝉凄切",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "b4105db0-f9d5-4054-a548-62e9fd63444d",
+        "sentence": "心似双丝网，中有千千结。",
+        "type": "poem",
+        "from": "千秋岁·数声𫛸鴂",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "69359376-2f57-4cb2-a2dd-df9866156d17",
+        "sentence": "风萧萧兮易水寒，壮士一去兮不复还。",
+        "type": "poem",
+        "from": "荆轲歌 / 渡易水歌",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "2a273eaa-9abb-43b7-b71c-d22d0e375a8a",
+        "sentence": "露从今夜白，月是故乡明。",
+        "type": "poem",
+        "from": "月夜忆舍弟",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "211b3ec3-0c21-4a88-82b8-215538fa5882",
+        "sentence": "无可奈何花落去，似曾相识燕归来。",
+        "type": "poem",
+        "from": "浣溪沙·一曲新词酒一杯",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9c80296e-8d4f-4256-99e7-cd83f1bdd3cd",
+        "sentence": "相思相见知何日？此时此夜难为情！",
+        "type": "poem",
+        "from": "三五七言 / 秋风词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "eaa8b6d1-a2e9-45fd-bed4-fa35c1b279ea",
+        "sentence": "独立寒秋，湘江北去，橘子洲头。",
+        "type": "poem",
+        "from": "沁园春·长沙",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "e7065510-d920-4911-a32b-d9c34075f5e1",
+        "sentence": "众里寻他千百度。蓦然回首，那人却在，灯火阑珊处。",
+        "type": "poem",
+        "from": "青玉案·元夕",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "bb0ace04-8f79-4210-bad4-52f24cd69652",
+        "sentence": "美人自刎乌江岸，战火曾烧赤壁山，将军空老玉门关。",
+        "type": "poem",
+        "from": "卖花声·怀古",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "7520c2f3-9bd2-4a44-9561-04d639e97832",
+        "sentence": "夜来幽梦忽还乡。小轩窗。正梳妆。相顾无言，惟有泪千行。",
+        "type": "poem",
+        "from": "江城子·乙卯正月二十日夜记梦",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "1184d12c-634f-4d2c-ae71-3a701974bf95",
+        "sentence": "晚来天欲雪，能饮一杯无。",
+        "type": "poem",
+        "from": "问刘十九",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d1dbdbe0-7d17-43fd-a711-4ffec4d9cd1f",
+        "sentence": "把酒祝东风。且共从容。",
+        "type": "poem",
+        "from": "浪淘沙·把酒祝东风",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "b46dfd8a-0806-4d9c-9fc7-d370a779d86c",
+        "sentence": "春蚕到死丝方尽，蜡炬成灰泪始干。",
+        "type": "poem",
+        "from": "无题·相见时难别亦难",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "568d4320-21ad-441b-89de-ec07ffeaa133",
+        "sentence": "欲买桂花同载酒，终不似、少年游。",
+        "type": "poem",
+        "from": "唐多令·芦叶满汀洲",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fcd44868-7a93-4980-a99d-b52cd4a64a99",
+        "sentence": "最是人间留不住，朱颜辞镜花辞树。",
+        "type": "poem",
+        "from": "蝶恋花·阅尽天涯离别苦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2623826d-9e6d-4846-9824-c6528ad6b560",
+        "sentence": "锦瑟无端五十弦，一弦一柱思华年。",
+        "type": "poem",
+        "from": "锦瑟",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9137f8b3-f8c3-4ad1-9ac9-8e3772a0556e",
+        "sentence": "物是人非事事休，欲语泪先流。",
+        "type": "poem",
+        "from": "武陵春·春晚",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "a6d70d51-a434-47ec-b5cf-b7dafd18b978",
+        "sentence": "月有盈亏花有开谢，想人生最苦离别。",
+        "type": "poem",
+        "from": "普天乐·咏世",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "f8023044-9970-4d94-bc83-e463836ace8c",
+        "sentence": "沉舟侧畔千帆过，病树前头万木春。",
+        "type": "poem",
+        "from": "酬乐天扬州初逢席上见赠",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "357f528a-9d71-4e41-ad40-739bd0a82207",
+        "sentence": "盈盈一水间，脉脉不得语。",
+        "type": "poem",
+        "from": "迢迢牵牛星",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "0d1ff2bd-388d-452d-a1e5-9726a4490e79",
+        "sentence": "射人先射马，擒贼先擒王。",
+        "type": "poem",
+        "from": "前出塞九首·其六",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "fd9fb7e3-a5eb-456e-bafc-64bd52b533e6",
+        "sentence": "我见青山多妩媚，料青山见我应如是。",
+        "type": "poem",
+        "from": "贺新郎·甚矣吾衰矣",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "8d2f2fbb-465a-4e7c-8698-097720bcd626",
+        "sentence": "竹外桃花三两枝，春江水暖鸭先知。",
+        "type": "poem",
+        "from": "惠崇春江晚景 / 惠崇春江晓景",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "918afcf3-391a-44ea-bcd1-11fd1010bb98",
+        "sentence": "山外青山楼外楼，西湖歌舞几时休？",
+        "type": "poem",
+        "from": "题临安邸",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9b8575b9-ee0c-4c29-a904-27ccf63c5ff3",
+        "sentence": "伤心桥下春波绿，曾是惊鸿照影来。",
+        "type": "poem",
+        "from": "沈园二首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0d0fa35a-95ab-4884-8574-27553787fa6a",
+        "sentence": "大江东去，浪淘尽，千古风流人物。",
+        "type": "poem",
+        "from": "念奴娇·赤壁怀古",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "7eb1bb57-b2eb-4e21-a95b-fd6a7c3565e7",
+        "sentence": "君子有九思：视思明，听思聪，色思温，貌思恭，言思忠，事思敬，疑思问，忿思难，见得思义。",
+        "type": "poem",
+        "from": "论语·季氏篇",
+        "created_at": 1723797909,
+        "length": 43
+    },
+    {
+        "uuid": "f8db3ee9-18a0-4b55-ac99-32d4734e1f99",
+        "sentence": "落红不是无情物，化作春泥更护花。",
+        "type": "poem",
+        "from": "己亥杂诗·其五",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "edc3d6ff-be07-4ba3-a9d2-b216594a6774",
+        "sentence": "酒入愁肠，化作相思泪。",
+        "type": "poem",
+        "from": "苏幕遮·怀旧",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "84efde9c-765e-4dab-ae9f-0aa30e03f800",
+        "sentence": "呜呼！楚虽三户能亡秦，岂有堂堂中国空无人！",
+        "type": "poem",
+        "from": "金错刀行",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "f73c3b73-a261-4886-9fb2-e7aa6ffcedb0",
+        "sentence": "夕阳无限好，只是近黄昏。",
+        "type": "poem",
+        "from": "乐游原 / 登乐游原",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "6281f29e-23f7-428c-bfbc-f68e6ea37a11",
+        "sentence": "酒逢知己千杯少，话不投机半句多。",
+        "type": "poem",
+        "from": "明贤集·七言集",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cb4de0ce-5387-40a8-a14a-c7324015fc7a",
+        "sentence": "衣带渐宽终不悔，为伊消得人憔悴。",
+        "type": "poem",
+        "from": "蝶恋花·伫倚危楼风细细",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bf80c68b-84ef-4f22-bdb6-21b2799e383b",
+        "sentence": "世人结交须黄金，黄金不多交不深。",
+        "type": "poem",
+        "from": "题长安壁主人",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2ba0382f-79c1-4dc8-8403-4a306b30dc0c",
+        "sentence": "渺万里层云，千山暮雪，只影向谁去？",
+        "type": "poem",
+        "from": "摸鱼儿·雁丘词 / 迈陂塘",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "f444237b-f9f5-4cfa-af8b-3560b7a73951",
+        "sentence": "遇酒且呵呵，人生能几何！",
+        "type": "poem",
+        "from": "菩萨蛮·劝君今夜须沈醉",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "64905544-ede0-4817-9dff-1fcbc21d21db",
+        "sentence": "天长地久有时尽，此恨绵绵无绝期。",
+        "type": "poem",
+        "from": "长恨歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c3c96621-d42c-400a-88ea-b610122b3fa3",
+        "sentence": "世事短如春梦，人情薄似秋云。",
+        "type": "poem",
+        "from": "西江月·世事短如春梦",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "4152ef2f-b2df-4500-98f3-665379c6066a",
+        "sentence": "长风破浪会有时，直挂云帆济沧海。",
+        "type": "poem",
+        "from": "行路难·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c7b7353f-4c68-418e-ac8b-a1c9eee2fab8",
+        "sentence": "人闲桂花落，夜静春山空。",
+        "type": "poem",
+        "from": "鸟鸣涧",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "ff2faf74-1d40-42f7-b167-ad793ae39a62",
+        "sentence": "渐行渐远渐无书，水阔鱼沉何处问。",
+        "type": "poem",
+        "from": "玉楼春·别后不知君远近",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c7f33a5e-afd9-44fe-9fb6-f8d870d1d5a2",
+        "sentence": "花间一壶酒，独酌无相亲。",
+        "type": "poem",
+        "from": "月下独酌四首·其一",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "079569f8-fecb-4cc7-a09c-9482e40d2770",
+        "sentence": "春风十里扬州路，卷上珠帘总不如。",
+        "type": "poem",
+        "from": "赠别",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "26bb55f1-261b-4e82-b0e3-b01cd9881f32",
+        "sentence": "系我一生心，负你千行泪。",
+        "type": "poem",
+        "from": "忆帝京·薄衾小枕凉天气",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "02ef3d5b-0a22-4c10-ac71-370591b0254a",
+        "sentence": "他年我若为青帝，报与桃花一处开。",
+        "type": "poem",
+        "from": "题菊花",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2ab0cd05-0dfa-4d04-907c-0370a762297b",
+        "sentence": "白日放歌须纵酒，青春作伴好还乡。",
+        "type": "poem",
+        "from": "闻官军收河南河北",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "88a400d7-f09b-462c-94f7-a8f9b78bf4c6",
+        "sentence": "花无人戴，酒无人劝，醉也无人管。",
+        "type": "poem",
+        "from": "青玉案·年年社日停针线",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "25c01033-2f18-47a4-90fb-a19798f43645",
+        "sentence": "韶华不为少年留。恨悠悠。几时休。",
+        "type": "poem",
+        "from": "江城子·西城杨柳弄春柔",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0bc60525-3b9f-4c44-977a-48009b12c33f",
+        "sentence": "江南无所有，聊赠一枝春。",
+        "type": "poem",
+        "from": "赠范晔诗",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d5ae9b2f-5193-4a58-aed3-af22d64b43d2",
+        "sentence": "海水梦悠悠，君愁我亦愁。",
+        "type": "poem",
+        "from": "西洲曲",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "2a75b13e-a22a-4fe3-b352-da27a32a6e3f",
+        "sentence": "美人卷珠帘，深坐颦蛾眉。",
+        "type": "poem",
+        "from": "怨情",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "905bd0e3-20bd-4567-b840-16096a4ceba8",
+        "sentence": "金风玉露一相逢，便胜却人间无数。",
+        "type": "poem",
+        "from": "鹊桥仙·纤云弄巧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "245439e1-6d75-4140-8a22-1e41e89dd7ba",
+        "sentence": "衰兰送客咸阳道，天若有情天亦老。",
+        "type": "poem",
+        "from": "行路难·缚虎手",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9a7d25c1-9dbf-4439-a604-eadb1b815700",
+        "sentence": "江南可采莲，莲叶何田田。",
+        "type": "poem",
+        "from": "江南",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "4fa798ff-9328-4981-ae45-244279c08887",
+        "sentence": "山一程，水一程，身向榆关那畔行，夜深千帐灯。",
+        "type": "poem",
+        "from": "长相思·山一程",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "cc4bfc93-c59f-4622-ba03-2c8723a092c5",
+        "sentence": "夜阑卧听风吹雨，铁马冰河入梦来。",
+        "type": "poem",
+        "from": "十一月四日风雨大作",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a631cd5e-4ff9-4149-a029-9337f612f97c",
+        "sentence": "天下熙熙，皆为利来；天下攘攘，皆为利往。",
+        "type": "poem",
+        "from": "史记·货殖列传",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "25723afa-d586-4d37-86cf-7464e818dae8",
+        "sentence": "相见时难别亦难，东风无力百花残。",
+        "type": "poem",
+        "from": "无题·相见时难别亦难",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6e441ed2-89b7-4cd7-890b-98d71be1c1d5",
+        "sentence": "少年易老学难成，一寸光阴不可轻。",
+        "type": "poem",
+        "from": "劝学诗 / 偶成",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "37d3b25e-1dd2-4dff-8f9a-1bd4aba3c480",
+        "sentence": "相思只在：丁香枝上，豆蔻梢头。",
+        "type": "poem",
+        "from": "眼儿媚·杨柳丝丝弄轻柔",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "a87248b1-fda6-4e5a-8212-aa2e459e35cc",
+        "sentence": "万事到头都是梦，休休。明日黄花蝶也愁。",
+        "type": "poem",
+        "from": "南乡子·重九涵辉楼呈徐君猷",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "ac664b8d-1d61-43dc-b9d9-a943fecce6d4",
+        "sentence": "流水落花春去也，天上人间。",
+        "type": "poem",
+        "from": "浪淘沙令·帘外雨潺潺",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "1741dd68-1b70-4ed6-9b8b-b9104de3ded0",
+        "sentence": "兰有秀兮菊有芳，怀佳人兮不能忘。",
+        "type": "poem",
+        "from": "秋风辞",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d81eb4c3-d32c-402b-9c36-4a2b0a1ab6e4",
+        "sentence": "若教眼底无离恨，不信人间有白头。",
+        "type": "poem",
+        "from": "鹧鸪天·晚日寒鸦一片愁",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3d147363-d04b-4a83-bccb-bd530f3fe647",
+        "sentence": "旧时王谢堂前燕，飞入寻常百姓家。",
+        "type": "poem",
+        "from": "乌衣巷",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2636606a-7cfa-4641-b608-dbb6d5a23288",
+        "sentence": "思君如满月，夜夜减清辉。",
+        "type": "poem",
+        "from": "赋得自君之出矣",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "461ca820-f816-41b4-ac7a-531730c832fc",
+        "sentence": "力拔山兮气盖世。时不利兮骓不逝。",
+        "type": "poem",
+        "from": "垓下歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a5991c12-3f66-42a7-b6ae-cf176e3742a2",
+        "sentence": "昨夜星辰昨夜风，画楼西畔桂堂东。",
+        "type": "poem",
+        "from": "无题·昨夜星辰昨夜风",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6ab9cbe2-5bb5-4857-b917-01107743fce3",
+        "sentence": "秦时明月汉时关，万里长征人未还。",
+        "type": "poem",
+        "from": "出塞二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "561bca64-4bc0-4674-b08b-5d7a8015ae99",
+        "sentence": "欲把相思说似谁，浅情人不知。",
+        "type": "poem",
+        "from": "长相思·长相思",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "b1488bd3-47fc-4724-907e-eed80feed05f",
+        "sentence": "无边落木萧萧下，不尽长江滚滚来。",
+        "type": "poem",
+        "from": "登高",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a28580d7-c1f4-4515-b77f-d10103a7e8cf",
+        "sentence": "人间有味是清欢。",
+        "type": "poem",
+        "from": "浣溪沙·细雨斜风作晓寒",
+        "created_at": 1723797909,
+        "length": 8
+    },
+    {
+        "uuid": "1bb80623-2761-48fd-a38b-5c8ecc93481d",
+        "sentence": "人生天地之间，若白驹之过隙，忽然而已。",
+        "type": "poem",
+        "from": "庄子·外篇·知北游",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "7b74aec5-8bdd-4459-95c0-e7208c11a636",
+        "sentence": "少年听雨歌楼上。红烛昏罗帐。",
+        "type": "poem",
+        "from": "虞美人·听雨",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "d98dcbaf-aa90-4dae-af09-f8026ec7d4a9",
+        "sentence": "人到情多情转薄，而今真个不多情。",
+        "type": "poem",
+        "from": "山花子·风絮飘残已化萍",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "aef2c664-9831-44ce-b5a5-25445e531f26",
+        "sentence": "枝上柳绵吹又少。天涯何处无芳草。",
+        "type": "poem",
+        "from": "蝶恋花·春景",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "37529b8d-5a6d-4c87-85b5-6ade7ae061f6",
+        "sentence": "天街小雨润如酥，草色遥看近却无。",
+        "type": "poem",
+        "from": "早春呈水部张十八员外 / 初春小雨 / 早春",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4339dbfb-4611-4008-bea0-17493ebbbb25",
+        "sentence": "结发为夫妻，恩爱两不疑。",
+        "type": "poem",
+        "from": "留别妻",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "68853f52-689d-4204-97f5-72ec9b0e0a97",
+        "sentence": "春江潮水连海平，海上明月共潮生。",
+        "type": "poem",
+        "from": "春江花月夜",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4295756d-518c-444d-a098-40d91de609e4",
+        "sentence": "莫唱当年长恨歌，人间亦自有银河。",
+        "type": "poem",
+        "from": "马嵬",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "09afa886-6e2d-42e4-b930-7e9f1355e5e5",
+        "sentence": "愿得此身长报国，何须生入玉门关。",
+        "type": "poem",
+        "from": "塞上曲二首·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e373f3d7-3937-4858-a94f-ab8f40f4e965",
+        "sentence": "云中谁寄锦书来，雁字回时，月满西楼。",
+        "type": "poem",
+        "from": "一剪梅·红藕香残玉簟秋",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "b53e1a37-3798-4a9b-bb6e-0ee876ce4334",
+        "sentence": "月落乌啼霜满天，江枫渔火对愁眠。",
+        "type": "poem",
+        "from": "枫桥夜泊 / 夜泊枫江",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "552522a7-1b41-415a-88b8-b416b639cf76",
+        "sentence": "山重水复疑无路，柳暗花明又一村。",
+        "type": "poem",
+        "from": "游山西村",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ae6b7e24-f5b0-4285-939b-1d6c2d7cb62c",
+        "sentence": "寻寻觅觅，冷冷清清，凄凄惨惨戚戚。",
+        "type": "poem",
+        "from": "声声慢·寻寻觅觅",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "75be82b5-d5fc-4e0b-a4e5-ea24a777bcaf",
+        "sentence": "宣父犹能畏后生，丈夫未可轻年少。",
+        "type": "poem",
+        "from": "上李邕",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "53c62ece-1661-48cc-a7a8-46ca0952e339",
+        "sentence": "危楼高百尺，手可摘星辰。",
+        "type": "poem",
+        "from": "夜宿山寺",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e5ddb929-80aa-4c65-b000-8b2a1b1c1f5e",
+        "sentence": "小荷才露尖尖角，早有蜻蜓立上头。",
+        "type": "poem",
+        "from": "小池",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a6cdcbee-a57f-45cb-9c69-d803af27723c",
+        "sentence": "成事不说，遂事不谏，既往不咎。",
+        "type": "poem",
+        "from": "论语·八佾篇",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "69e31ae6-487b-42bf-89cb-5c4ab3875302",
+        "sentence": "我欲穿花寻路，直入白云深处，浩气展虹霓。",
+        "type": "poem",
+        "from": "水调歌头·游览",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "20a15bc2-4664-4b6a-995c-e303f31042d1",
+        "sentence": "春风又绿江南岸，明月何时照我还？",
+        "type": "poem",
+        "from": "泊船瓜洲",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c1d8fca9-e29a-42eb-b7d5-65a900f55482",
+        "sentence": "蝉噪林逾静，鸟鸣山更幽。",
+        "type": "poem",
+        "from": "入若耶溪",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "fca80863-07d1-43ca-b642-1bd7e1b8c83e",
+        "sentence": "世情薄，人情恶，雨送黄昏花易落。",
+        "type": "poem",
+        "from": "钗头凤·世情薄",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "282ebbe0-ed10-44e1-88d2-d03792cda028",
+        "sentence": "洛阳亲友如相问，一片冰心在玉壶。",
+        "type": "poem",
+        "from": "芙蓉楼送辛渐",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "55dd1136-42ac-49fe-9d0b-fb57f4d2335a",
+        "sentence": "春心莫共花争发，一寸相思一寸灰！",
+        "type": "poem",
+        "from": "无题·飒飒东风细雨来",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "31b4ce17-fd7d-47bf-aac8-7425ac6fa927",
+        "sentence": "年年岁岁花相似，岁岁年年人不同。",
+        "type": "poem",
+        "from": "代悲白头翁 / 白头吟 / 有所思",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e44de44e-4535-46e2-805b-bfd76d67374d",
+        "sentence": "十年一觉扬州梦，赢得青楼薄幸名。",
+        "type": "poem",
+        "from": "遣怀",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0dcdef98-c923-4af1-b35a-295ba0238727",
+        "sentence": "东边日出西边雨，道是无晴却有晴。",
+        "type": "poem",
+        "from": "竹枝词二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "295fada8-76d3-41bf-8925-1c7aa3d8e5a8",
+        "sentence": "青青子衿，悠悠我心。",
+        "type": "poem",
+        "from": "诗经·郑风·子衿",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "70891842-4b35-4b6d-8d75-b42d424dfe25",
+        "sentence": "肠已断，泪难收。相思重上小红楼。",
+        "type": "poem",
+        "from": "鹧鸪天·晚日寒鸦一片愁",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "96189719-9c83-4735-9edd-61890345ac40",
+        "sentence": "愿为西南风，长逝入君怀。",
+        "type": "poem",
+        "from": "明月上高楼",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "bf6f5314-40c6-4c81-a7e2-1d8e5ff3f227",
+        "sentence": "多情只有春庭月，犹为离人照落花。",
+        "type": "poem",
+        "from": "寄人",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "933b4fb0-b3e0-4896-bf9f-72cef9c93f47",
+        "sentence": "红豆生南国，春来发几枝。",
+        "type": "poem",
+        "from": "相思",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "fe1e4fa0-9c68-4121-a804-ea5268bc08f8",
+        "sentence": "谁念西风独自凉，萧萧黄叶闭疏窗，沉思往事立残阳。",
+        "type": "poem",
+        "from": "浣溪沙·谁念西风独自凉",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "f40258a1-d65e-4be0-b1fc-38ec184f8626",
+        "sentence": "昔去雪如花，今来花似雪。",
+        "type": "poem",
+        "from": "别诗",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "1053c301-ced8-4f00-86ef-208f6637552e",
+        "sentence": "大漠孤烟直，长河落日圆。",
+        "type": "poem",
+        "from": "使至塞上",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e75b83e6-e7d8-481f-9cf6-3e8ed1594635",
+        "sentence": "位卑未敢忘忧国，事定犹须待阖棺。",
+        "type": "poem",
+        "from": "病起书怀",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5add98dd-5d02-465a-8432-cee969504b69",
+        "sentence": "咬定青山不放松，立根原在破岩中。",
+        "type": "poem",
+        "from": "竹石",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "36fe65f0-c850-448e-a145-c989fd1570eb",
+        "sentence": "大鹏一日同风起，扶摇直上九万里。",
+        "type": "poem",
+        "from": "上李邕",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "067456e3-e172-47a0-a2e3-be068d3aad69",
+        "sentence": "松花酿酒，春水煎茶。",
+        "type": "poem",
+        "from": "人月圆·山中书事",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "b8ce181f-c1af-4b12-804f-f77f4e3e2804",
+        "sentence": "曾与美人桥上别，恨无消息到今朝。",
+        "type": "poem",
+        "from": "杨柳枝 / 柳枝词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e9ec4261-0ad5-43b9-b04e-f6978c53fe7a",
+        "sentence": "落叶他乡树，寒灯独夜人。",
+        "type": "poem",
+        "from": "灞上秋居",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "bcd8732d-d019-490f-9768-be1387c9f510",
+        "sentence": "远看山有色，近听水无声。",
+        "type": "poem",
+        "from": "画",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "f96fd14f-0324-494f-82d9-0e0b6d3fe291",
+        "sentence": "等闲识得东风面，万紫千红总是春。",
+        "type": "poem",
+        "from": "春日",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a0a13b8e-2102-498c-ad92-7a6680944ebd",
+        "sentence": "明月几时有？把酒问青天。",
+        "type": "poem",
+        "from": "水调歌头·丙辰中秋",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "991d9a4a-f4b4-4c1f-8013-f38a09afd789",
+        "sentence": "自是人生长恨水长东。",
+        "type": "poem",
+        "from": "相见欢·林花谢了春红",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "ccbb92c2-f52a-4077-8790-585010ac8ef6",
+        "sentence": "羡青山有思，白鹤忘机。",
+        "type": "poem",
+        "from": "八声甘州·摘青梅荐酒",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "d695dc36-2c81-4f2e-a4e2-a861d680899d",
+        "sentence": "秋阴不散霜飞晚，留得枯荷听雨声。",
+        "type": "poem",
+        "from": "宿骆氏亭寄怀崔雍崔衮",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "161f186c-3379-499a-9be1-217068efe130",
+        "sentence": "嫦娥应悔偷灵药，碧海青天夜夜心。",
+        "type": "poem",
+        "from": "嫦娥",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2110a29c-6c1d-4ee6-bb49-ec241acf8dd5",
+        "sentence": "七八个星天外，两三点雨山前。",
+        "type": "poem",
+        "from": "西江月·夜行黄沙道中",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "94a5aad7-a373-4cf7-9229-41bb7c7f45fa",
+        "sentence": "采菊东篱下，悠然见南山。",
+        "type": "poem",
+        "from": "饮酒·其五",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e76b4a76-ac36-4a19-9590-0753fac56d39",
+        "sentence": "劝君更尽一杯酒，西出阳关无故人。",
+        "type": "poem",
+        "from": "渭城曲 / 送元二使安西",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f6efb375-df78-4635-9924-de1ac5b97aec",
+        "sentence": "南朝四百八十寺，多少楼台烟雨中。",
+        "type": "poem",
+        "from": "江南春",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "479e232a-e8e5-4b0b-9460-af82339f4fca",
+        "sentence": "南风知我意，吹梦到西洲。",
+        "type": "poem",
+        "from": "西洲曲",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b5ad51c8-e065-4efa-b8a1-9eed21570403",
+        "sentence": "人生亦有命，安能行叹复坐愁？",
+        "type": "poem",
+        "from": "拟行路难·其四",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "5ec73305-ec1f-4372-a737-7f3fbee8b063",
+        "sentence": "当时明月在，曾照彩云归。",
+        "type": "poem",
+        "from": "临江仙·梦后楼台高锁",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "0bfcaf45-5b13-450d-8c46-e3c559856fd8",
+        "sentence": "三十功名尘与土，八千里路云和月。",
+        "type": "poem",
+        "from": "满江红·写怀",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fc86f720-4b6a-4edf-ab3b-caf4e42997f7",
+        "sentence": "沧海月明珠有泪，蓝田日暖玉生烟。",
+        "type": "poem",
+        "from": "锦瑟",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6cc1b20e-2488-4c72-8886-d13b5344c365",
+        "sentence": "井蛙不可以语于海者，拘于虚也；夏虫不可以语于冰者，笃于时也。",
+        "type": "poem",
+        "from": "庄子·外篇·秋水",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "7669507e-6bc3-430d-baf8-796a30843ccb",
+        "sentence": "出师未捷身先死，长使英雄泪满襟。",
+        "type": "poem",
+        "from": "蜀相",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9b3359a2-1250-467b-96fe-1d6fb5d01662",
+        "sentence": "近乡情更怯，不敢问来人。",
+        "type": "poem",
+        "from": "渡汉江",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b58edd83-5295-4d6d-8558-10c6837c5b58",
+        "sentence": "星垂平野阔，月涌大江流。",
+        "type": "poem",
+        "from": "旅夜书怀",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "9589b98a-63f4-43fd-842a-6a7baf07a7a9",
+        "sentence": "朔风如解意，容易莫摧残。",
+        "type": "poem",
+        "from": "梅花",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "9c8f5aca-2eef-4953-96ca-a064c44dbbe0",
+        "sentence": "黑发不知勤学早，白首方悔读书迟。",
+        "type": "poem",
+        "from": "劝学诗",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "244eb694-f26b-4700-8d9f-8c795e340285",
+        "sentence": "春水碧于天，画船听雨眠。",
+        "type": "poem",
+        "from": "菩萨蛮·人人尽说江南好",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "3e886da7-415c-4a86-94d0-6fb819415425",
+        "sentence": "一道残阳铺水中，半江瑟瑟半江红。",
+        "type": "poem",
+        "from": "暮江吟",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ecc93f33-2e92-4864-accb-1f3ebd457e9e",
+        "sentence": "无情不似多情苦。一寸还成千万缕。",
+        "type": "poem",
+        "from": "玉楼春·春恨",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f9d4479a-bb24-4319-a3b8-1ce5963defb5",
+        "sentence": "盛年不重来，一日难再晨。",
+        "type": "poem",
+        "from": "杂诗·人生无根蒂",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d5b9cc3d-30fe-463b-9391-49eaf5d974aa",
+        "sentence": "此情无计可消除，才下眉头，却上心头。",
+        "type": "poem",
+        "from": "一剪梅·红藕香残玉簟秋",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "170ee479-f196-4ab7-8f8f-f78c715a0305",
+        "sentence": "君问归期未有期，巴山夜雨涨秋池。",
+        "type": "poem",
+        "from": "夜雨寄北",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d2d3b0b4-d38e-4cc4-85e7-df859a4e37e0",
+        "sentence": "以色事他人，能得几时好。",
+        "type": "poem",
+        "from": "妾薄命",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "9b28542b-8380-460c-8ebe-c39de0f6ad45",
+        "sentence": "我住长江头，君住长江尾。",
+        "type": "poem",
+        "from": "卜算子·我住长江头",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b95e3432-dcae-4929-ab49-1d6a27352908",
+        "sentence": "关关雎鸠，在河之洲。窈窕淑女，君子好逑。",
+        "type": "poem",
+        "from": "关雎",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "fd22eaad-a517-4757-a8b8-9934abfd40d2",
+        "sentence": "满目山河空念远，落花风雨更伤春。",
+        "type": "poem",
+        "from": "浣溪沙·一向年光有限身",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0d879887-ed9f-4d2a-96f1-f89dd1d9cacf",
+        "sentence": "草木有本心，何求美人折！",
+        "type": "poem",
+        "from": "感遇十二首·其一",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "cdd94756-4ceb-40bd-be99-68f5ebfcaf07",
+        "sentence": "会当凌绝顶，一览众山小。",
+        "type": "poem",
+        "from": "望岳",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "aedd205e-ec8a-4872-a7dc-65b1eaf8263a",
+        "sentence": "绿杨烟外晓寒轻，红杏枝头春意闹。",
+        "type": "poem",
+        "from": "玉楼春·春景",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a4ccdaff-2991-4f4a-9fa9-7719117d22a7",
+        "sentence": "海内存知己，天涯若比邻。",
+        "type": "poem",
+        "from": "送杜少府之任蜀州 / 送杜少府之任蜀川",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "474ad6f5-9fd9-4111-86b2-64abad1489b6",
+        "sentence": "但愿人长久，千里共婵娟。",
+        "type": "poem",
+        "from": "水调歌头·丙辰中秋",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "5bd0d678-df76-4e63-a76d-d7e215855504",
+        "sentence": "人生到处知何似，应似飞鸿踏雪泥。",
+        "type": "poem",
+        "from": "和子由渑池怀旧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f7b93ae9-7a8e-4641-bce7-8090c1aac2f9",
+        "sentence": "水晶帘动微风起，满架蔷薇一院香。",
+        "type": "poem",
+        "from": "山亭夏日",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "98701d50-54a2-4088-97b3-93dfe20025e5",
+        "sentence": "欲寄彩笺兼尺素，山长水阔知何处。",
+        "type": "poem",
+        "from": "蝶恋花·槛菊愁烟兰泣露",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d3ed799f-ce9e-4ea7-bdc9-c3403ac5bccb",
+        "sentence": "绿蚁新醅酒，红泥小火炉。",
+        "type": "poem",
+        "from": "问刘十九",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "82e38968-a007-4457-842e-b6a6a1eed7d9",
+        "sentence": "天生我材必有用，千金散尽还复来。",
+        "type": "poem",
+        "from": "将进酒",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "acdf7ea5-db8e-4114-9d72-f2c6e2e2f0de",
+        "sentence": "劝君莫惜花前醉，今年花谢，明年花谢，白了人头。",
+        "type": "poem",
+        "from": "青杏儿·风雨替花愁",
+        "created_at": 1723797909,
+        "length": 23
+    },
+    {
+        "uuid": "e4ecaf95-bd7e-480e-8159-d913b4da0225",
+        "sentence": "兰陵美酒郁金香，玉碗盛来琥珀光。",
+        "type": "poem",
+        "from": "客中行 / 客中作",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2dc69665-700f-4594-91c8-216afea0bebb",
+        "sentence": "故人西辞黄鹤楼，烟花三月下扬州。",
+        "type": "poem",
+        "from": "黄鹤楼送孟浩然之广陵",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ad026469-e5aa-4ae9-9649-250c976b86dd",
+        "sentence": "往者不可谏，来者犹可追。",
+        "type": "poem",
+        "from": "论语·微子篇",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "ff33c632-9970-43a6-836a-2ff6129bb249",
+        "sentence": "相思了无益，悔当初相见。",
+        "type": "poem",
+        "from": "忆少年·飞花时节",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "c779a08e-05a1-4b16-a30a-ae6260fdeae8",
+        "sentence": "水光潋滟晴方好，山色空蒙雨亦奇。",
+        "type": "poem",
+        "from": "饮湖上初晴后雨二首·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8dfeb199-8bc9-4242-b5b7-2b9b4a80f6a6",
+        "sentence": "葡萄美酒夜光杯，欲饮琵琶马上催。",
+        "type": "poem",
+        "from": "凉州词二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "815b0c59-44aa-44f8-9691-f096ec04f874",
+        "sentence": "借问江潮与海水，何似君情与妾心？",
+        "type": "poem",
+        "from": "浪淘沙·借问江潮与海水",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b20c1b2e-a2d9-4655-ac29-82020d0ccdab",
+        "sentence": "明月松间照，清泉石上流。",
+        "type": "poem",
+        "from": "山居秋暝",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "11ec5470-6a4f-46b0-9d10-c0f71165b308",
+        "sentence": "接天莲叶无穷碧，映日荷花别样红。",
+        "type": "poem",
+        "from": "晓出净慈寺送林子方",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "31685cfe-2983-4118-bcc6-5d98bd8f3841",
+        "sentence": "君知妾有夫，赠妾双明珠。",
+        "type": "poem",
+        "from": "节妇吟·寄东平李司空师道",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "4ec106f0-0ed6-44b4-844f-e1f693e2111c",
+        "sentence": "粗缯大布裹生涯，腹有诗书气自华。",
+        "type": "poem",
+        "from": "和董传留别",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "873c4dc8-41d7-4fa9-aa3f-7a08ecc875c5",
+        "sentence": "墙外行人，墙里佳人笑。",
+        "type": "poem",
+        "from": "蝶恋花·春景",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "b655e2b6-bf31-4455-b382-8dccc747b66d",
+        "sentence": "水是眼波横，山是眉峰聚。",
+        "type": "poem",
+        "from": "卜算子·送鲍浩然之浙东",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "81429a9f-cdad-4b41-83eb-49d7aefc8cd6",
+        "sentence": "柳庭风静人眠昼，昼眠人静风庭柳。",
+        "type": "poem",
+        "from": "菩萨蛮·回文夏闺怨",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "571992cd-04de-412b-98a8-a1a4988f15b3",
+        "sentence": "人生自古谁无死？留取丹心照汗青。",
+        "type": "poem",
+        "from": "过零丁洋",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0c6ce7d4-76c1-4d66-87ee-eb3cc941c03d",
+        "sentence": "知否，知否？应是绿肥红瘦。",
+        "type": "poem",
+        "from": "如梦令·昨夜雨疏风骤",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "b1d017f0-08c1-4e8c-83d1-18f989d3b0fc",
+        "sentence": "柴门闻犬吠，风雪夜归人。",
+        "type": "poem",
+        "from": "逢雪宿芙蓉山主人",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "a2a5a1d2-2291-45d5-9e36-969dfad577c4",
+        "sentence": "缺月挂疏桐，漏断人初静。",
+        "type": "poem",
+        "from": "卜算子·黄州定慧院寓居作",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "1154ed67-b8ae-4458-85d3-d9872faea74d",
+        "sentence": "忽见陌头杨柳色，悔教夫婿觅封侯。",
+        "type": "poem",
+        "from": "闺怨",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "17b68411-581b-48e2-87f6-debedd8d36b2",
+        "sentence": "窈窕淑女，君子好逑。",
+        "type": "poem",
+        "from": "关雎",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "be02e990-8d95-4217-b609-a49a9327a154",
+        "sentence": "商女不知亡国恨，隔江犹唱后庭花。",
+        "type": "poem",
+        "from": "泊秦淮",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fedbbb92-1dca-4de1-b578-8589eab3614f",
+        "sentence": "相逢一醉是前缘，风雨散、飘然何处。",
+        "type": "poem",
+        "from": "鹊桥仙·七夕",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "e949a2b3-ded1-4b4f-a1ed-ce78724b4883",
+        "sentence": "此生谁料，心在天山，身老沧洲。",
+        "type": "poem",
+        "from": "诉衷情·当年万里觅封侯",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "72d39436-3d59-4a1f-b7af-a20e33370767",
+        "sentence": "羌笛何须怨杨柳，春风不度玉门关。",
+        "type": "poem",
+        "from": "凉州词二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f3f0cca4-1ee3-48b0-a83c-370f8940d330",
+        "sentence": "今夜月明人尽望，不知秋思落谁家。",
+        "type": "poem",
+        "from": "十五夜望月寄杜郎中",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "97de327c-4c06-4e21-a69b-eea81ce1ba6e",
+        "sentence": "春潮带雨晚来急，野渡无人舟自横。",
+        "type": "poem",
+        "from": "滁州西涧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c59a5437-55e8-41b1-8e6a-a20432cfb124",
+        "sentence": "萧萧梧叶送寒声，江上秋风动客情。",
+        "type": "poem",
+        "from": "夜书所见",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "188ff96a-10d3-49de-9529-c8846c65294a",
+        "sentence": "昭昭若日月之明，离离如星辰之行。",
+        "type": "poem",
+        "from": "文心雕龙·宗经",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2b2be514-0651-4eb8-bb16-4591bbdf0e54",
+        "sentence": "相恨不如潮有信，相思始觉海非深。",
+        "type": "poem",
+        "from": "浪淘沙·借问江潮与海水",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0ebbb27a-af7f-4e91-855a-b4e91ca745cc",
+        "sentence": "草长莺飞二月天，拂堤杨柳醉春烟。",
+        "type": "poem",
+        "from": "村居",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6cbc6171-cc18-48d6-aa22-42838d430b1c",
+        "sentence": "两个黄鹂鸣翠柳，一行白鹭上青天。",
+        "type": "poem",
+        "from": "绝句",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1fe93d99-0bcc-4bbc-8e3a-a10a2c151b75",
+        "sentence": "枕上诗书闲处好，门前风景雨来佳。",
+        "type": "poem",
+        "from": "摊破浣溪沙·病起萧萧两鬓华",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bcc3c486-3016-46dd-a34a-40ae6f478fde",
+        "sentence": "迟日江山丽，春风花草香。",
+        "type": "poem",
+        "from": "绝句二首",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "0838ef5c-0737-4a1c-a4bf-92316573da0c",
+        "sentence": "自古逢秋悲寂寥，我言秋日胜春朝。",
+        "type": "poem",
+        "from": "秋词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0bfa334e-e98b-4c6a-8ee7-e8d8a1de61eb",
+        "sentence": "墙角数枝梅，凌寒独自开。",
+        "type": "poem",
+        "from": "梅花 / 梅",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "a8761426-2f30-4df1-bafd-73fa29b7a583",
+        "sentence": "妆罢低声问夫婿，画眉深浅入时无。",
+        "type": "poem",
+        "from": "近试上张籍水部 / 近试上张水部 / 闺意献张水部",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b1fb1c97-5ced-4745-a9cc-d63375b1d352",
+        "sentence": "从前种种，譬如昨日死；从后种种，譬如今日生",
+        "type": "poem",
+        "from": "了凡四训·立命之学",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "1071b284-5b8a-4bd6-b2c0-590372edc0d7",
+        "sentence": "以人言善我，必以人言罪我。",
+        "type": "poem",
+        "from": "韩非子·说林上",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "8d7abbcd-ccaa-4be9-a9f5-d1ca4ee1dede",
+        "sentence": "千山鸟飞绝，万径人踪灭。",
+        "type": "poem",
+        "from": "江雪",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b29b40e6-74b5-4258-aff1-2657c3d72e90",
+        "sentence": "江畔何人初见月？江月何年初照人？",
+        "type": "poem",
+        "from": "春江花月夜",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e5bd9251-c9bf-44a2-9cc5-b41f33eba07c",
+        "sentence": "若待上林花似锦，出门俱是看花人。",
+        "type": "poem",
+        "from": "城东早春",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f5c9e884-c285-4126-8b71-66b3a9911475",
+        "sentence": "古人学问无遗力，少壮工夫老始成。",
+        "type": "poem",
+        "from": "冬夜读书示子聿",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1c8a87a5-a69b-414c-b7fc-ffa225f0eb58",
+        "sentence": "风一更，雪一更，聒碎乡心梦不成，故园无此声。",
+        "type": "poem",
+        "from": "长相思·山一程",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "115f9cf6-b293-4f0e-8376-38941073c220",
+        "sentence": "莫道不销魂，帘卷西风，人比黄花瘦。",
+        "type": "poem",
+        "from": "醉花阴·薄雾浓云愁永昼",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "20bdede8-66c7-4746-b071-f6c06399606a",
+        "sentence": "造物无言却有情，每于寒尽觉春生。",
+        "type": "poem",
+        "from": "新雷",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b03e0028-da4e-4c06-ac88-8001ddd64e7c",
+        "sentence": "风乍起，吹皱一池春水。",
+        "type": "poem",
+        "from": "谒金门·风乍起",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "ff025e0e-f7c4-4a9a-9f77-3bf455b20826",
+        "sentence": "山不在高，有仙则名。水不在深，有龙则灵。",
+        "type": "poem",
+        "from": "陋室铭",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "54a28a20-a2cf-498e-93cb-4b95a40a6d31",
+        "sentence": "身既死兮神以灵，魂魄毅兮为鬼雄。",
+        "type": "poem",
+        "from": "国殇",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2c9923d2-c64d-4df7-b986-4acd47454f87",
+        "sentence": "毕竟西湖六月中，风光不与四时同。",
+        "type": "poem",
+        "from": "晓出净慈寺送林子方",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cbd8db1f-e0bf-42d0-9e53-187c61cc59a1",
+        "sentence": "我也不登天子船，我也不上长安眠。",
+        "type": "poem",
+        "from": "把酒对月歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "47dd0380-a873-4498-bbbf-67b74df16a13",
+        "sentence": "大漠沙如雪，燕山月似钩。",
+        "type": "poem",
+        "from": "马诗二十三首·其五",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "ce480bc2-0041-46a1-b3f9-eec5decf8069",
+        "sentence": "泉涸，鱼相与处于陆，相呴以湿，相濡以沫，不如相忘于江湖。",
+        "type": "poem",
+        "from": "庄子·内篇·大宗师",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "2d753864-b1de-4e97-889b-bf63e5a302c9",
+        "sentence": "日色欲尽花含烟，月明欲素愁不眠。",
+        "type": "poem",
+        "from": "长相思·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e68bc6c2-d8b3-4754-981e-db114fb24215",
+        "sentence": "三更灯火五更鸡，正是男儿读书时。",
+        "type": "poem",
+        "from": "劝学诗",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "08d1d938-171d-47c9-9261-143c70a7235b",
+        "sentence": "江南几度梅花发，人在天涯鬓已斑。",
+        "type": "poem",
+        "from": "鹧鸪天·雪照山城玉指寒",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "7fec2ee8-6bf8-4062-b391-f9aae6fede24",
+        "sentence": "松树千年终是朽，槿花一日自为荣。",
+        "type": "poem",
+        "from": "放言五首·其五",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "47e41eed-837e-460a-9254-b6ea558cf529",
+        "sentence": "桃李不言，下自成蹊。",
+        "type": "poem",
+        "from": "史记·李将军列传",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "244e0aa7-29c6-4bc6-bc0a-a88aa3b9b238",
+        "sentence": "连雨不知春去，一晴方觉夏深。",
+        "type": "poem",
+        "from": "喜晴",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "0fdfee0b-de0b-4021-b31d-7a7717ac92bc",
+        "sentence": "易求无价宝，难得有心郎。",
+        "type": "poem",
+        "from": "赠邻女 / 寄李亿员外",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "29b8b251-139e-48cc-8e02-44d012d01160",
+        "sentence": "有情芍药含春泪，无力蔷薇卧晓枝。",
+        "type": "poem",
+        "from": "春日",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4a0830e8-54d8-48b6-8e93-c958873dddd7",
+        "sentence": "执手相看泪眼，竟无语凝噎。",
+        "type": "poem",
+        "from": "雨霖铃·寒蝉凄切",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "ff92409e-855d-4e2d-8843-3a38321d8642",
+        "sentence": "日暮苍山远，天寒白屋贫。",
+        "type": "poem",
+        "from": "逢雪宿芙蓉山主人",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "65bc324a-68e3-494b-b98a-0446916176bc",
+        "sentence": "山远天高烟水寒，相思枫叶丹。",
+        "type": "poem",
+        "from": "长相思·一重山",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "9199b767-c6e4-4536-8c9c-2365b2b41aaa",
+        "sentence": "浮生只合尊前老。雪满长安道。",
+        "type": "poem",
+        "from": "虞美人·寄公度",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "20476fd5-bd8c-48ad-9d64-55c3fef369b6",
+        "sentence": "及时当勉励，岁月不待人。",
+        "type": "poem",
+        "from": "杂诗·人生无根蒂",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "3f3b0e94-94a0-4807-a4be-027ffd1eebe7",
+        "sentence": "慈母手中线，游子身上衣。",
+        "type": "poem",
+        "from": "游子吟 / 迎母漂上作",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "ba3551ab-0d7a-46ab-a3ef-4b668ab70007",
+        "sentence": "天阶夜色凉如水，卧看牵牛织女星。",
+        "type": "poem",
+        "from": "秋夕",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "dd2ada51-f350-4055-ad89-2f56f2326281",
+        "sentence": "花褪残红青杏小。燕子飞时，绿水人家绕。",
+        "type": "poem",
+        "from": "蝶恋花·春景",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "50dbfb96-4e50-4a40-bdbd-3f648243e26c",
+        "sentence": "中秋谁与共孤光。把盏凄然北望。",
+        "type": "poem",
+        "from": "西江月·世事一场大梦",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "cfc0747e-efa4-4580-9f19-551baac51917",
+        "sentence": "孤舟蓑笠翁，独钓寒江雪。",
+        "type": "poem",
+        "from": "江雪",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "4a4d8110-c5df-45fd-a58f-15e1c085f9eb",
+        "sentence": "博观而约取，厚积而薄发。",
+        "type": "poem",
+        "from": "稼说送张琥",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "cf87fa9a-af59-4443-9ed9-47dadc2809e3",
+        "sentence": "七夕今宵看碧霄，牵牛织女渡河桥。",
+        "type": "poem",
+        "from": "乞巧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5ba96b7a-2ed0-40b5-8308-f5c0da3d3fb0",
+        "sentence": "宁不知倾城与倾国。佳人难再得。",
+        "type": "poem",
+        "from": "李延年歌",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "2fa44d22-70c6-45b6-9dea-c46bf343b290",
+        "sentence": "多情却被无情恼，今夜还如昨夜长。",
+        "type": "poem",
+        "from": "鹧鸪天·候馆灯昏雨送凉",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d5d34a82-f318-488b-9399-0dbd0eff47ce",
+        "sentence": "庭前落尽梧桐，水边开彻芙蓉。",
+        "type": "poem",
+        "from": "天净沙·秋",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "b5c3c168-9922-469f-a968-e162c18a9857",
+        "sentence": "离离原上草，一岁一枯荣。",
+        "type": "poem",
+        "from": "草 / 赋得古原草送别",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e3eaf6a4-dc4f-414d-b3b4-476bc4540ea8",
+        "sentence": "冰雪林中著此身，不同桃李混芳尘。",
+        "type": "poem",
+        "from": "白梅",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "72d9ca0a-923e-44ce-ac7a-b90b20aad762",
+        "sentence": "秋风起兮白云飞，草木黄落兮雁南归。",
+        "type": "poem",
+        "from": "秋风辞",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "e87bfd30-7187-45c1-a41f-8b6cf1ccfdd7",
+        "sentence": "宁为百夫长，胜作一书生。",
+        "type": "poem",
+        "from": "从军行",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "3cb5b596-8663-4df1-ac68-44b0d062a036",
+        "sentence": "无言独上西楼，月如钩。寂寞梧桐深院锁清秋。",
+        "type": "poem",
+        "from": "相见欢·无言独上西楼",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "bf2054f9-1f04-488d-be41-3f454509f4bf",
+        "sentence": "西塞山前白鹭飞，桃花流水鳜鱼肥。",
+        "type": "poem",
+        "from": "渔歌子·西塞山前白鹭飞",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a05c0725-ba04-4f59-a235-925eface88bd",
+        "sentence": "好雨知时节，当春乃发生。",
+        "type": "poem",
+        "from": "春夜喜雨",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "4b93d165-d82b-4cb0-a1bc-62a9618f28bb",
+        "sentence": "青山绿水，白草红叶黄花。",
+        "type": "poem",
+        "from": "天净沙·秋",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e1d7be7c-7c36-4d21-916e-30d8d50999f2",
+        "sentence": "情人怨遥夜，竟夕起相思。",
+        "type": "poem",
+        "from": "望月怀远",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "150f9e5f-e62f-49a8-b27f-3f9172d126fd",
+        "sentence": "祸不妄至，福不徒来。",
+        "type": "poem",
+        "from": "史记·龟策列传",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "11f36934-627f-4588-b025-30c379c9e9f2",
+        "sentence": "稻花香里说丰年。听取蛙声一片。",
+        "type": "poem",
+        "from": "西江月·夜行黄沙道中",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "d2456ff8-4093-4d9c-8165-4b00cf96f8d7",
+        "sentence": "平生不下泪，于此泣无穷。",
+        "type": "poem",
+        "from": "江夏别宋之悌",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "d440e5e3-2822-44c6-b676-7cc1e6ef2be3",
+        "sentence": "伯牙鼓琴，志在高山。",
+        "type": "poem",
+        "from": "伯牙绝弦",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "6ed9e877-72dc-45c0-bf9d-b31d1b7e7ffb",
+        "sentence": "青鸟不传云外信，丁香空结雨中愁。",
+        "type": "poem",
+        "from": "摊破浣溪沙·手卷真珠上玉钩",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8b424675-42c5-488a-86b1-c5f336525379",
+        "sentence": "江山代有才人出，各领风骚数百年。",
+        "type": "poem",
+        "from": "论诗五首·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1749c06f-9194-4500-8fd9-b95aaf70e1da",
+        "sentence": "新竹高于旧竹枝，全凭老干为扶持。",
+        "type": "poem",
+        "from": "新竹",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "990d35c8-4e17-49f1-a285-d2680b411861",
+        "sentence": "野旷天低树，江清月近人。",
+        "type": "poem",
+        "from": "宿建德江",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "2aa1e72e-7fdc-4ea0-951f-1c92170fa0a2",
+        "sentence": "鸟宿池边树，僧敲月下门。",
+        "type": "poem",
+        "from": "题李凝幽居",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "7e24aa5f-f53f-47ef-8089-ca0fdb69ac05",
+        "sentence": "我居北海君南海，寄雁传书谢不能。",
+        "type": "poem",
+        "from": "寄黄几复",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1f1899e7-08d8-4ff7-baee-ed30e71956ec",
+        "sentence": "不茶不饭，不言不语，一味供他憔悴。",
+        "type": "poem",
+        "from": "鹊桥仙·说盟说誓",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "5f0a8be4-9b03-4dbe-8195-caf26e30c788",
+        "sentence": "乱花渐欲迷人眼，浅草才能没马蹄。",
+        "type": "poem",
+        "from": "钱塘湖春行",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5c001c04-99e9-4f48-ad9e-835db5b3f402",
+        "sentence": "昆山玉碎凤凰叫，芙蓉泣露香兰笑。",
+        "type": "poem",
+        "from": "李凭箜篌引",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a58e81fa-9de7-41b1-a1b0-d25d157e665b",
+        "sentence": "相思相望不相亲，天为谁春。",
+        "type": "poem",
+        "from": "画堂春·一生一代一双人",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "767b3437-7222-4766-972f-a12a4056c274",
+        "sentence": "舞低杨柳楼心月，歌尽桃花扇底风。",
+        "type": "poem",
+        "from": "鹧鸪天·彩袖殷勤捧玉钟",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "775541a7-b887-4504-b691-d50e8d7fa3ce",
+        "sentence": "君子不器。",
+        "type": "poem",
+        "from": "论语·为政篇",
+        "created_at": 1723797909,
+        "length": 5
+    },
+    {
+        "uuid": "b54779db-fd6b-48a5-bcbc-1635d1e78e5f",
+        "sentence": "孤灯不明思欲绝，卷帷望月空长叹。",
+        "type": "poem",
+        "from": "长相思·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "32d48a55-0ebc-4341-8a87-223104b64bf5",
+        "sentence": "举杯邀明月，对影成三人。",
+        "type": "poem",
+        "from": "月下独酌四首·其一",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "8e3db04f-2f4d-4ce4-ba6c-3fc86f41b5b8",
+        "sentence": "八阵图名成卧龙，六韬书功在飞熊。",
+        "type": "poem",
+        "from": "蟾宫曲·怀古",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "867f2998-87ec-4258-ae63-92bc825adb78",
+        "sentence": "无情最是台城柳，依旧烟笼十里堤。",
+        "type": "poem",
+        "from": "台城",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4657da6e-e17f-4a34-9e26-da0fce720647",
+        "sentence": "江流天地外，山色有无中。",
+        "type": "poem",
+        "from": "汉江临泛 / 汉江临眺",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "086af580-3f4f-4833-b4f2-4ea1ae8b20cb",
+        "sentence": "黑云翻墨未遮山，白雨跳珠乱入船。",
+        "type": "poem",
+        "from": "六月二十七日望湖楼醉书",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9e542bf4-6af4-4203-b665-a70f6eeecab7",
+        "sentence": "日啖荔枝三百颗，不辞长作岭南人。",
+        "type": "poem",
+        "from": "惠州一绝",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f3c00b25-6869-48b6-8b8d-a4513473180d",
+        "sentence": "九州生气恃风雷，万马齐喑究可哀。",
+        "type": "poem",
+        "from": "己亥杂诗·其二百二十",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3bc807bd-de53-4e57-b37a-93d82614df0e",
+        "sentence": "流光容易把人抛，红了樱桃，绿了芭蕉。",
+        "type": "poem",
+        "from": "一剪梅·舟过吴江",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "6be0e13c-c708-4a19-a1b2-a9b485d8633f",
+        "sentence": "功名万里外，心事一杯中。",
+        "type": "poem",
+        "from": "送李侍御赴安西",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "17af6ea9-0b9f-4b49-9ce6-b2391c8a331c",
+        "sentence": "黄梅时节家家雨，青草池塘处处蛙。",
+        "type": "poem",
+        "from": "约客 / 有约",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1a15fa1f-fdfb-488b-89c0-1066660dd5ef",
+        "sentence": "若似月轮终皎洁，不辞冰雪为卿热。",
+        "type": "poem",
+        "from": "蝶恋花·辛苦最怜天上月",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0aebace1-cc72-48b4-962a-e2b3fa9f6c0e",
+        "sentence": "月儿弯弯照九州，几家欢乐几家愁。",
+        "type": "poem",
+        "from": "月儿弯弯照九州",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "dc1bdf6c-7412-4a1a-b228-3b5f4ec92687",
+        "sentence": "南国有佳人，容华若桃李。",
+        "type": "poem",
+        "from": "杂诗·南国有佳人",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "465f9000-253a-409e-a3df-d5b1d418c188",
+        "sentence": "此生此夜不长好，明月明年何处看。",
+        "type": "poem",
+        "from": "阳关曲 / 中秋月",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d1beaa70-3836-433b-b912-948762862f46",
+        "sentence": "莫笑贱贫夸富贵，共成枯骨两何如？",
+        "type": "poem",
+        "from": "放言五首·其四",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "76913149-9ac1-4c67-8f7e-42da04a66cf8",
+        "sentence": "娶妻无媒毋须恨，书中有女颜如玉。",
+        "type": "poem",
+        "from": "劝学诗",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bb30a830-c5d5-4c00-ad99-f1695031859d",
+        "sentence": "诚知此恨人人有，贫贱夫妻百事哀。",
+        "type": "poem",
+        "from": "遣悲怀三首·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "179caf9f-fa97-44b4-b182-3928ccf2ee3a",
+        "sentence": "试玉要烧三日满，辨材须待七年期。",
+        "type": "poem",
+        "from": "放言五首·其三",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bc18ef73-9480-4d1c-938f-1fcf097881b5",
+        "sentence": "悠悠天宇旷，切切故乡情。",
+        "type": "poem",
+        "from": "西江夜行",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "98bf4dd4-b40d-45d7-bd69-81619fa9988d",
+        "sentence": "海棠未雨，梨花先雪，一半春休。",
+        "type": "poem",
+        "from": "眼儿媚·杨柳丝丝弄轻柔",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "d3f1d686-8298-4dc3-9d0d-c097c1db7a83",
+        "sentence": "知我者，谓我心忧；不知我者，谓我何求。",
+        "type": "poem",
+        "from": "诗经·国风·王风·黍离",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "f818c08b-5998-4485-a6c8-5650397f8c9f",
+        "sentence": "只解沙场为国死，何须马革裹尸还。",
+        "type": "poem",
+        "from": "出塞",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d67cc587-fb8d-4ba5-a85d-d6025e452cf3",
+        "sentence": "上善若水，水善利万物而不争。",
+        "type": "poem",
+        "from": "老子·道经·第八章",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "a93cc075-23c3-42d2-bf80-bf992db658fe",
+        "sentence": "一寸柔肠情几许？薄衾孤枕，梦回人静，彻晓潇潇雨。",
+        "type": "poem",
+        "from": "青玉案·丝槐烟柳长亭路",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "fab91904-7f00-4053-8d85-c12851010160",
+        "sentence": "长恨此身非我有，何时忘却营营。",
+        "type": "poem",
+        "from": "临江仙·夜饮东坡醒复醉",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "80d91426-6bd6-42bd-9ab8-e6bfec65eaf0",
+        "sentence": "去年花里逢君别，今日花开已一年。",
+        "type": "poem",
+        "from": "寄李儋元锡",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5eb83814-29b9-49fa-8c22-96c6367aebaa",
+        "sentence": "明月出天山，苍茫云海间。",
+        "type": "poem",
+        "from": "关山月",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "72106309-4aa6-4cd0-bb63-5c9957a3e67f",
+        "sentence": "日出江花红胜火，春来江水绿如蓝。",
+        "type": "poem",
+        "from": "忆江南·江南好",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5ffebd0e-58ba-4d2a-b0d6-c3635c018f34",
+        "sentence": "欲把西湖比西子，淡妆浓抹总相宜。",
+        "type": "poem",
+        "from": "饮湖上初晴后雨二首·其二",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cd36cdbd-6da0-4f4c-ba0a-0a509db7e83d",
+        "sentence": "想当年，金戈铁马，气吞万里如虎。",
+        "type": "poem",
+        "from": "永遇乐·京口北固亭怀古",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "feffebb0-f9d8-44f4-9147-424545c77959",
+        "sentence": "小楼昨夜又东风，故国不堪回首月明中。",
+        "type": "poem",
+        "from": "虞美人·春花秋月何时了",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "b1f9ecfa-bdd5-42e6-9aca-1738809a17e5",
+        "sentence": "少无适俗韵，性本爱丘山。",
+        "type": "poem",
+        "from": "归园田居·其一",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "08f2c789-4926-4410-8ef5-cba7ecc80048",
+        "sentence": "忽如一夜春风来，千树万树梨花开。",
+        "type": "poem",
+        "from": "白雪歌送武判官归京",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "146e71f5-c3b6-4c47-acd6-bbe8112d3f44",
+        "sentence": "小舟从此逝，江海寄余生。",
+        "type": "poem",
+        "from": "临江仙·夜饮东坡醒复醉",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "9e30f32e-ba4a-4f59-bb1c-9a66b4fc808d",
+        "sentence": "青山隐隐水迢迢，秋尽江南草未凋。",
+        "type": "poem",
+        "from": "寄扬州韩绰判官",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8d76b03a-1794-4d59-87c4-050e7485288c",
+        "sentence": "一别都门三改火，天涯踏尽红尘。",
+        "type": "poem",
+        "from": "临江仙·送钱穆父",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "7dadadfc-6bc3-40fd-9f44-a0574f2a3663",
+        "sentence": "天平山上白云泉，云自无心水自闲。",
+        "type": "poem",
+        "from": "白云泉",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "cee5d94c-9b47-466c-a589-2035f5cf4aa8",
+        "sentence": "谁家玉笛暗飞声，散入春风满洛城。",
+        "type": "poem",
+        "from": "春夜洛城闻笛",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0b4830a7-d1d2-418e-bb48-b31cf9478044",
+        "sentence": "一片春愁待酒浇。江上舟摇，楼上帘招。",
+        "type": "poem",
+        "from": "一剪梅·舟过吴江",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "caef97e4-f059-4b2e-86c7-1e404ac6a317",
+        "sentence": "不畏浮云遮望眼，只缘身在最高层。",
+        "type": "poem",
+        "from": "登飞来峰",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "44865ccd-84c3-4afb-94b6-dc808444a958",
+        "sentence": "恨君不似江楼月，南北东西，南北东西，只有相随无别离。",
+        "type": "poem",
+        "from": "采桑子·恨君不似江楼月",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "aae8c392-4651-4553-a9d2-6592802e52f1",
+        "sentence": "我寄愁心与明月，随风直到夜郎西。",
+        "type": "poem",
+        "from": "闻王昌龄左迁龙标遥有此寄",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "7713c766-e2fc-4631-8198-119db5fefa9c",
+        "sentence": "黄河远上白云间，一片孤城万仞山。",
+        "type": "poem",
+        "from": "凉州词二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2523444b-5b5f-4bc8-bbf3-8fc1c10069a2",
+        "sentence": "不患无位，患所以立。不患莫己知，求为可知也。",
+        "type": "poem",
+        "from": "论语·里仁篇",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "c03d9d6b-b716-4671-8af3-27a653f41341",
+        "sentence": "似花还似非花，也无人惜从教坠。",
+        "type": "poem",
+        "from": "水龙吟·次韵章质夫杨花词",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "6241fd16-6156-4551-9a9e-802a2b33d960",
+        "sentence": "不识庐山真面目，只缘身在此山中。",
+        "type": "poem",
+        "from": "题西林壁",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ef8a6faf-4b03-49c0-a7c9-a0a9b505681b",
+        "sentence": "停车坐爱枫林晚，霜叶红于二月花。",
+        "type": "poem",
+        "from": "山行",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "978ff7ef-4025-4604-b179-1b0f06fbe56f",
+        "sentence": "春城无处不飞花，寒食东风御柳斜。",
+        "type": "poem",
+        "from": "寒食 / 寒食日即事",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "461349f3-a78c-44ba-9c1c-6f1642016f12",
+        "sentence": "乱山残雪夜，孤烛异乡人。",
+        "type": "poem",
+        "from": "除夜 / 巴山道中除夜书怀 / 除夜有怀",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "3fe7b9b8-4c64-4bed-8802-b887bf300ffe",
+        "sentence": "合抱之木，生于毫末；九层之台，起于累土；千里之行，始于足下。",
+        "type": "poem",
+        "from": "老子·德经·第六十四章",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "08d62611-bbc4-4f15-b07e-23195c8cfd2a",
+        "sentence": "生当作人杰，死亦为鬼雄。",
+        "type": "poem",
+        "from": "夏日绝句",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "7f674762-aa5c-4479-8e3f-3610fc2f3ee9",
+        "sentence": "青枫江上秋帆远，白帝城边古木疏。",
+        "type": "poem",
+        "from": "送李少府贬峡中王少府贬长沙",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "98d71775-31af-4bd2-ae8f-0d9ed508f109",
+        "sentence": "何须浅碧深红色，自是花中第一流。",
+        "type": "poem",
+        "from": "鹧鸪天·桂花",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "30c45d96-8d3e-417c-8dab-eb481c91b52d",
+        "sentence": "爆竹声中一岁除，春风送暖入屠苏。",
+        "type": "poem",
+        "from": "元日",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6ff635e2-70a9-48fc-9694-4f936019ff6f",
+        "sentence": "云母屏风烛影深，长河渐落晓星沉。",
+        "type": "poem",
+        "from": "嫦娥",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b19e7ffa-ed9a-431f-9d6b-426b7b7e1675",
+        "sentence": "巧笑倩兮，美目盼兮，素以为绚兮。",
+        "type": "poem",
+        "from": "论语·八佾篇",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "44f25902-d983-487b-82b2-44b28372e026",
+        "sentence": "漠漠水田飞白鹭，阴阴夏木啭黄鹂。",
+        "type": "poem",
+        "from": "积雨辋川庄作 / 秋归辋川庄作",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "427fab29-dbb4-4b67-a199-5520810b8204",
+        "sentence": "千金纵买相如赋，脉脉此情谁诉。",
+        "type": "poem",
+        "from": "摸鱼儿·更能消几番风雨",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "a9e1ecb6-d37b-4bdd-9111-78afe8c3bdde",
+        "sentence": "一寸相思千万绪，人间没个安排处。",
+        "type": "poem",
+        "from": "蝶恋花·春暮",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b62e1452-8625-49dc-b1e4-d4263a771e01",
+        "sentence": "胜日寻芳泗水滨，无边光景一时新。",
+        "type": "poem",
+        "from": "春日",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e5e8e9f2-e6ff-46d4-9540-98df5069566e",
+        "sentence": "清风明月无人管，并作南楼一味凉。",
+        "type": "poem",
+        "from": "鄂州南楼书事",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "193a02bc-e2c8-43c2-94f7-1da89def6d5d",
+        "sentence": "昔我往矣，杨柳依依。",
+        "type": "poem",
+        "from": "采薇",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "1ae7dcad-c80c-4977-8322-b5bab5a65a22",
+        "sentence": "有三秋桂子，十里荷花。",
+        "type": "poem",
+        "from": "望海潮·东南形胜",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "27ca7c7d-2eed-48ed-ab03-b9dce4833441",
+        "sentence": "数人世相逢，百年欢笑，能得几回又。",
+        "type": "poem",
+        "from": "摸鱼儿·记年时人人何处",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "8d4e1309-bdb8-4d44-b5b4-be3e7877c322",
+        "sentence": "红泪偷垂，满眼春风百事非。",
+        "type": "poem",
+        "from": "采桑子·当时错",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "6461193a-ff59-4a5e-8417-fb0ae646c3cc",
+        "sentence": "相看两不厌，只有敬亭山。",
+        "type": "poem",
+        "from": "独坐敬亭山",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "63ed4c6b-d78f-448d-a860-36d675a463c5",
+        "sentence": "汴水流，泗水流，流到瓜州古渡头。吴山点点愁。",
+        "type": "poem",
+        "from": "长相思·汴水流",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "2251d1e0-6d28-4a35-8291-5218004123b0",
+        "sentence": "垂死病中惊坐起，暗风吹雨入寒窗。",
+        "type": "poem",
+        "from": "闻乐天授江州司马",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "933245fa-bf7f-4ca2-9785-37e6eec1235c",
+        "sentence": "若言琴上有琴声，放在匣中何不鸣？",
+        "type": "poem",
+        "from": "琴诗",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "022b8a38-bd1d-4211-975b-bdaf5d75f160",
+        "sentence": "恰同学少年，风华正茂；书生意气，挥斥方遒。",
+        "type": "poem",
+        "from": "沁园春·长沙",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "b636a5e6-09c8-4bf7-b380-09e5e4741df9",
+        "sentence": "唯有门前镜湖水，春风不改旧时波。",
+        "type": "poem",
+        "from": "回乡偶书二首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "305d6244-4159-438e-a7e1-fefbc850cc76",
+        "sentence": "风淅淅，雨纤纤。难怪春愁细细添。",
+        "type": "poem",
+        "from": "赤枣子·风淅淅",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c58c11a9-99ab-4d12-974e-91b2aa1fff7f",
+        "sentence": "荷叶罗裙一色裁，芙蓉向脸两边开。",
+        "type": "poem",
+        "from": "采莲曲",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a99aa7c4-71f8-49af-b664-3c3b460cb365",
+        "sentence": "路曼曼其修远兮，吾将上下而求索。",
+        "type": "poem",
+        "from": "离骚",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "afcc1b89-367f-4239-a1ed-ab47d016d77c",
+        "sentence": "相思一夜梅花发，忽到窗前疑是君。",
+        "type": "poem",
+        "from": "有所思",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "95967cd9-d682-4fcd-8c1c-7eb9bdd352da",
+        "sentence": "荷叶生时春恨生，荷叶枯时秋恨成。",
+        "type": "poem",
+        "from": "暮秋独游曲江",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1150c7bd-bf69-48be-b3dc-fbd928506ac0",
+        "sentence": "见贤思齐焉，见不贤而内自省也。",
+        "type": "poem",
+        "from": "论语·里仁篇",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "4e258309-cd8a-4f84-8bfb-da222444fab8",
+        "sentence": "弱水三千，我只取一瓢饮。",
+        "type": "poem",
+        "from": "红楼梦·第九十一回",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "f271d45b-a830-4b73-85ad-a88c85793549",
+        "sentence": "青青园中葵，朝露待日晞。",
+        "type": "poem",
+        "from": "长歌行",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "1fd8bb1c-dfd2-4798-af59-a47a046d7947",
+        "sentence": "楼船夜雪瓜洲渡，铁马秋风大散关。",
+        "type": "poem",
+        "from": "书愤五首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1fee22cf-2e38-4583-b297-154b2ff71dc2",
+        "sentence": "一壶酒，一竿身，快活如侬有几人。",
+        "type": "poem",
+        "from": "渔父·浪花有意千里雪",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "15b368a9-833a-4de6-9f28-0a29cf13a735",
+        "sentence": "质胜文则野，文胜质则史，文质彬彬，然后君子。",
+        "type": "poem",
+        "from": "论语·雍也篇",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "da76f842-1ad0-4ed4-b241-df08b938e657",
+        "sentence": "皑如山上雪，皎若云间月。",
+        "type": "poem",
+        "from": "白头吟",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "29446752-7d49-45c4-9364-ca66683a26f0",
+        "sentence": "相见争如不见，多情何似无情。",
+        "type": "poem",
+        "from": "西江月·宝髻松松挽就",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "3392b80a-9f46-442b-b272-4ef2c2f4e068",
+        "sentence": "老来情味减，对别酒、怯流年。",
+        "type": "poem",
+        "from": "木兰花慢·滁州送范倅",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "3dd8026c-eabb-4bc9-a37d-bf7e8d15a106",
+        "sentence": "今宵酒醒何处？杨柳岸，晓风残月。",
+        "type": "poem",
+        "from": "雨霖铃·寒蝉凄切",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "945c72b9-e901-4c8e-8ed1-f940f39f35ff",
+        "sentence": "迢迢牵牛星，皎皎河汉女。",
+        "type": "poem",
+        "from": "迢迢牵牛星",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "be302e18-2e2b-43e3-8def-ba55ff474d9f",
+        "sentence": "依旧，依旧，人与绿杨俱瘦。",
+        "type": "poem",
+        "from": "如梦令·春景",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "52d68c62-21fe-49e0-8ade-aa8c94afad98",
+        "sentence": "千里莺啼绿映红，水村山郭酒旗风。",
+        "type": "poem",
+        "from": "江南春",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "987e4f17-107c-424f-92f4-35e9a0e9ff4f",
+        "sentence": "相见争如不见，多情何似无情。",
+        "type": "poem",
+        "from": "西江月·宝髻松松挽就",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "ef36a006-bbf0-47aa-af30-29ee2d2d71f3",
+        "sentence": "感时花溅泪，恨别鸟惊心。",
+        "type": "poem",
+        "from": "春望",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "664ee036-008d-48c3-90a6-9580fb06e2cd",
+        "sentence": "春未绿，鬓先丝。人间别久不成悲。",
+        "type": "poem",
+        "from": "鹧鸪天·元夕有所梦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d83c1c9b-96a1-4435-b136-4577b4c329f1",
+        "sentence": "丈夫非无泪，不洒离别间。",
+        "type": "poem",
+        "from": "别离",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "46a611c9-328f-470d-9b53-c7e55581877c",
+        "sentence": "未觉池塘春草梦，阶前梧叶已秋声。",
+        "type": "poem",
+        "from": "偶成",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "34602d5c-dd66-4829-8cbd-0590357d52b0",
+        "sentence": "殷勤昨夜三更雨，又得浮生一日凉。",
+        "type": "poem",
+        "from": "鹧鸪天·林断山明竹隐墙",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "be3f40a3-00c4-4224-b50c-9ec922bbab16",
+        "sentence": "千古兴亡多少事？悠悠。不尽长江滚滚流。",
+        "type": "poem",
+        "from": "南乡子·登京口北固亭有怀",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "cea3f64a-439a-459f-b0c2-e2cf09d63641",
+        "sentence": "惟将终夜常开眼，报答平生未展眉。",
+        "type": "poem",
+        "from": "遣悲怀三首·其三",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e0e26781-89dc-4f51-a669-0569569368bb",
+        "sentence": "草木也知愁，韶华竟白头。",
+        "type": "poem",
+        "from": "唐多令·柳絮",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "9e48a53f-a9a0-4fa8-bf82-9d7a22be0dbd",
+        "sentence": "银烛秋光冷画屏，轻罗小扇扑流萤。",
+        "type": "poem",
+        "from": "秋夕",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "92ebdd54-e00a-4321-91db-eac8795e3bbe",
+        "sentence": "人生得意须尽欢，莫使金樽空对月。",
+        "type": "poem",
+        "from": "将进酒",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ee632e88-d184-4849-be55-528800ca56a8",
+        "sentence": "众口铄金，积毁销骨。",
+        "type": "poem",
+        "from": "史记·张仪列传",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "444d3c5f-3c96-44d2-97c3-3e178906646d",
+        "sentence": "美人自古如名将，不许人间见白头。",
+        "type": "poem",
+        "from": "随园诗话·卷四",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c897f067-90dd-4b65-8351-b2c374fbf2da",
+        "sentence": "衰兰送客咸阳道，天若有情天亦老。",
+        "type": "poem",
+        "from": "金铜仙人辞汉歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "5d9655d5-91a8-441c-bea3-870f534aa122",
+        "sentence": "少小离家老大回，乡音无改鬓毛衰。",
+        "type": "poem",
+        "from": "回乡偶书二首·其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0eecd95c-02da-48e2-8ba8-eae419dc7115",
+        "sentence": "何处望神州？满眼风光北固楼。",
+        "type": "poem",
+        "from": "南乡子·登京口北固亭有怀",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "ba85f7c9-5db9-4fa9-b0c1-9d6795566700",
+        "sentence": "红颜未老恩先断，斜倚薰笼坐到明。",
+        "type": "poem",
+        "from": "后宫词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "dfa51043-79eb-459a-b971-3ac7d91d7c0d",
+        "sentence": "李白如今已仙去，月在青天几圆缺？",
+        "type": "poem",
+        "from": "把酒对月歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f17a9776-9bcd-43b5-8a0e-09d2f3faaa62",
+        "sentence": "清明时节雨纷纷，路上行人欲断魂。",
+        "type": "poem",
+        "from": "清明",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0b5b34c5-9d87-4479-be3c-360153509560",
+        "sentence": "臣心一片磁针石，不指南方不肯休。",
+        "type": "poem",
+        "from": "扬子江",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "908a4778-0d3e-4c0e-9aa6-93b859fd968a",
+        "sentence": "燕子来时新社，梨花落后清明。",
+        "type": "poem",
+        "from": "破阵子·春景",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "48951ba2-2fda-4b2a-8d14-c72d2e5bd64d",
+        "sentence": "青山相待，白云相爱，梦不到紫罗袍共黄金带。",
+        "type": "poem",
+        "from": "山坡羊·道情",
+        "created_at": 1723797909,
+        "length": 21
+    },
+    {
+        "uuid": "6ebac85c-9d99-47d5-9841-0b35a5766652",
+        "sentence": "但使龙城飞将在，不教胡马度阴山。",
+        "type": "poem",
+        "from": "出塞二首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d293bf2a-c571-4858-a978-509daebf3081",
+        "sentence": "一别如斯，落尽梨花月又西。",
+        "type": "poem",
+        "from": "采桑子·当时错",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "c9c4bce3-1dc2-4ab2-b39c-dd9e1a93f306",
+        "sentence": "晚日寒鸦一片愁。柳塘新绿却温柔。",
+        "type": "poem",
+        "from": "鹧鸪天·晚日寒鸦一片愁",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e96c6835-736d-4a29-ab64-b80615132a75",
+        "sentence": "山随平野尽，江入大荒流。",
+        "type": "poem",
+        "from": "渡荆门送别",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e84b6680-e5c4-4a24-a1b1-7e37787497d3",
+        "sentence": "卧看满天云不动，不知云与我俱东。",
+        "type": "poem",
+        "from": "襄邑道中",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "09e5f70d-0a0b-4065-adea-90a0cf2e2db3",
+        "sentence": "烟笼寒水月笼沙，夜泊秦淮近酒家。",
+        "type": "poem",
+        "from": "泊秦淮",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "399669c3-16bc-46cb-8497-7563e5d10493",
+        "sentence": "一叫一回肠一断，三春三月忆三巴。",
+        "type": "poem",
+        "from": "宣城见杜鹃花 / 子规",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c02015c1-e125-4573-a0b9-351b4600db9a",
+        "sentence": "吾十有五而志于学，三十而立，四十而不惑，五十而知天命，六十而耳顺，七十而从心所欲，不逾矩。",
+        "type": "poem",
+        "from": "论语·为政篇",
+        "created_at": 1723797909,
+        "length": 45
+    },
+    {
+        "uuid": "f4238312-9cc7-49c8-a4b8-bfb1c8d612ae",
+        "sentence": "绿树阴浓夏日长，楼台倒影入池塘。",
+        "type": "poem",
+        "from": "山亭夏日",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0e836fba-663f-4ddf-ba2d-3d4e5dc63a16",
+        "sentence": "梅花雪，梨花月，总相思。",
+        "type": "poem",
+        "from": "相见欢·年年负却花期",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "e2926ef0-8b2f-40ff-8069-009dc349521e",
+        "sentence": "零落成泥碾作尘，只有香如故。",
+        "type": "poem",
+        "from": "卜算子·咏梅",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "4282776f-7e5e-427d-9308-c8f9c2afdea9",
+        "sentence": "天将降大任于是人也，必先苦其心志，劳其筋骨，饿其体肤，空乏其身，行拂乱其所为。",
+        "type": "poem",
+        "from": "孟子·告子章句下·第十五节",
+        "created_at": 1723797909,
+        "length": 39
+    },
+    {
+        "uuid": "9d8c179d-f172-4a4d-8557-b0d555b6aefe",
+        "sentence": "兰生幽谷， 不为莫服而不芳。舟在江海，不为莫乘而不浮。君子行义，不为莫知而止休。",
+        "type": "poem",
+        "from": "淮南子·说山训",
+        "created_at": 1723797909,
+        "length": 40
+    },
+    {
+        "uuid": "92baf456-2023-4078-a790-9d11a83a73bd",
+        "sentence": "遇沉沉不语之士，且莫输心；见悻悻自好之人，应须防口。",
+        "type": "poem",
+        "from": "菜根谭·概论",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "6727192c-f770-406a-aa9a-fed9adbe928e",
+        "sentence": "浮云游子意，落日故人情。",
+        "type": "poem",
+        "from": "送友人",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "95c26e7d-7b50-4e65-a7ff-d5d3872736fb",
+        "sentence": "黄鹤一去不复返，白云千载空悠悠。",
+        "type": "poem",
+        "from": "黄鹤楼 / 登黄鹤楼",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "35801492-3440-4fcb-bcce-8d6675885fc4",
+        "sentence": "北国风光，千里冰封，万里雪飘。",
+        "type": "poem",
+        "from": "沁园春·雪",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "2cf371c2-c33d-4a22-a4c9-b20db9c72e86",
+        "sentence": "梧桐叶上三更雨，叶叶声声是别离。",
+        "type": "poem",
+        "from": "鹧鸪天·一点残红欲尽时",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "35d67a6a-3abf-409e-b200-c78c9195855f",
+        "sentence": "思君如流水，何有穷已时。",
+        "type": "poem",
+        "from": "室思",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "339b22c5-5002-41b2-a41c-7851c7406b83",
+        "sentence": "居高声自远，非是藉秋风。",
+        "type": "poem",
+        "from": "蝉",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "b3032823-cf25-48dd-93cc-21fee1cf1366",
+        "sentence": "儿童散学归来早，忙趁东风放纸鸢。",
+        "type": "poem",
+        "from": "村居",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "da00734c-9879-4830-a7d1-fd8448fd747b",
+        "sentence": "北方有佳人，绝世而独立。",
+        "type": "poem",
+        "from": "李延年歌",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "c7a94693-a236-40dc-a33b-4b27631a309b",
+        "sentence": "寒夜客来茶当酒，竹炉汤沸火初红。",
+        "type": "poem",
+        "from": "寒夜",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "945b8df2-78c7-46fd-b81c-63fb93084355",
+        "sentence": "看朱成碧思纷纷，憔悴支离为忆君。",
+        "type": "poem",
+        "from": "如意娘",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1f23679c-74e2-45a5-b186-f5de62d74c27",
+        "sentence": "远上寒山石径斜，白云深处有人家。",
+        "type": "poem",
+        "from": "山行",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "608f5191-2abb-43bd-b7e6-b852fc452129",
+        "sentence": "春色满园关不住，一枝红杏出墙来。",
+        "type": "poem",
+        "from": "游园不值",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "268e9508-5267-405a-ba6c-4667d62c2ba7",
+        "sentence": "当君怀归日，是妾断肠时。",
+        "type": "poem",
+        "from": "春思",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "82e2849c-e719-4702-9ba5-4ade24744eb9",
+        "sentence": "千年后，锦城相吊，遇草堂翁。",
+        "type": "poem",
+        "from": "八声甘州·读诸葛武侯传",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "6a1fc92b-621f-4446-94c3-088054ce67d9",
+        "sentence": "路漫漫其修远兮，吾将上下而求索。",
+        "type": "poem",
+        "from": "离骚",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "da54e400-7d92-48e3-9138-5826bb1772e3",
+        "sentence": "仁不行商、义不守财；情不立威，善不居官；慈不掌兵，柔不监国。",
+        "type": "poem",
+        "from": "增广贤文",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "a9100a6b-070f-4c97-89e7-e08b35a30e59",
+        "sentence": "星垂平野阔，月涌大江流。",
+        "type": "poem",
+        "from": "旅夜书怀",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "8b950b40-16b8-4333-a7a9-f300bfce1b65",
+        "sentence": "离离原上草，一岁一枯荣。",
+        "type": "poem",
+        "from": "草",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "38a2259e-3872-4fb0-890e-43f6d1873012",
+        "sentence": "故人西辞黄鹤楼，烟花三月下扬州。",
+        "type": "poem",
+        "from": "黄鹤楼送孟浩然之广陵",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "43e87a4f-5278-4c21-8e52-7f5c320fcd79",
+        "sentence": "相思似海深，旧事如天远。",
+        "type": "poem",
+        "from": "卜算子·答施",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "c4bd1511-b430-4944-ac4c-5fd018b0fc7c",
+        "sentence": "勤学如奋起之苗，不见其增，日有所长；辍学如磨刀之石，不见其损，日有所亏。",
+        "type": "poem",
+        "from": "陶渊明",
+        "created_at": 1723797909,
+        "length": 36
+    },
+    {
+        "uuid": "4ddd3b43-9fd0-49a8-9cce-b3125d3b9823",
+        "sentence": "行到水穷处，坐看云起时。",
+        "type": "poem",
+        "from": "终南别业",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "31d85b9a-52e5-4234-bff5-4253f475de8d",
+        "sentence": "无奈被些名利缚，无奈被些情担阁，可惜风流总闲却。",
+        "type": "poem",
+        "from": "千秋岁引·秋景",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "1a27873a-6ebd-4ce5-9a37-030a3627dc2b",
+        "sentence": "生当复来归，死当长相思。",
+        "type": "poem",
+        "from": "留别妻",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "18999879-5caa-4848-8b91-30fe8c21b770",
+        "sentence": "愿我如星君如月，夜夜流光相皎洁。",
+        "type": "poem",
+        "from": "车遥遥篇",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d611ec6b-7c16-4569-a121-450a5adab263",
+        "sentence": "山有木兮木有枝，心悦君兮君不知。",
+        "type": "poem",
+        "from": "越人歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "de873060-a043-44ec-987d-b5d8e5797558",
+        "sentence": "回首向来萧瑟处，归去， 也无风雨也无晴。",
+        "type": "poem",
+        "from": "定风波",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "5f6cb169-f90f-4e7e-b2ce-b3b0527eab30",
+        "sentence": "未觉池塘春草梦，阶前梧叶已秋声。",
+        "type": "poem",
+        "from": "偶成",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "96dfce4b-7dcc-47d0-befd-9103c4b52796",
+        "sentence": "急雨收残暑，梧桐一叶惊。",
+        "type": "poem",
+        "from": "西游记",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "1aed4550-475c-4556-b403-0d0eed7f8edb",
+        "sentence": "兼山艮，君子以思不出其位。",
+        "type": "poem",
+        "from": "论语·宪问",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "95378418-3944-4865-b8af-8541fce3ad30",
+        "sentence": "多谢梅花，伴我微吟。",
+        "type": "poem",
+        "from": "高阳台·除夜",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "b3997ff3-a82e-464d-a6f9-285192c42a52",
+        "sentence": "谁一旦凝视过美本身 / 就已经把自己委身给了死亡。",
+        "type": "poem",
+        "from": "Tristan",
+        "created_at": 1723797909,
+        "length": 25
+    },
+    {
+        "uuid": "2213e0fc-f1d6-4c7e-b52d-ae02727a6928",
+        "sentence": "什么是玫瑰？为了被斩首而生长的头颅。",
+        "type": "poem",
+        "from": "阿多尼斯诗集",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "b0d78bce-9fcd-44aa-b7d9-c1d6e7a16ab7",
+        "sentence": "什么是尘土？从大地之肺发出的一声叹息。",
+        "type": "poem",
+        "from": "阿多尼斯诗集",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "59e5467a-9ee8-4ea0-aa2b-c7e1c2ea57cc",
+        "sentence": "什么是焦虑？褶子和皱纹，在神经的丝绸上。",
+        "type": "poem",
+        "from": "阿多尼斯诗集",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "3246b0e3-8a80-4ecf-854a-c65be9753504",
+        "sentence": "什么是时光？我们穿上的衣服，却再也脱不下来。",
+        "type": "poem",
+        "from": "阿多尼斯诗集",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "93107ba3-c649-4d3b-a317-7662ea028c7f",
+        "sentence": "欲买桂花同载酒，终不似，少年游。",
+        "type": "poem",
+        "from": "唐多令·芦叶满汀洲",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "10291e27-ae2f-4a3d-90ec-2621374b62d8",
+        "sentence": "但行好事，莫问前程。",
+        "type": "poem",
+        "from": "增广贤文",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "96f38c24-a261-416d-a5ad-4c07ee81ba35",
+        "sentence": "人生如逆旅，我亦是行人。",
+        "type": "poem",
+        "from": "临江仙·送钱穆父",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "8fa0cde8-f506-4c11-a507-184a09333b75",
+        "sentence": "海内存知己，天涯若比邻。",
+        "type": "poem",
+        "from": "送杜少府之任蜀州",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "30598b48-9c89-4f1b-ba94-f800cc324613",
+        "sentence": "伤心桥下春波绿，曾是惊鸿照影来。",
+        "type": "poem",
+        "from": "《沈园二首》(其一)",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fce87630-5bc8-4995-af69-8deb3e31d3e3",
+        "sentence": "最是人间留不住，朱颜辞镜花辞树。",
+        "type": "poem",
+        "from": "蝶恋花·阅尽天涯离别苦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "7d6e10fe-5ff0-4e1e-9093-f5a8d0489e4e",
+        "sentence": "明年此日青云去，却笑人间举子忙。",
+        "type": "poem",
+        "from": "鹧鸪天·送廓之秋试",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "0811f002-b569-4eee-8113-218bf86d3a28",
+        "sentence": "沾衣欲湿杏花雨，吹面不寒杨柳风。",
+        "type": "poem",
+        "from": "绝句·古木阴中系短篷",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "8aa067f1-8b5c-4afd-922c-2b33be933996",
+        "sentence": "君埋泉下泥销骨，我寄人间雪满头。",
+        "type": "poem",
+        "from": "梦微之",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6fb0dde4-7f9f-44fb-aead-0a1ff412f1f2",
+        "sentence": "不愿勾起相思，不敢出门看月；偏偏月进窗来，害我相思一夜。",
+        "type": "poem",
+        "from": "也是微云",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "e113d2ed-e704-4893-b775-d622d5e98766",
+        "sentence": "不要说我们一无所有，我们要做天下的主人！",
+        "type": "poem",
+        "from": "国际歌",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "f9a72587-64a5-4c5a-8304-e35079d62b5c",
+        "sentence": "如何肯到清秋日，已带斜阳又带蝉。",
+        "type": "poem",
+        "from": "柳",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6cc3d75a-8f02-4df8-95ef-e3e80fd2e956",
+        "sentence": "吾道本无我，未曾嫌世人。如今到尘世，弥觉此心真。",
+        "type": "poem",
+        "from": "寓言",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "74b74d2e-063b-417b-a98c-2ab2eeab3ea9",
+        "sentence": "老夫聊发少年狂，左牵黄，右擎苍。",
+        "type": "poem",
+        "from": "江城子·密州出猎",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f0b06748-e576-4166-a40f-a9dcf1c3ce26",
+        "sentence": "同是天涯沦落人，相逢何必曾相识。",
+        "type": "poem",
+        "from": "琵琶行",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fee79e69-14bf-4144-8c60-97d3f07dfa9f",
+        "sentence": "早知如此绊人心，何如当初莫相识。",
+        "type": "poem",
+        "from": "秋风词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f5c1a929-7b32-45b0-9726-1152452b82ae",
+        "sentence": "We can bring to birth a new world from the ashes of the old.",
+        "type": "poem",
+        "from": "Solidarity Forever",
+        "created_at": 1723797909,
+        "length": 60
+    },
+    {
+        "uuid": "3a939f6a-056e-4669-bd2d-e96efe0aa85e",
+        "sentence": "磨盘战地人犹识，磷火常同日色鲜。",
+        "type": "poem",
+        "from": "读残明漫记四首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f4bc959f-8f67-46ae-8dd6-552d83db5d4c",
+        "sentence": "总是以为我们会长久，可能因为我们会长久，然后这样我们就长久。",
+        "type": "poem",
+        "from": "三行情书",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "276659e6-00e6-4d5f-a54f-e37c0fec53e7",
+        "sentence": "莫等闲，白了少年头，空悲切。",
+        "type": "poem",
+        "from": "满江红",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "93beca35-89f7-4578-b144-0dbf3e38f021",
+        "sentence": "一别之后，两地相思，只道是三四月，又谁知五六年。",
+        "type": "poem",
+        "from": "怨郎诗",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "7666f4ac-a80c-4b11-893a-adcaf46c4161",
+        "sentence": "黑白谁能用入玄，千回生死体方圆。",
+        "type": "poem",
+        "from": "咏棋子赠弈僧",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9feec71b-9c67-46e4-a268-58959d2e3d5b",
+        "sentence": "春有百花秋有月，夏有凉风冬有雪。",
+        "type": "poem",
+        "from": "颂古五十五首其一",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "3e175ebd-b746-4d95-8612-f8b977d6646c",
+        "sentence": "钱塘依旧，潮生潮落。",
+        "type": "poem",
+        "from": "传言玉女·钱塘元夕",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "b66982df-4c93-45fc-80e1-f11c9340605d",
+        "sentence": "山川同一色，浩若涉大荒。",
+        "type": "poem",
+        "from": "牛口见月",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "3b5d77ed-91f7-4cf8-82d5-0fa56ae2a9e0",
+        "sentence": "灯把黑夜，烫了一个洞。",
+        "type": "poem",
+        "from": "灯",
+        "created_at": 1723797909,
+        "length": 11
+    },
+    {
+        "uuid": "22c2a92f-bfa1-4076-afa0-1ce69c644f98",
+        "sentence": "花，不知道自己就是春天。",
+        "type": "poem",
+        "from": "春天",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "517c6620-ddd1-470f-a080-875d50acb526",
+        "sentence": "听风雪喧嚷，看流星在飞翔； 我的心向我呼唤：去动荡的远方。",
+        "type": "poem",
+        "from": "歌唱动荡的青春",
+        "created_at": 1723797909,
+        "length": 29
+    },
+    {
+        "uuid": "b7557123-333e-44dd-8ebc-3d59a54552df",
+        "sentence": "今日欢呼孙大圣，只缘妖雾又重来。",
+        "type": "poem",
+        "from": "七律·和郭沫若同志",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f233f532-1316-4b40-8bfa-8ab31d9dd63f",
+        "sentence": "自信人生二百年，会当水击三千里。",
+        "type": "poem",
+        "from": "残句",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fb40cbd0-164d-4527-8780-25d1f36ac9fe",
+        "sentence": "鹰击长空，鱼翔浅底，万类霜天竞自由。怅寥廓，问苍茫大地，谁主沉浮？",
+        "type": "poem",
+        "from": "沁园春·长沙",
+        "created_at": 1723797909,
+        "length": 33
+    },
+    {
+        "uuid": "5341eb70-41a3-4f26-a808-243e107db5f6",
+        "sentence": "曾记否，到中流击水，浪遏飞舟？",
+        "type": "poem",
+        "from": "沁园春·长沙",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "8c0e26eb-3006-43d6-97c9-8bded30ce53e",
+        "sentence": "雄关漫道真如铁，而今迈步从头越。",
+        "type": "poem",
+        "from": "忆秦娥·娄山关",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "2276b546-2ba3-4642-b1b9-3a4dc6a21055",
+        "sentence": "江山如此多娇，引无数英雄竞折腰。",
+        "type": "poem",
+        "from": "沁园春·雪",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d28bd680-82ff-4893-b40c-6e504b1e7fdd",
+        "sentence": "俱往矣，数风流人物，还看今朝。",
+        "type": "poem",
+        "from": "沁园春·雪",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "679a3edb-f880-4c27-aac9-743b29ebf9fd",
+        "sentence": "天若有情天亦老，人间正道是沧桑。",
+        "type": "poem",
+        "from": "七律·人民解放军占领南京",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ac80374b-d16e-4eae-9629-980e923a8a5a",
+        "sentence": "寂寞嫦娥舒广袖，万里长空且为忠魂舞。",
+        "type": "poem",
+        "from": "蝶恋花·答李淑一",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "15c9f036-3ff9-49f9-81b5-f050572ccbf6",
+        "sentence": "为有牺牲多壮志，敢教日月换新天。",
+        "type": "poem",
+        "from": "七律·到韶山",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "680bfd82-4215-4cb3-afbd-717a26eebd20",
+        "sentence": "当年忠贞为国酬，何曾怕断头？如今天下红遍，江山靠谁守？业未竟，身躯倦，鬓已秋；你我之辈，忍将夙愿，付与东流？",
+        "type": "poem",
+        "from": "诉衷情·赠周总理",
+        "created_at": 1723797909,
+        "length": 54
+    },
+    {
+        "uuid": "78973e3e-0cc9-4174-9669-d07f580f52df",
+        "sentence": "城南小陌又逢春，只见梅花不见人。",
+        "type": "poem",
+        "from": "十二月二日夜梦游沈氏园亭",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "fee8ab36-ae99-4ea4-80fe-59293ce3adba",
+        "sentence": "雁子南飞时，故人忆往事。",
+        "type": "poem",
+        "from": "醉柳引·故人安在兮",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "a9af6293-0a28-430d-ae6d-8436c2db0e5d",
+        "sentence": "古有一言腰相印，谁教他、满箧婴鳞疏。",
+        "type": "poem",
+        "from": "贺新郎·宣引东华去",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "c5093154-78a2-4d96-b94e-7e2db03f2091",
+        "sentence": "武侯祠堂常邻近，一体君臣祭祀同。",
+        "type": "poem",
+        "from": "咏怀古迹五首·其四",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "949ed067-64ea-4359-b4e3-f06827b106cd",
+        "sentence": "天生我材必有用，千金散尽还复来。",
+        "type": "poem",
+        "from": "将进酒",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9a65b553-de24-4dbf-9d12-3e9d0e15776c",
+        "sentence": "窗外日光弹指过，席前花影坐前移。",
+        "type": "poem",
+        "from": "水浒传·第二回",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "6d272a2e-346e-418e-9480-85fc570d23e5",
+        "sentence": "回眸一笑百媚生，六宫粉黛无颜色。",
+        "type": "poem",
+        "from": "长恨歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b28d966a-d675-46ef-b27d-8ec6d77ee700",
+        "sentence": "若要断酒法，醒眼看醉人。",
+        "type": "poem",
+        "from": "沪谚",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "70e5f562-b87b-47fc-9800-f6a13c072a43",
+        "sentence": "白苎新袍入嫩凉。春蚕食叶响回廊，禹门已准桃花浪，月殿先收桂子香。鹏北海，凤朝阳。又携书剑路茫茫。明年此日青云去，却笑人间举子忙。",
+        "type": "poem",
+        "from": "鹧鸪天·送廓之秋试",
+        "created_at": 1723797909,
+        "length": 64
+    },
+    {
+        "uuid": "ddcb4e4c-a4c4-4274-8d87-bdb7f2aced8c",
+        "sentence": "曾经沧海难为水，除却巫山不是云。取次花丛懒回顾，半缘修道半缘君。",
+        "type": "poem",
+        "from": "离思五首·其四",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "fd4f18e2-0e7b-4d23-92ad-8bbb8810c61e",
+        "sentence": "长月黄昏后，伫立露沾身；莫问我为谁，我自待伊人。",
+        "type": "poem",
+        "from": "万叶集",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "1e7b2b2c-9280-48a2-bd20-5b1e1744df00",
+        "sentence": "井底点灯深烛伊，共郎长行莫围棋。",
+        "type": "poem",
+        "from": "南歌子词二首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d65af3fc-6773-4ea0-b26f-18a18a593524",
+        "sentence": "玲珑骰子安红豆，入骨相思知不知。",
+        "type": "poem",
+        "from": "南歌子词二首",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "9e931d07-35a3-41f9-8338-d69da8090a38",
+        "sentence": "灭六国者，非秦也，六国也。",
+        "type": "poem",
+        "from": "阿房宫赋",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "16ddcacd-f5ed-4a98-99f1-faa79cb46840",
+        "sentence": "倚南窗以寄傲，审容膝之易安。园日涉以成趣，门虽设而常关。",
+        "type": "poem",
+        "from": "归去来兮辞",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "adce910e-4d3b-4b7e-82d2-8bad71dc8fbe",
+        "sentence": "读万卷书，行万里路。",
+        "type": "poem",
+        "from": "画禅室随笔——卷二",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "67b999ed-370a-4ce2-a1f4-fa43f3b7167c",
+        "sentence": "在可疑的月亮里住着梦幻，不可企及者，失去了的时间，可能之物或不可能之物，两者是同一件事。",
+        "type": "poem",
+        "from": "月亮",
+        "created_at": 1723797909,
+        "length": 44
+    },
+    {
+        "uuid": "87c357c6-1962-432c-ae18-018680181e8e",
+        "sentence": "只身千里客，孤枕一灯秋。",
+        "type": "poem",
+        "from": "陆游",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "7df775ff-63c7-471c-8759-899bdc44a703",
+        "sentence": "为君沉醉又何妨，只怕酒醒时候断人肠。",
+        "type": "poem",
+        "from": "虞美人",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "2ba7215f-4f06-4db9-8037-e948545c408f",
+        "sentence": "举世皆浊我独清，众人皆醉我独醒。",
+        "type": "poem",
+        "from": "楚辞·渔父",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "1b929e57-bca7-48d9-8f89-1e14795853e2",
+        "sentence": "春赏百花秋望月，夏沐凉风冬听雪。",
+        "type": "poem",
+        "from": "《无门关》第十九则",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4be1d3c3-b8c1-479b-8750-85991ee02ecc",
+        "sentence": "人生天地间，忽如远行客。",
+        "type": "poem",
+        "from": "古诗十九首",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "f3fb2e49-a79d-4b52-b811-22d71c38c109",
+        "sentence": "西北有高楼，上与浮云齐。",
+        "type": "poem",
+        "from": "古诗十九首",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "fb215746-e3d8-4dea-925b-3838892c09e2",
+        "sentence": "山有榛，隰有苓。云谁之思？西方美人。",
+        "type": "poem",
+        "from": "邶风·简兮",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "111c8ec8-e881-468f-a1ea-e4c4aaf488f7",
+        "sentence": "陌生人，我也为你祝福，愿你有一个灿烂的前程，愿你有情人终成眷属，愿你在尘世获得幸福。",
+        "type": "poem",
+        "from": "面朝大海，春暖花开",
+        "created_at": 1723797909,
+        "length": 42
+    },
+    {
+        "uuid": "b2fdd696-c66f-43d9-aec0-bf9af68e2d51",
+        "sentence": "我本可以容忍黑暗，如果我不曾见过太阳。",
+        "type": "poem",
+        "from": "艾米莉·狄金森",
+        "created_at": 1723797909,
+        "length": 19
+    },
+    {
+        "uuid": "bf6a29fb-75b8-4835-a087-26fbe3d8e933",
+        "sentence": "须晴日，看红装素裹，分外妖娆。",
+        "type": "poem",
+        "from": "沁园春·雪",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "e2ebb43e-c3c3-442c-960f-ad7f6b87a6e7",
+        "sentence": "两岸罗衣破晕香，银钗照日如霜刃。",
+        "type": "poem",
+        "from": "竞渡歌",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "d7dcd98f-474f-4cf6-880b-ba6824729c5c",
+        "sentence": "抛掷南阳为主忧，北征东讨尽良筹。时来天地皆同力，运去英雄不自由。千里山河轻孺子，两冠剑恨谯周。唯余岩下多情水，犹解年年傍驿流。",
+        "type": "poem",
+        "from": "筹笔驿",
+        "created_at": 1723797909,
+        "length": 63
+    },
+    {
+        "uuid": "38547e0a-b377-4d2a-8ea5-b02a001734d7",
+        "sentence": "人生如逆旅，我亦是行人。",
+        "type": "poem",
+        "from": "临江仙·送钱穆父",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "77f9fc21-989f-4e3b-847d-cc7b08ec94ca",
+        "sentence": "早知如此绊人心，何如当初莫相识。",
+        "type": "poem",
+        "from": "秋风词",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f229e28e-dc70-49a7-94f0-1b6bc68737c5",
+        "sentence": "雁过也，正伤心，却是旧时相识。",
+        "type": "poem",
+        "from": "声声慢",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "2579c057-a267-4ad4-a57f-8e81c8c0df0f",
+        "sentence": "天不老，情难绝。心似双丝网，中有千千结。",
+        "type": "poem",
+        "from": "千秋岁·数声𫛸鴂",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "26933a95-39a2-4bd9-a75a-9f9e4e8f78a4",
+        "sentence": "浮萍漂泊本无根，天涯游子君莫问。",
+        "type": "poem",
+        "from": "浣溪沙",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "17e59077-2cbc-4dea-a104-e81736ee8d56",
+        "sentence": "日出而作。日入而息。凿井而饮。耕田而食。帝力于我何有哉。",
+        "type": "poem",
+        "from": "击壤歌",
+        "created_at": 1723797909,
+        "length": 28
+    },
+    {
+        "uuid": "00c24f85-16a4-429f-9a95-0c9d81824fb3",
+        "sentence": "夫天地者，万物之逆旅也；光阴者，百代之过客也。",
+        "type": "poem",
+        "from": "春夜宴从弟桃花园序",
+        "created_at": 1723797909,
+        "length": 23
+    },
+    {
+        "uuid": "b2bce672-a7d1-41b9-94d2-e640c8b08550",
+        "sentence": "浮生若梦，为欢几何？",
+        "type": "poem",
+        "from": "春夜宴从弟桃花园序",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "6f2976f9-5766-4115-a2b4-18e254165eb1",
+        "sentence": "我本可以忍受黑暗，可是我看见了光明。",
+        "type": "poem",
+        "from": "Had I not seen the Sun",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "cdaaf2cb-e378-4375-944a-f59a2c37dd0f",
+        "sentence": "今年花落颜色改，明年花开复谁在？",
+        "type": "poem",
+        "from": "代悲白头翁",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "466232f5-a55e-4813-b866-0784c768222d",
+        "sentence": "为天地立心，为生民立命，为往圣继绝学，为万世开太平。",
+        "type": "poem",
+        "from": "横渠语录",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "dc207497-64ca-4b79-9904-66eaf99bead3",
+        "sentence": "此时相望不相闻，愿逐月华流照君。",
+        "type": "poem",
+        "from": "春江花月夜",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f312bff5-ce5b-4184-be18-d4134141a533",
+        "sentence": "引刀成一快，不负少年头。",
+        "type": "poem",
+        "from": "被逮口占",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "eb7a33e9-730c-49a7-8ef0-ec8cf7b1b729",
+        "sentence": "海日生残夜，江春入旧年。",
+        "type": "poem",
+        "from": "次北固山下",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "6a3111d7-95fc-43c8-9796-33526289804b",
+        "sentence": "山水万重书断绝，念君怜我梦相闻。我今因病魂颠倒，唯梦闲人不梦君。",
+        "type": "poem",
+        "from": "酬乐天频梦微之",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "af358de5-801f-4d92-9d7e-255da212efe6",
+        "sentence": "风烟俱净，天山共色。从流飘荡，任意东西。",
+        "type": "poem",
+        "from": "与朱元思书",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "01076e15-632c-4259-a427-923ead6285e4",
+        "sentence": "清扬婉兮，适我愿兮，俟我于城隅，贻我以彤管，投我以木瓜，欲报之以琼琚。",
+        "type": "poem",
+        "from": "诗经",
+        "created_at": 1723797909,
+        "length": 35
+    },
+    {
+        "uuid": "8ce78027-ca72-41e3-a2a8-690dcfba90ee",
+        "sentence": "梦醒南柯头已雪，晓风吹落西沉月。",
+        "type": "poem",
+        "from": "绿野仙踪·序",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f27035c4-d04a-45f1-9b6c-21f1a24fcdc8",
+        "sentence": "高山仰行，景行行止。",
+        "type": "poem",
+        "from": "诗经·小雅·车辖",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "3e4db903-f4a7-4e88-a7c3-b75105ad3dd5",
+        "sentence": "花有重开日，人无再少年。",
+        "type": "poem",
+        "from": "续侄溥赏酴醾劝酒二首其一",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "197bed2b-fe6d-4b0b-8df0-d4dd83c28ac3",
+        "sentence": "清江一曲抱村流，长夏江村事事幽。",
+        "type": "poem",
+        "from": "江村",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "4365b85f-d383-40d6-8c53-a7ec0cdab3a7",
+        "sentence": "我心伤悲，莫知我哀！",
+        "type": "poem",
+        "from": "采薇",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "ded396a6-4bd8-42ea-894d-aed19479fc50",
+        "sentence": "流年莫虚掷，华发不相容。",
+        "type": "poem",
+        "from": "送从兄郜",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "78a007f1-d7fa-477a-b80f-a81fcd3219f9",
+        "sentence": "游蕲水清泉寺，寺临兰谿，溪水西流。",
+        "type": "poem",
+        "from": "浣溪沙",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "3febbe53-16e5-480d-9518-95c01c8c0026",
+        "sentence": "糁径杨花铺白毡，点溪荷叶叠青钱。",
+        "type": "poem",
+        "from": "绝句漫兴九首·其七",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "bc2bda3e-45ef-4811-b1f1-cfe33c21d0e8",
+        "sentence": "独乐乐不如众乐乐。",
+        "type": "poem",
+        "from": "孟子·梁惠王下",
+        "created_at": 1723797909,
+        "length": 9
+    },
+    {
+        "uuid": "ec073bab-4a4e-4a0d-ae63-6ead341ace20",
+        "sentence": "天生万物以养人，人无一德以报天。",
+        "type": "poem",
+        "from": "七杀碑",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "89bece57-8e79-4aec-8dec-b3177106b77e",
+        "sentence": "前度刘郎归去后，溪上碧桃多少。",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "4fac78c2-ed63-40cc-b672-33ca0f5f5a79",
+        "sentence": "最是人间留不住，朱颜辞镜花辞树。",
+        "type": "poem",
+        "from": "蝶恋花·阅尽天涯离别苦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "e953b4d0-b02c-4854-94fe-2a468ed89abd",
+        "sentence": "待羊儿，酒罢又烹茶，扬州鹤。",
+        "type": "poem",
+        "from": "宋词",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "66d4ceaa-aec1-4d86-85e9-9c9e5133ef49",
+        "sentence": "兴，百姓苦；亡，百姓苦。",
+        "type": "poem",
+        "from": "山坡羊·潼关怀古",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "2174f7a5-5e87-4f64-9b70-61ff2ced100d",
+        "sentence": "我向星辰下令，我要停泊瞩望，我让自己登基，做风的君王。",
+        "type": "poem",
+        "from": "风的君王",
+        "created_at": 1723797909,
+        "length": 27
+    },
+    {
+        "uuid": "92a459ef-8f22-487b-bfcd-998be1a28567",
+        "sentence": "不敢言提笔出砚，倚马千言。亦必愿衣袂胜仙，惊才绝艳。",
+        "type": "poem",
+        "from": "转竹林深处残碑小筑",
+        "created_at": 1723797909,
+        "length": 26
+    },
+    {
+        "uuid": "e67a6529-c32a-47f4-8dc3-3bc8576c08f7",
+        "sentence": "闺中风暖，陌上草薰。",
+        "type": "poem",
+        "from": "别赋",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "cb861f32-d304-4070-8f30-615cf5a10238",
+        "sentence": "波暖绿粼粼，燕飞来，好是苏堤才晓。",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "6d075bec-f2fa-4ff8-bfc0-3e00f1ce311e",
+        "sentence": "荒桥断浦，柳阴撑出扁舟小。",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "91161e65-5d96-4c0b-a6f6-f84487120232",
+        "sentence": "回首池塘青欲遍，绝似梦中芳草。",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 15
+    },
+    {
+        "uuid": "b091b43e-a618-40d7-8e8e-5dce1cac7e17",
+        "sentence": "和云流出空山，甚年年净洗，花香不了？",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 18
+    },
+    {
+        "uuid": "3be3a5e9-0236-429b-be34-3f175fb6f5c1",
+        "sentence": "天生我材必有用，千金散尽还复来。",
+        "type": "poem",
+        "from": "将进酒",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "f162db4e-d5ea-462d-bbdc-c2deb72f265b",
+        "sentence": "不登高山，不知天之高也；不临深溪，不知地之厚也。",
+        "type": "poem",
+        "from": "劝学",
+        "created_at": 1723797909,
+        "length": 24
+    },
+    {
+        "uuid": "04583297-f087-45db-9ca9-652329c048bb",
+        "sentence": "须知少时拏云志，曾许人间第一流。",
+        "type": "poem",
+        "from": "题三十小像",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "ad9ec1ee-13b2-49d1-99f5-7bcdcc285fcf",
+        "sentence": "情动于中而形于言，言之不足，故嗟叹之，嗟叹之不足，故永歌之。",
+        "type": "poem",
+        "from": "人民日报",
+        "created_at": 1723797909,
+        "length": 30
+    },
+    {
+        "uuid": "1a549ab5-fcfd-4561-b96b-b9c99ad2cee0",
+        "sentence": "两处相思同淋雪，此生也算共白头。",
+        "type": "poem",
+        "from": "己亥杂诗",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c037acfa-d101-4dee-b763-1290a72d2f52",
+        "sentence": "鸿雁长飞光不度，鱼龙潜跃水成文。",
+        "type": "poem",
+        "from": "春江花月夜",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "c6680e93-2d4b-4a67-93ea-ef0c3250ec75",
+        "sentence": "穷在闹市无人问，富在深山有远亲。不信且看宴中酒，杯杯先敬富贵人。",
+        "type": "poem",
+        "from": "增广贤文",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "5316396e-8e6d-4778-9db9-b76dd51719e7",
+        "sentence": "新绿乍生时，孤村路，犹忆那回曾到。",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "2918c570-5bc8-418d-aac0-dd879c77d870",
+        "sentence": "余情渺渺，茂林觞咏如今悄。",
+        "type": "poem",
+        "from": "南浦·春水",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "ba10d14f-25c7-4e5c-a8be-23fcac797fb3",
+        "sentence": "接叶巢莺，平波卷絮，断桥斜日归船。",
+        "type": "poem",
+        "from": "高阳台·西湖春感",
+        "created_at": 1723797909,
+        "length": 17
+    },
+    {
+        "uuid": "edb5a340-1e67-4a3a-ab4c-db45b6cccd65",
+        "sentence": "人生若只如初见，何事秋风悲画扇。等闲变却故人心，却道故人心易变。",
+        "type": "poem",
+        "from": "木兰花·拟古决绝词柬友",
+        "created_at": 1723797909,
+        "length": 32
+    },
+    {
+        "uuid": "422f3a73-6495-4df1-bad9-12fbb682fa72",
+        "sentence": "落叶别树，飘零随风。客无所托，悲与此同。",
+        "type": "poem",
+        "from": "独漉篇",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "bf8623c3-6465-41c2-ac40-66e4733af502",
+        "sentence": "歌未竟，东方白。",
+        "type": "poem",
+        "from": "贺新郎•读史",
+        "created_at": 1723797909,
+        "length": 8
+    },
+    {
+        "uuid": "353b8dec-b76d-4407-a259-0446ba4582d2",
+        "sentence": "青山一道同云雨，明月何曾是两乡。",
+        "type": "poem",
+        "from": "送柴御史",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "a8e4426c-d7f4-43ba-8ef5-695e55bfdf4a",
+        "sentence": "了却君王天下事，赢得生前身后名。可怜白发生！",
+        "type": "poem",
+        "from": "破阵子·为陈同甫赋壮词以寄之",
+        "created_at": 1723797909,
+        "length": 22
+    },
+    {
+        "uuid": "a57ce311-b9e7-4be4-ae7e-15344d05864c",
+        "sentence": "当时共我赏花人，点检如今无一半。",
+        "type": "poem",
+        "from": "木兰花",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "280b0a49-ffea-41e6-98ef-20f345a0f474",
+        "sentence": "料得年年断肠处，明月夜，短松冈。",
+        "type": "poem",
+        "from": "江城子·乙卯正月二十日夜记梦",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "b4deb323-f3ed-44f7-8a48-7febd9658059",
+        "sentence": "暂时因缘，百年之后，各随六道，不相系属。",
+        "type": "poem",
+        "from": "受十诫文",
+        "created_at": 1723797909,
+        "length": 20
+    },
+    {
+        "uuid": "1da50804-d7f1-48b4-9966-b24860b5feee",
+        "sentence": "昨夜雨疏风骤，浓睡不消残酒。",
+        "type": "poem",
+        "from": "如梦令",
+        "created_at": 1723797909,
+        "length": 14
+    },
+    {
+        "uuid": "8dc1b9f1-4318-4320-a87f-1ab7c12bf4ed",
+        "sentence": "试问卷帘人，却道海棠依旧。",
+        "type": "poem",
+        "from": "如梦令",
+        "created_at": 1723797909,
+        "length": 13
+    },
+    {
+        "uuid": "691d1c05-811c-4dde-8676-1806122a7b6a",
+        "sentence": "记不分明疑是梦，梦来还隔一重帘。",
+        "type": "poem",
+        "from": "赤枣子·风淅淅",
+        "created_at": 1723797909,
+        "length": 16
+    },
+    {
+        "uuid": "38ff3ef0-fb9c-4da7-a369-43e11c6f0141",
+        "sentence": "朝阳不再盛，白日忽西幽。",
+        "type": "poem",
+        "from": "咏怀八十二首・其三十二",
+        "created_at": 1723797909,
+        "length": 12
+    },
+    {
+        "uuid": "fc2c099f-5cd8-4f6f-b6ff-64ac6bde4b7b",
+        "sentence": "苍山负雪，明烛天南。",
+        "type": "poem",
+        "from": "登泰山记",
+        "created_at": 1723797909,
+        "length": 10
+    },
+    {
+        "uuid": "9194650f-4edb-40f0-8079-0937770146a1",
+        "sentence": "与天奋斗，其乐无穷！与地奋斗，其乐无穷！与人奋斗，其乐无穷！",
+        "type": "poem",
+        "from": "奋斗自勉",
+        "created_at": 1723797909,
+        "length": 30
+    }
+]

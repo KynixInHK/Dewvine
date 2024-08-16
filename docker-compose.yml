@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  dewvine:
+    container_name: dewvine
+    image: kynixtw/dewvine:2024
+    ports:
+      - "7080:7080"
